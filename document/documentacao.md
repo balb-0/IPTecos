@@ -81,6 +81,18 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
 
 _A Matriz de Risco deve ser desenhada considerando o projeto que os alunos estão criando. Deve ser entregue no template disponível no drive da turma. Os alunos devem enumerar os riscos, distribuí-los na matriz e justificar suas decisões._     
 
+<div align="center">
+<sub>Figura X - Matriz de Riscos </sub><br>
+<img src="../assets/matriz_de_riscos.png" width="90%" ><br>
+<sup>Fonte: Os autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub>Figura X - Matriz de Oportunidades </sub><br>
+<img src="../assets/matriz_de_oportunidades.png" width="90%" ><br>
+<sup>Fonte: Os autores (2024)</sup>
+</div>
+
 ### 3.1.6. Política de Privacidade de acordo com a LGPD (sprint 1)	
 
 _A Política de privacidade para o projeto de acordo com a LGPD deve ser escrita considerando o projeto que os alunos estão criando. Os pontos a seguir precisam ser apresentados. O aluno pode utilizar  o Gerador de Política de Privacidade (https://www.nuvemshop.com.br/ferramentas/gerador-politica-de-privacidade), criado pela Nuvemshop e, de acordo com a empresa, já adaptado a LGPD para ter uma prévia e ajustar de acordo com o seu projeto._
