@@ -63,7 +63,14 @@ O Instituto Nacional de Tecnologia (INT), ligado ao Ministério da Ciência, Tec
 As universidades com núcleos de pesquisa tecnológica, como USP, UNICAMP e UFRJ, também são concorrentes relevantes, pois desenvolvem projetos de pesquisa aplicada em diversas áreas, além de terem infraestrutura de laboratórios e pesquisadores capacitados. Esses núcleos de pesquisa universitários oferecem serviços similares ao IPT, como desenvolvimento de novas tecnologias, ensaios laboratoriais e consultoria para empresas, o que pressiona a competitividade do IPT em projetos de inovação acadêmico-empresarial.</p>
 Tendo em vista isso, o mercado no qual o IPT está inserido demonstra-se extremamente concorrido e cada vez mais focado em inovação aberta, digitalização e sustentabilidade.Ao mesmo tempo, o mercado está migrando para modelos de colaboração com empresas, startups e universidades em ecossistemas de inovação cada vez mais valorizados. O IPT precisa se adaptar às novas tecnologias emergentes, como inteligência artificial, big data e internet das coisas (IoT), além de priorizar soluções voltadas para sustentabilidade e eficiência energética. Logo, investir na expansão de parcerias, no desenvolvimento de novas tecnologias e na capacitação de profissionais, para manter sua relevância e competitividade frente a instituições de peso como INT, Embrapa, SENAI-CIMATEC e as principais universidades brasileiras torna-se essencial para esse mercado.</p>
 
-Para melhor compreensão do contexto da indúdria foi realizada uma análise das 5 forças de Porter</p>
+Para melhor compreensão do contexto da indúdria foi realizada uma análise das 5 forças de Porter:</p>
+
+<div align="center">
+<sub><a name="f"></a>Figura X- 5 forças de porter IPT</sub>
+<img src="../assets/5_forcas_IPT.png" width="100%" alt="Foto 5 forças de porter IPT"/>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+<p>
 
 ### 3.1.2. Análise SWOT (sprint 1)	
 
