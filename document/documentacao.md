@@ -35,7 +35,7 @@ _Descreva os objetivos gerais e específicos do seu parceiro de negócios, sem e
 
 ## 1.2 Proposta da solução
 
-_Descreva resumidamente sua proposta de solução (em alto nível) e como essa solução pretende resolver o problema, atendendo os objetivos listados na seção anterior._
+Nossa proposta de solução envolve o desenvolvimento de um sistema integrado de monitoramento dos status dos equipamentos do IPT. Esse sistema permitirá o acompanhamento em tempo real das condições dos equipamentos, possibilitando a detecção de falhas ou necessidades de manutenção de forma ágil e preventiva. Com isso, podemos melhorar a eficiência operacional, minimizando o tempo perdido e reduzindo os custos tanto de manutenção quanto de pausas na produção.
 
 ## 1.3 Justificativa
 
