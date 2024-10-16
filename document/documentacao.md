@@ -31,7 +31,7 @@ _Apresente de forma sucinta o parceiro de negócio, seu porte, local, área de a
 
 ## 1.1 Objetivos
 
-_Descreva os objetivos gerais e específicos do seu parceiro de negócios, sem entrar em méritos técnicos ou especificações de tecnologia. Aqui importa o objetivo em si, não os meios para se chegar até lá._
+&nbsp;&nbsp;&nbsp;&nbsp;O objetivo geral do IPT com este projeto é criar um dispositivo de baixo custo capaz de monitorar, de forma contínua e independente da alocação de recursos, as condições dos equipamentos do Laboratório de Processos Metalúrgicos. Os objetivos específicos são: identificar os parâmetros críticos de monitoramento, como temperatura e horas de operação, desenvolver um dispositivo de baixo custo, implementar um sistema de alertas para notificar as equipes de manutenção sobre intervenções necessárias e avaliar a eficiência do dispositivo.
 
 ## 1.2 Proposta da solução
 
