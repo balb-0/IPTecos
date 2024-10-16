@@ -35,7 +35,7 @@ _Descreva os objetivos gerais e específicos do seu parceiro de negócios, sem e
 
 ## 1.2 Proposta da solução
 
-Nossa proposta de solução envolve o desenvolvimento de um sistema integrado de monitoramento dos status dos equipamentos do IPT. Esse sistema permitirá o acompanhamento em tempo real das condições dos equipamentos, possibilitando a detecção de falhas ou necessidades de manutenção de forma ágil e preventiva. Com isso, podemos melhorar a eficiência operacional, minimizando o tempo perdido e reduzindo os custos tanto de manutenção quanto de pausas na produção.
+Nossa proposta de solução visa o desenvolvimento de um sistema integrado para o monitoramento contínuo dos status dos equipamentos do IPT. Esse sistema será projetado para permitir o acompanhamento em tempo real de uma ampla gama de variáveis relacionadas às condições operacionais dos equipamentos, como, por exemplo, a temperatura e a duração de cada ciclo de operação. Dessa forma, será possível identificar rapidamente qualquer indício de falha, além de antecipar a necessidade de intervenções de manutenção de maneira mais ágil e preventiva. A implementação desse sistema trará como benefício a melhora significativa da eficiência operacional, minimizando o tempo parado e reduzindo não só os custos de manutenção, mas também o tempo de inatividade dos equipamentos e pausas na produção. Com esse monitoramento em tempo real e a possibilidade de detecção precoce de problemas, poderemos evitar com que pequenos defeitos se transformem em falhas graves que demandam reparos custosos e demorados. O resultado esperado com a adoção dessa solução será uma operação mais estável e eficiente, com menos interrupções e uma boa redução nos custos relacionados a manutenções.
 
 ## 1.3 Justificativa
 
