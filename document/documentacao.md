@@ -39,7 +39,7 @@ _Descreva resumidamente sua proposta de solução (em alto nível) e como essa s
 
 ## 1.3 Justificativa
 
-Nossa solução propõe um sistema integrado de monitoramento em tempo real dos equipamentos do IPT, permitindo acompanhar variáveis como temperatura e ciclos de operação. Isso facilita a detecção rápida de falhas e a redução de inatividade, melhorando a eficiência operacional. O sistema otimiza a gestão de manutenção, reduzindo custos e evitando paradas prolongadas, garantindo maior estabilidade e continuidade na produção. Um diferencial da nossa solução é o fato de estar diretamente integrada com o sistema do Ipt facilitando infinitamente a implementação real do projeto.
+&nbsp;&nbsp;&nbsp;&nbsp;Nossa solução propõe um sistema integrado de monitoramento em tempo real dos equipamentos do IPT, permitindo acompanhar variáveis como temperatura e ciclos de operação. Isso facilita a detecção rápida de falhas e a redução de inatividade, melhorando a eficiência operacional. O sistema otimiza a gestão de manutenção, reduzindo custos e evitando paradas prolongadas, garantindo maior estabilidade e continuidade na produção. Um diferencial da nossa solução é o fato de estar diretamente integrada com o sistema do IPT facilitando significativamente a implementação real do projeto.
 
 # <a name="c2"></a>2. Metodologia (sprint 3)
 
