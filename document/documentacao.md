@@ -147,6 +147,9 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
         - Impacto: Com uma equipe bem entrosada, a comunicação flui melhor, as tarefas são realizadas de forma mais coordenada, o que contribui para a produção de resultados de maior qualidade no projeto.
         - Plano de Resposta à Oportunidade: Aumentar, aumentar a probabilidade e/ou o impacto da oportunidade.
 
+&nbsp;&nbsp;&nbsp;&nbsp;Por fim, a análise completa dos possíveis riscos que podem influenciar o desenvolvimento da solução IoT é facilitada pela Matriz de Riscos. Ao identificar os riscos com base em seu impacto e probabilidade de ocorrência, é possível estabelecer uma ordem de prioridades para as ameaças. Além disso, a Matriz de Riscos também permite identificar e explorar oportunidades que podem potencialmente beneficiar o projeto. Assim, além de prever ameaças, a matriz também serve como um guia para aproveitar ao máximo as condições favoráveis, contribuindo para o alcance dos objetivos e o sucesso do projeto.
+
+
 ### 3.1.6. Política de Privacidade de acordo com a LGPD (sprint 1)	
 
 _A Política de privacidade para o projeto de acordo com a LGPD deve ser escrita considerando o projeto que os alunos estão criando. Os pontos a seguir precisam ser apresentados. O aluno pode utilizar  o Gerador de Política de Privacidade (https://www.nuvemshop.com.br/ferramentas/gerador-politica-de-privacidade), criado pela Nuvemshop e, de acordo com a empresa, já adaptado a LGPD para ter uma prévia e ajustar de acordo com o seu projeto._
