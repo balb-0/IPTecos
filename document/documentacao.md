@@ -35,11 +35,11 @@ _Descreva os objetivos gerais e específicos do seu parceiro de negócios, sem e
 
 ## 1.2 Proposta da solução
 
-_Descreva resumidamente sua proposta de solução (em alto nível) e como essa solução pretende resolver o problema, atendendo os objetivos listados na seção anterior._
+&nbsp;&nbsp;&nbsp;&nbsp;Nossa proposta de solução visa o desenvolvimento de um sistema integrado para o monitoramento contínuo dos status dos equipamentos do IPT. Esse sistema será projetado para permitir o acompanhamento em tempo real de uma ampla gama de variáveis relacionadas às condições operacionais dos equipamentos, como temperatura e duração de cada ciclo de operação. Dessa forma, será possível identificar rapidamente qualquer indício de falha, além de antecipar a necessidade de intervenções de manutenção de maneira mais ágil e preventiva. A implementação desse sistema trará como principal benefício uma melhora significativa da eficiência operacional, minimizando o tempo de inatividade e reduzindo não só os custos de manutenção, mas também as interrupções na produção. Com o monitoramento em tempo real e a detecção precoce de problemas, será possível evitar que pequenos defeitos se transformem em falhas graves, que exigem reparos custosos e demorados. O resultado esperado com a adoção dessa solução é uma operação mais estável e eficiente, com menos interrupções e uma redução significativa nos custos relacionados à manutenção.
 
 ## 1.3 Justificativa
 
-_Faça uma breve defesa de sua proposta de solução, escreva sobre seus potenciais, seus benefícios e como ela se diferencia._
+&nbsp;&nbsp;&nbsp;&nbsp;Nossa solução propõe um sistema integrado de monitoramento em tempo real dos equipamentos do IPT, permitindo acompanhar variáveis como temperatura e ciclos de operação. Isso facilita a detecção rápida de falhas e a redução de inatividade, melhorando a eficiência operacional. O sistema otimiza a gestão de manutenção, reduzindo custos e evitando paradas prolongadas, garantindo maior estabilidade e continuidade na produção. Um diferencial da nossa solução é o fato de estar diretamente integrada com o sistema do IPT facilitando significativamente a implementação real do projeto.
 
 # <a name="c2"></a>2. Metodologia (sprint 3)
 
@@ -82,10 +82,57 @@ A **rivalidade entre os concorrentes**no setor de pesquisa e inovação tecnoló
 
 O **poder de barganha dos clientes** no caso do IPT é baixo. O instituto oferece uma vasta variedade de serviços especializados e personalizados para atender às necessidades de cada cliente, desde consultorias técnicas até desenvolvimento de produtos em escalas diversas. A abordagem multidisciplinar do IPT, combinada com sua capacidade de realizar análises complexas, cria uma dependência dos clientes em relação aos serviços prestados. Além disso, o reconhecimento da qualidade e confiabilidade dos resultados do IPT faz com que os clientes tenham poucas opções alternativas com o mesmo nível de qualidade, reduzindo o poder de barganha dos clientes.
 
-Em conclusão, o IPT opera em um mercado que se caracteriza por uma alta rivalidade, porém com baixa ameaça de substitutos, baixa possibilidade de novos entrantese e  pouco poder de barganha dos clientes, o que fortalece sua posição competitiva. No entanto, o poder moderado dos fornecedores junto a essa alta rivalidade no mercado exige que o IPT continue investindo em inovação e na manutenção de sua infraestrutura tecnológica para sustentar sua vantagem competitiva. Essas forças combinadas indicam que o IPT está bem posicionado no mercado, mas deve continuar atento às mudanças externas.
-### 3.1.2. Análise SWOT (sprint 1)	
+### 3.1.2. Análise SWOT (sprint 1)
 
-_A entrega deve ser realizada no formato de quadrante (template), semelhante ao template disponibilizado. Em forças e fraquezas considerar aspectos internos e em oportunidades e ameaças, aspectos externos. Essa análise deve ser feita com relação ao parceiro, por exemplo a Rede Gazeta._   
+&nbsp;&nbsp;&nbsp;&nbsp;A matriz SWOT é uma ferramenta de análises de mercado utilizada para identificar e analisar as forças (Strengths), fraquezas (Weaknesses), oportunidades (Opportunities) e ameaças (Threats) de uma empresa ou projeto. O objetivo dessa análise é oferecer uma visão clara e agrangente das condições internas e externas que podem impactar no desenvolvimento de um projeto e no desempenho da empresa, o que ajuda na formulação de estratégias eficientes para alcançar os objetivos empresariais.
+
+<div align="center">
+<sub>Figura X - Matriz Swot</sub><br>
+<img src="../assets/matriz_swot.png" width="80%" ><br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+#### Forças (Strengths)
+
+1. **Infraestrutura Avançada**
+   - O IPT conta com uma infraestrutura de ponta, com laboratórios que possuem equipamentos altamente tecnológicos para realizar pesquisas, ensaios, análises e testes. Essa infraestrutura é um dos maiores ativos da instituição, pois permite que o instituto garanta precisão e confiabilidade em seus serviços.
+   
+2. **Acesso à Verba**
+   - O IPT, por ser uma instituição pública, possui acesso à verbas governamentais que possibilitam o financiamento de grandes projetos. Além disso, as parcerias com o setor privado também ampliam o fluxo de recursos financeiros para inovação.
+
+3. **Equipe Especializada**
+   - Com uma equipe de grande diversidade acadêmica composta por especialistas em diferentes áreas tecnológicas, o IPT se destaca pela capacidade técnica e experiência em solucionar desafios complexos, desde problemas industriais até pesquisas de alto impacto.
+
+#### Fraquezas (Weaknesses)
+
+1. **Burocracia para o Desenvolvimento dos Projetos**
+   - Como uma instituição pública, o IPT enfrenta desafios relacionados à burocracia, o que pode acabar atrasando processos e aumentando o tempo necessário para iniciar, desenvolver e finalizar projetos.
+
+2. **Dependência de Recursos Públicos**
+   - Embora o IPT possua acesso a verbas, a dependência intrínseca de recursos públicos pode representar um problema, especialmente em momentos de instabilidade econômica e política no país, que podem acarretar em cortes de financiamento de verbas para ciência e tecnologia.
+
+#### Oportunidades (Opportunities)
+
+1. **Mercado da Indústria 4.0 em Expansão**
+   - Com o avanço da indústria 4.0 e o crescimento de novas tecnologias emergentes, como IoT e inteligência artificial, o IPT tem uma oportunidade única de expandir sua atuação e se posicionar como um dos líderes na implementação dessas tecnologias de alto nível no Brasil.
+
+2. **Alta Demanda**
+   - A crescente demanda por soluções tecnológicas avançadas e sustentáveis no setor industrial proporciona ao IPT uma grande oportunidade de se consolidar como referência na criação de soluções inovadoras.
+
+3. **Busca por Avanços Tecnológicos no Ambiente Industrial**
+   - Empresas buscam cada vez mais otimizar seus processos e reduzir custos por meio das inovações tecnológicas. O IPT está no centro desse mercado e está preparado para atender a essa crescente demanda, ainda mais com projetos voltados para a sustentabilidade, eficiência energética e minimização de custos.
+
+#### Ameaças (Threats)
+
+1. **Alterações de Regulação no Campo Industrial**
+   - Mudanças em regulamentações governamentais e normativas industriais podem acontecer, e afetam a maneira como o IPT opera e financia seus projetos. A necessidade de se adequar constantemente às novas regras pode gerar custos adicionais e não previstos no orçamento inicial de investimento financeiro e de tempo.
+
+2. **Equipamentos com Mau Funcionamento e Aparelhos Obsoletos**
+   - Alguns dos equipamentos utilizados no IPT podem ser obsoletos e exigem manutenções mais frequentemente. A falta de atualização constante pode prejudicar a competitividade da instituição no mercado brasileiro de pesquisas, principalmente porque labotatórios de pesquisa privados sofrem menos com equipamentos datatos e obsoletos e estão em constante atualização em seus equipamentos.
+
+3. **Concorrência com Outros Laboratórios de Pesquisa**
+   - O IPT enfrenta uma crescente concorrência tanto de instituições privadas quanto de laboratórios de pesquisa internacionais, que oferecer serviços com menos burocracia e maior agilidade, além de que podem estar tecnologicamente mais atualizados, com maior corpo acadêmico e acesso facilitado às inovações mais recentes do mercado.
+
 
 ### 3.1.3. Descrição da Solução a ser Desenvolvida (sprint 1)	
 
@@ -240,7 +287,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 ## 3.4. Resultados	
 
-_Nesta seção, detalhe os resultados obtidos com a implementação, de acordo com o disposto nas subseções._
+Nesta seção, iremos detalhar os resultados obtidos com a implementação, visando mostrar passo a passo como foi o desenvolvimento do projeto de acordo com as devidas subseções.
 
 ### 3.4.1.Protótipo Inicial do Projeto usando o Simulador Wokwi (sprint 1)
 
