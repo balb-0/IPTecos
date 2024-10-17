@@ -155,7 +155,76 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
 
 ### 3.1.5. Matriz de Riscos (sprint 1)	
 
-_A Matriz de Risco deve ser desenhada considerando o projeto que os alunos estão criando. Deve ser entregue no template disponível no drive da turma. Os alunos devem enumerar os riscos, distribuí-los na matriz e justificar suas decisões._     
+&nbsp;&nbsp;&nbsp;&nbsp;A Matriz de Risco é uma ferramenta utilizada para analisar e avaliar os potenciais riscos de um projeto. Esses riscos são organizados e classificados em uma matriz que analisa a probabilidade de ocorrência do risco e o impacto caso ele se concretize. Com isso, é possível realizar a análise de quais riscos devem ser priorizados, a partir do encontro entre a probabilidade e o impacto, permitindo assim uma melhor gestão do projeto.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Agora a Matriz de Oportunidades é uma ferramenta utilizada para identificar e avaliar as potenciais oportunidades de um projeto ou iniciativa. Essas oportunidades são organizadas e classificadas em uma matriz que considera a probabilidade de sua ocorrência e o impacto positivo que podem gerar, caso sejam aproveitadas, permitindo a visualização clara de quais delas têm o maior potencial de benefício para o projeto. A matriz auxilia na priorização das oportunidades que devem ser exploradas, contribuindo para uma gestão mais proativa e estratégica do projeto.
+
+#### Matriz de Riscos
+
+<div align="center">
+<sub>Figura X - Matriz de Riscos </sub><br>
+<img src="../assets/matriz_de_riscos.png" width="90%" ><br>
+<sup>Fonte: Os autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Prioridades dos Riscos:
+ - Baixa Prioridade:
+    1. Falta de comprometimento dos membros da equipe
+        - Impacto: O risco impactaria no projeto como um todo, pois diversos problemas podem ocorrer decorrentes desse risco, como deixar de fazer alguma tarefa ou até mesmo fazer de uma forma incorreta.
+        - Plano de Resposta ao Risco: Mitigar, reduzir a probabilidade e/ou o impacto da ameaça.
+    2. Má comunicação entre os membros da equipe
+        - Impacto: Quando há uma falta de comunicação, há também uma maior probabilidade de mal-entendidos e falta de alinhamento entre as tarefas, resultando em uma entrega ineficaz ou incorreta.
+        - Plano de Resposta ao Risco: Mitigar, reduzir a probabilidade e/ou o impacto da ameaça.
+    3. Falta de conhecimento técnico dos membros da equipe
+        - Impacto: O risco impactaria no projeto como um todo, pois como não há conhecimento técnico se torna impossível realizar o projeto.
+        - Plano de Resposta ao Risco: Mitigar, reduzir a probabilidade e/ou o impacto da ameaça.
+
+ - Média Prioridade:
+    1. Sistema não ser impermeável
+        - Impacto: O risco teria impacto direto no MVP do projeto, pois a impermeabilidade é uma das exigências do parceiro.
+        - Plano de Resposta ao Risco: Mitigar, reduzir a probabilidade e/ou o impacto da ameaça.
+    2. Quebra da LGPD
+        - Impacto: O risco teria impacto severo tanto na imagem do grupo quanto na do Inteli, além de resultar em possíveis sanções legais.
+        - Plano de Resposta ao Risco: Mitigar, reduzir a probabilidade e/ou o impacto da ameaça.
+ - Alta Prioridade:
+    1. Falha técnica no circuiro elétrico
+        - Impacto: O risco teria impacto no projeto como um todo, pois impediria o andamento do projeto inteiro.
+        - Plano de Resposta ao Risco: Mitigar, reduzir a probabilidade e/ou o impacto da ameaça.
+    2. Mudança de opinião do parceiro
+        - Impacto: O risco teria impacto no projeto afetando o escopo e o cronograma. Essas alterações podem exigir revisões no projeto, mudanças nas funcionalidades já desenvolvidas, ou até mesmo a redefinição completa de certas partes do projeto.
+        - Plano de Resposta ao Risco: Mitigar, reduzir a probabilidade e/ou o impacto da ameaça.
+    3. Escolha inadequada de peças para o circuito
+        - Impacto: O risco teria impacto no projeto como um todo, pois afetaria a qualidade da entrega, assim causando também uma insatisfação no parceiro.
+        - Plano de Resposta ao Risco: Mitigar, reduzir a probabilidade e/ou o impacto da ameaça.
+<br>
+<br>
+
+<div align="center">
+<sub>Figura X - Matriz de Oportunidades </sub><br>
+<img src="../assets/matriz_de_oportunidades.png" width="90%" ><br>
+<sup>Fonte: Os autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Prioridades das Oportunidades:
+ - Média Prioridade:
+    1. Documentação detalhada do projeto
+        - Impacto: Facilita a manutenção ou a implementação de *features* no futuro do projeto.
+        - Plano de Resposta à Oportunidade: Aumentar, aumentar a probabilidade e/ou o impacto da oportunidade.
+    2. Rede de Networking
+        - Impacto: Com um networking bem-sucedido pode abrir portas para futuras colaborações, proporcionar acesso a novas oportunidades de carreira, e fortalecer a reputação dos profissionais e da organização.
+        - Plano de Resposta à Oportunidade: Aumentar, aumentar a probabilidade e/ou o impacto da oportunidade.
+    3. Equipe em geral adquirir um grande conhecimento técnico
+        - Impacto: Um aumento na competência técnica permitiria à equipe enfrentar desafios complexos com maior eficiência, resultando em soluções mais inovadoras e eficazes.
+        - Plano de Resposta à Oportunidade: Aumentar, aumentar a probabilidade e/ou o impacto da oportunidade.
+    4. Melhoria na comunicação interna de equipe
+        - Impacto: Com uma comunicação interna boa e efetiva, acaba reduzindo mal-entendidos e também aumentando a eficiência da equipe.
+        - Plano de Resposta à Oportunidade: Aumentar, aumentar a probabilidade e/ou o impacto da oportunidade.
+    5. Rápido entrosamento da equipe
+        - Impacto: Com uma equipe bem entrosada, a comunicação flui melhor, as tarefas são realizadas de forma mais coordenada, o que contribui para a produção de resultados de maior qualidade no projeto.
+        - Plano de Resposta à Oportunidade: Aumentar, aumentar a probabilidade e/ou o impacto da oportunidade.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Por fim, a análise completa dos possíveis riscos que podem influenciar o desenvolvimento da solução IoT é facilitada pela Matriz de Riscos. Ao identificar os riscos com base em seu impacto e probabilidade de ocorrência, é possível estabelecer uma ordem de prioridades para as ameaças. Além disso, a Matriz de Riscos também permite identificar e explorar oportunidades que podem potencialmente beneficiar o projeto. Assim, além de prever ameaças, a matriz também serve como um guia para aproveitar ao máximo as condições favoráveis, contribuindo para o alcance dos objetivos e o sucesso do projeto.
+
 
 ### 3.1.6. Política de Privacidade de acordo com a LGPD (sprint 1)	
 
@@ -341,6 +410,9 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 _Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site: <br>
 LUCK, Heloisa. Liderança em gestão escolar. 4. ed. Petrópolis: Vozes, 2010. <br>
 SOBRENOME, Nome. Título do livro: subtítulo do livro. Edição. Cidade de publicação: Nome da editora, Ano de publicação. <br>
+
+NAPOLEÃO, B. M. (2019). Matriz de Riscos: Matriz de Probabilidade e Impacto. Disponível em: https://ferramentasdaqualidade.org/matriz-de-riscos-matriz-de-probabilidade-e-impacto/. Acesso em: 17 out. 2024.
+
 Disponível em: https://adalove.inteli.edu.br/feed. Acesso em: 1 out. 2023 <br>
 Disponível em: LINK DO SITE. Acesso em: Dia Mês Ano_
 
