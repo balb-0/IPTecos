@@ -27,19 +27,21 @@
 
 # <a name="c1"></a>1. Introdução (sprint 1)
 
-_Apresente de forma sucinta o parceiro de negócio, seu porte, local, área de atuação e posicionamento no mercado. Maiores detalhes deverão ser descritos na seção 4. Descreva resumidamente o problema a ser resolvido (sem ainda mencionar a solução)._
+&nbsp;&nbsp;&nbsp;&nbsp;O Instituto de Pesquisa e Tecnologia (IPT) é uma organização de grande porte, localizada em São Paulo, e conta com laboratórios em Franca e outro em São José dos Campos[[1]](#6-referências). que atua na área de pesquisa científica e desenvolvimento tecnológico. Com um forte posicionamento no mercado nacional, o instituto se destaca por sua contribuição significativa para o avanço tecnológico em diversos setores, fornecendo soluções inovadoras e suporte técnico de alta qualidade.
+ 
+&nbsp;&nbsp;&nbsp;&nbsp;Atualmente, o laboratório de processos metalúrgicos do IPT enfrenta o desafio da ausência de um sistema automatizado de monitoramento contínuo para seus mais de 500 equipamentos, que operam sob demanda. Essa falta de automação na supervisão das variáveis de manutenção dificulta o controle efetivo do estado dos equipamentos, resultando em custos mais altos de operação, menor vida útil e uma disponibilidade reduzida dos recursos para projetos e ensaios, impactando diretamente a eficiência do laboratório.
 
 ## 1.1 Objetivos
 
-_Descreva os objetivos gerais e específicos do seu parceiro de negócios, sem entrar em méritos técnicos ou especificações de tecnologia. Aqui importa o objetivo em si, não os meios para se chegar até lá._
+&nbsp;&nbsp;&nbsp;&nbsp;O objetivo geral do IPT com este projeto é criar um dispositivo de baixo custo capaz de monitorar, de forma contínua e independente da alocação de recursos, as condições dos equipamentos do Laboratório de Processos Metalúrgicos. Os objetivos específicos são: identificar os parâmetros críticos de monitoramento, como temperatura e horas de operação, desenvolver um dispositivo de baixo custo, implementar um sistema de alertas para notificar as equipes de manutenção sobre intervenções necessárias e avaliar a eficiência do dispositivo.
 
 ## 1.2 Proposta da solução
 
-_Descreva resumidamente sua proposta de solução (em alto nível) e como essa solução pretende resolver o problema, atendendo os objetivos listados na seção anterior._
+&nbsp;&nbsp;&nbsp;&nbsp;Nossa proposta de solução visa o desenvolvimento de um sistema integrado para o monitoramento contínuo dos status dos equipamentos do IPT. Esse sistema será projetado para permitir o acompanhamento em tempo real de uma ampla gama de variáveis relacionadas às condições operacionais dos equipamentos, como temperatura e duração de cada ciclo de operação. Dessa forma, será possível identificar rapidamente qualquer indício de falha, além de antecipar a necessidade de intervenções de manutenção de maneira mais ágil e preventiva. A implementação desse sistema trará como principal benefício uma melhora significativa da eficiência operacional, minimizando o tempo de inatividade e reduzindo não só os custos de manutenção, mas também as interrupções na produção. Com o monitoramento em tempo real e a detecção precoce de problemas, será possível evitar que pequenos defeitos se transformem em falhas graves, que exigem reparos custosos e demorados. O resultado esperado com a adoção dessa solução é uma operação mais estável e eficiente, com menos interrupções e uma redução significativa nos custos relacionados à manutenção.
 
 ## 1.3 Justificativa
 
-_Faça uma breve defesa de sua proposta de solução, escreva sobre seus potenciais, seus benefícios e como ela se diferencia._
+&nbsp;&nbsp;&nbsp;&nbsp;Nossa solução propõe um sistema integrado de monitoramento em tempo real dos equipamentos do IPT, permitindo acompanhar variáveis como temperatura e ciclos de operação. Isso facilita a detecção rápida de falhas e a redução de inatividade, melhorando a eficiência operacional. O sistema otimiza a gestão de manutenção, reduzindo custos e evitando paradas prolongadas, garantindo maior estabilidade e continuidade na produção. Um diferencial da nossa solução é o fato de estar diretamente integrada com o sistema do IPT facilitando significativamente a implementação real do projeto.
 
 # <a name="c2"></a>2. Metodologia (sprint 3)
 
@@ -53,13 +55,87 @@ _Link para os templates de negócios: https://drive.google.com/drive/folders/1lT
 
 ### 3.1.1. Contexto da Indústria (sprint 1)	
 
-_O aluno deve fornecer informações sobre a concorrência (mínimo 3 competidores - 1 parágrafo; modelo de negócio - 1 parágrafo, e tendências - 1 parágrafo). Considere o setor do parceiro. Por exemplo, se o parceiro for a Rede Gazeta, o setor de Televisão.<br>
-<br>
-A análise de 5 forças deve ser feita considerando também o parceiro, o aluno deve preencher o template disponibilizado. No link a seguir há indicações de como avaliar as 5 forças: https://rockcontent.com/br/blog/5-forcas-de-porter/_
+O Instituto de Pesquisas Tecnológicas(IPT) é um instituto  vinculado ao Governo do Estado de São Paulo que  colabora para o desenvolvimento nacional na criação de soluções tecnológicas para setores da economia, governos e sociedade em apoio à superação de desafios. O IPT atua principalmente em áreas como: pesquisa, desenvolvimento e inovação, serviços tecnológicos, serviços metrológicos e educação em tecnologia.</p>
+O diferencial do IPT está na sua capacidade de oferecer soluções de inovação aberta, apoiando seus clientes na criação de redes de parceiros para projetos de pesquisa, desenvolvimento e inovação (PD&I), conectando-os a instituições científicas, startups e empresas. O instituto também desenvolve tecnologias para processos e produtos, desde a escala de bancada até a escala piloto, e oferece suporte para a obtenção de recursos de fomento junto a agências federais e estaduais, como Finep, BNDES e FAPESP, além de ser credenciado pela Embrapii nos temas de Materiais Avançados e Processos Biotecnológicos.</p>
+O IPT adota uma abordagem multidisciplinar em seus serviços tecnológicos, combinando diferentes áreas de conhecimento para oferecer consultoria e avaliações técnicas, com isenção e rigor técnico, além de realizar ensaios e análises em diferentes escalas, desde microscópica até equipamentos de grande porte, desenvolvendo métodos sob medida conforme a demanda dos clientes. Esses elementos permitem ao IPT desenvolver soluções tecnológicas completas e suporte para projetos em diferentes estágios, desde a concepção até a implementação, sempre alinhado às necessidades específicas de seus parceiros e clientes.</p>
+Quanto à concorrência, destaca-se outros institutos de pesquisa, universidades, e centros de inovação que também atuam no desenvolvimento tecnológico e prestação de serviços técnicos. Entre esses concorrentes estão instituições como o Instituto Nacional de Tecnologia (INT), a Embrapa (Empresa Brasileira de Pesquisa Agropecuária), o SENAI-CIMATEC, e universidades que possuem núcleos de pesquisa tecnológica, como USP, UNICAMP, e UFRJ.</p>
+O Instituto Nacional de Tecnologia (INT), ligado ao Ministério da Ciência, Tecnologia e Inovações, atua em várias áreas industriais, oferecendo soluções tecnológicas em setores como energia, materiais e meio ambiente. Assim como o IPT, o INT oferece serviços de inovação e desenvolvimento tecnológico, além de consultorias especializadas, o que cria uma competição direta em mercados como o de inovação aberta e transferência de tecnologia. A Embrapa, com foco na pesquisa agropecuária, é uma referência em soluções tecnológicas para o agronegócio. Embora o IPT não tenha um foco na agricultura, a Embrapa compete em áreas correlatas, como biotecnologia e desenvolvimento de materiais aplicados à agricultura, criando uma sobreposição em projetos interdisciplinares que envolvem essas áreas.</p>
+ O SENAI-CIMATEC é uma das principais instituições de ensino e pesquisa aplicada do país, com forte atuação em tecnologia industrial, como automação, robótica, manufatura e energias renováveis. Por ter uma relação próxima com a indústria, o SENAI-CIMATEC disputa com o IPT projetos que envolvem inovação industrial e consultoria para o setor produtivo, impactando diretamente o mercado em que o IPT opera. </p>
 
-### 3.1.2. Análise SWOT (sprint 1)	
+As universidades com núcleos de pesquisa tecnológica, como USP, UNICAMP e UFRJ, também são concorrentes relevantes, pois desenvolvem projetos de pesquisa aplicada em diversas áreas, além de terem infraestrutura de laboratórios e pesquisadores capacitados. Esses núcleos de pesquisa universitários oferecem serviços similares ao IPT, como desenvolvimento de novas tecnologias, ensaios laboratoriais e consultoria para empresas, o que pressiona a competitividade do IPT em projetos de inovação acadêmico-empresarial.</p>
+Tendo em vista isso, o mercado no qual o IPT está inserido demonstra-se extremamente concorrido e cada vez mais focado em inovação aberta, digitalização e sustentabilidade.Ao mesmo tempo, o mercado está migrando para modelos de colaboração com empresas, startups e universidades em ecossistemas de inovação cada vez mais valorizados. O IPT precisa se adaptar às novas tecnologias emergentes, como inteligência artificial, big data e internet das coisas (IoT), além de priorizar soluções voltadas para sustentabilidade e eficiência energética. Logo, investir na expansão de parcerias, no desenvolvimento de novas tecnologias e na capacitação de profissionais, para manter sua relevância e competitividade frente a instituições de peso como INT, Embrapa, SENAI-CIMATEC e as principais universidades brasileiras torna-se essencial para esse mercado.</p>
 
-_A entrega deve ser realizada no formato de quadrante (template), semelhante ao template disponibilizado. Em forças e fraquezas considerar aspectos internos e em oportunidades e ameaças, aspectos externos. Essa análise deve ser feita com relação ao parceiro, por exemplo a Rede Gazeta._   
+Para melhor compreensão do contexto da indúdria foi realizada uma análise das 5 forças de Porter:</p>
+
+<div align="center">
+<sub><a name="f"></a>Figura X- 5 forças de porter IPT</sub>
+<img src="../assets/5_forcas_IPT.png" width="100%" alt="Foto 5 forças de porter IPT"/>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+<p>
+
+O **poder de barganha dos fornecedores** para o IPT é moderado. Apesar do instituto depender de insumos tecnológicos, equipamentos de alta tecnologia e softwares especializados, há uma diversidade de fornecedores no mercado que pode atender a essas necessidades. Isso possibilita a negociação de melhores preços e condições. No entanto, para itens altamente especializados e de difícil substituição, como certos equipamentos científicos e insumos de laboratório específicos, o poder de barganha dos fornecedores aumenta, impactando os custos e a flexibilidade do IPT. Portanto, o impacto dessa força é moderado, pois a variedade de opções reduz o poder dos fornecedores, mas a dependência de itens especializados o aumenta.
+
+Em relação à **ameaça de produtos substitutos**, o IPT se encontra em uma posição segura. A variedade de serviços oferecidos, que abrange várias áreas tecnológicas e científicas, torna difícil a substituição por produtos ou serviços equivalentes. A especialização e a capacidade de adaptação às demandas específicas de cada projeto reduzem essa ameaça, pois poucos concorrentes conseguem igualar ao conhecimento técnico e a qualidade dos serviços fornecidos pelo IPT. Logo, a ameaça de substitutos é considerada baixa, já que a instituição oferece serviços difíceis de replicar no mercado que está inserido.
+
+A **ameaça de novos entrantes** no mercado de pesquisa tecnológica é baixa para o IPT. A reputação consolidada ao longo de sua história, somada com a confiança que seus clientes depositam na qualidade dos serviços prestados, cria uma barreira significativa para novos competidores. Além disso, os altos custos de entrada no mercado, que exigem infraestrutura avançada, laboratórios especializados e capacidade técnica, tornam difícil para novos entrantes competirem diretamente. Portando, devido ao fato de o mercado ser altamente concorrido, com instituições como o INT, Embrapa, SENAI-CIMATEC e universidades estabelecidas, o a entrada de novos players é menos provável.
+
+A **rivalidade entre os concorrentes**no setor de pesquisa e inovação tecnológica é alta. O IPT enfrenta competição acirrada de outras grandes instituições de pesquisa, como o INT, Embrapa e centros universitários. Todas essas instituições competem por financiamento, projetos de pesquisa e parcerias com o setor privado. No entanto, a reputação e o longo histórico do IPT, juntamente com suas especialidades multidisciplinares e capacidade de execução de projetos em várias áreas, ajudam a manter sua posição e competitividade. Ainda assim, a rivalidade constante pressiona o IPT a continuar inovando e mantendo altos padrões de qualidade para se destacar no mercado.
+
+O **poder de barganha dos clientes** no caso do IPT é baixo. O instituto oferece uma vasta variedade de serviços especializados e personalizados para atender às necessidades de cada cliente, desde consultorias técnicas até desenvolvimento de produtos em escalas diversas. A abordagem multidisciplinar do IPT, combinada com sua capacidade de realizar análises complexas, cria uma dependência dos clientes em relação aos serviços prestados. Além disso, o reconhecimento da qualidade e confiabilidade dos resultados do IPT faz com que os clientes tenham poucas opções alternativas com o mesmo nível de qualidade, reduzindo o poder de barganha dos clientes.
+
+Em conclusão, o IPT opera em um mercado que se caracteriza por uma alta rivalidade, porém com baixa ameaça de substitutos, baixa possibilidade de novos entrantese e  pouco poder de barganha dos clientes, o que fortalece sua posição competitiva. No entanto, o poder moderado dos fornecedores junto a essa alta rivalidade no mercado exige que o IPT continue investindo em inovação e na manutenção de sua infraestrutura tecnológica para sustentar sua vantagem competitiva. Essas forças combinadas indicam que o IPT está bem posicionado no mercado, mas deve continuar atento às mudanças externas.
+
+### 3.1.2. Análise SWOT (sprint 1)
+
+&nbsp;&nbsp;&nbsp;&nbsp;A matriz SWOT é uma ferramenta de análises de mercado utilizada para identificar e analisar as forças (Strengths), fraquezas (Weaknesses), oportunidades (Opportunities) e ameaças (Threats) de uma empresa ou projeto. O objetivo dessa análise é oferecer uma visão clara e agrangente das condições internas e externas que podem impactar no desenvolvimento de um projeto e no desempenho da empresa, o que ajuda na formulação de estratégias eficientes para alcançar os objetivos empresariais.
+
+<div align="center">
+<sub>Figura X - Matriz Swot</sub><br>
+<img src="../assets/matriz_swot.png" width="80%" ><br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+#### Forças (Strengths)
+
+1. **Infraestrutura Avançada**
+   - O IPT conta com uma infraestrutura de ponta, com laboratórios que possuem equipamentos altamente tecnológicos para realizar pesquisas, ensaios, análises e testes. Essa infraestrutura é um dos maiores ativos da instituição, pois permite que o instituto garanta precisão e confiabilidade em seus serviços.
+   
+2. **Acesso à Verba**
+   - O IPT, por ser uma instituição pública, possui acesso à verbas governamentais que possibilitam o financiamento de grandes projetos. Além disso, as parcerias com o setor privado também ampliam o fluxo de recursos financeiros para inovação.
+
+3. **Equipe Especializada**
+   - Com uma equipe de grande diversidade acadêmica composta por especialistas em diferentes áreas tecnológicas, o IPT se destaca pela capacidade técnica e experiência em solucionar desafios complexos, desde problemas industriais até pesquisas de alto impacto.
+
+#### Fraquezas (Weaknesses)
+
+1. **Burocracia para o Desenvolvimento dos Projetos**
+   - Como uma instituição pública, o IPT enfrenta desafios relacionados à burocracia, o que pode acabar atrasando processos e aumentando o tempo necessário para iniciar, desenvolver e finalizar projetos.
+
+2. **Dependência de Recursos Públicos**
+   - Embora o IPT possua acesso a verbas, a dependência intrínseca de recursos públicos pode representar um problema, especialmente em momentos de instabilidade econômica e política no país, que podem acarretar em cortes de financiamento de verbas para ciência e tecnologia.
+
+#### Oportunidades (Opportunities)
+
+1. **Mercado da Indústria 4.0 em Expansão**
+   - Com o avanço da indústria 4.0 e o crescimento de novas tecnologias emergentes, como IoT e inteligência artificial, o IPT tem uma oportunidade única de expandir sua atuação e se posicionar como um dos líderes na implementação dessas tecnologias de alto nível no Brasil.
+
+2. **Alta Demanda**
+   - A crescente demanda por soluções tecnológicas avançadas e sustentáveis no setor industrial proporciona ao IPT uma grande oportunidade de se consolidar como referência na criação de soluções inovadoras.
+
+3. **Busca por Avanços Tecnológicos no Ambiente Industrial**
+   - Empresas buscam cada vez mais otimizar seus processos e reduzir custos por meio das inovações tecnológicas. O IPT está no centro desse mercado e está preparado para atender a essa crescente demanda, ainda mais com projetos voltados para a sustentabilidade, eficiência energética e minimização de custos.
+
+#### Ameaças (Threats)
+
+1. **Alterações de Regulação no Campo Industrial**
+   - Mudanças em regulamentações governamentais e normativas industriais podem acontecer, e afetam a maneira como o IPT opera e financia seus projetos. A necessidade de se adequar constantemente às novas regras pode gerar custos adicionais e não previstos no orçamento inicial de investimento financeiro e de tempo.
+
+2. **Equipamentos com Mau Funcionamento e Aparelhos Obsoletos**
+   - Alguns dos equipamentos utilizados no IPT podem ser obsoletos e exigem manutenções mais frequentemente. A falta de atualização constante pode prejudicar a competitividade da instituição no mercado brasileiro de pesquisas, principalmente porque labotatórios de pesquisa privados sofrem menos com equipamentos datatos e obsoletos e estão em constante atualização em seus equipamentos.
+
+3. **Concorrência com Outros Laboratórios de Pesquisa**
+   - O IPT enfrenta uma crescente concorrência tanto de instituições privadas quanto de laboratórios de pesquisa internacionais, que oferecer serviços com menos burocracia e maior agilidade, além de que podem estar tecnologicamente mais atualizados, com maior corpo acadêmico e acesso facilitado às inovações mais recentes do mercado.
 
 ### 3.1.3. Descrição da Solução a ser Desenvolvida (sprint 1)	
 
@@ -79,7 +155,76 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
 
 ### 3.1.5. Matriz de Riscos (sprint 1)	
 
-_A Matriz de Risco deve ser desenhada considerando o projeto que os alunos estão criando. Deve ser entregue no template disponível no drive da turma. Os alunos devem enumerar os riscos, distribuí-los na matriz e justificar suas decisões._     
+&nbsp;&nbsp;&nbsp;&nbsp;A Matriz de Risco é uma ferramenta utilizada para analisar e avaliar os potenciais riscos de um projeto. Esses riscos são organizados e classificados em uma matriz que analisa a probabilidade de ocorrência do risco e o impacto caso ele se concretize. Com isso, é possível realizar a análise de quais riscos devem ser priorizados, a partir do encontro entre a probabilidade e o impacto, permitindo assim uma melhor gestão do projeto.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Agora a Matriz de Oportunidades é uma ferramenta utilizada para identificar e avaliar as potenciais oportunidades de um projeto ou iniciativa. Essas oportunidades são organizadas e classificadas em uma matriz que considera a probabilidade de sua ocorrência e o impacto positivo que podem gerar, caso sejam aproveitadas, permitindo a visualização clara de quais delas têm o maior potencial de benefício para o projeto. A matriz auxilia na priorização das oportunidades que devem ser exploradas, contribuindo para uma gestão mais proativa e estratégica do projeto.
+
+#### Matriz de Riscos
+
+<div align="center">
+<sub>Figura X - Matriz de Riscos </sub><br>
+<img src="../assets/matriz_de_riscos.png" width="90%" ><br>
+<sup>Fonte: Os autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Prioridades dos Riscos:
+ - Baixa Prioridade:
+    1. Falta de comprometimento dos membros da equipe
+        - Impacto: O risco impactaria no projeto como um todo, pois diversos problemas podem ocorrer decorrentes desse risco, como deixar de fazer alguma tarefa ou até mesmo fazer de uma forma incorreta.
+        - Plano de Resposta ao Risco: Mitigar, reduzir a probabilidade e/ou o impacto da ameaça.
+    2. Má comunicação entre os membros da equipe
+        - Impacto: Quando há uma falta de comunicação, há também uma maior probabilidade de mal-entendidos e falta de alinhamento entre as tarefas, resultando em uma entrega ineficaz ou incorreta.
+        - Plano de Resposta ao Risco: Mitigar, reduzir a probabilidade e/ou o impacto da ameaça.
+    3. Falta de conhecimento técnico dos membros da equipe
+        - Impacto: O risco impactaria no projeto como um todo, pois como não há conhecimento técnico se torna impossível realizar o projeto.
+        - Plano de Resposta ao Risco: Mitigar, reduzir a probabilidade e/ou o impacto da ameaça.
+
+ - Média Prioridade:
+    1. Sistema não ser impermeável
+        - Impacto: O risco teria impacto direto no MVP do projeto, pois a impermeabilidade é uma das exigências do parceiro.
+        - Plano de Resposta ao Risco: Mitigar, reduzir a probabilidade e/ou o impacto da ameaça.
+    2. Quebra da LGPD
+        - Impacto: O risco teria impacto severo tanto na imagem do grupo quanto na do Inteli, além de resultar em possíveis sanções legais.
+        - Plano de Resposta ao Risco: Mitigar, reduzir a probabilidade e/ou o impacto da ameaça.
+ - Alta Prioridade:
+    1. Falha técnica no circuiro elétrico
+        - Impacto: O risco teria impacto no projeto como um todo, pois impediria o andamento do projeto inteiro.
+        - Plano de Resposta ao Risco: Mitigar, reduzir a probabilidade e/ou o impacto da ameaça.
+    2. Mudança de opinião do parceiro
+        - Impacto: O risco teria impacto no projeto afetando o escopo e o cronograma. Essas alterações podem exigir revisões no projeto, mudanças nas funcionalidades já desenvolvidas, ou até mesmo a redefinição completa de certas partes do projeto.
+        - Plano de Resposta ao Risco: Mitigar, reduzir a probabilidade e/ou o impacto da ameaça.
+    3. Escolha inadequada de peças para o circuito
+        - Impacto: O risco teria impacto no projeto como um todo, pois afetaria a qualidade da entrega, assim causando também uma insatisfação no parceiro.
+        - Plano de Resposta ao Risco: Mitigar, reduzir a probabilidade e/ou o impacto da ameaça.
+<br>
+<br>
+
+<div align="center">
+<sub>Figura X - Matriz de Oportunidades </sub><br>
+<img src="../assets/matriz_de_oportunidades.png" width="90%" ><br>
+<sup>Fonte: Os autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Prioridades das Oportunidades:
+ - Média Prioridade:
+    1. Documentação detalhada do projeto
+        - Impacto: Facilita a manutenção ou a implementação de *features* no futuro do projeto.
+        - Plano de Resposta à Oportunidade: Aumentar, aumentar a probabilidade e/ou o impacto da oportunidade.
+    2. Rede de Networking
+        - Impacto: Com um networking bem-sucedido pode abrir portas para futuras colaborações, proporcionar acesso a novas oportunidades de carreira, e fortalecer a reputação dos profissionais e da organização.
+        - Plano de Resposta à Oportunidade: Aumentar, aumentar a probabilidade e/ou o impacto da oportunidade.
+    3. Equipe em geral adquirir um grande conhecimento técnico
+        - Impacto: Um aumento na competência técnica permitiria à equipe enfrentar desafios complexos com maior eficiência, resultando em soluções mais inovadoras e eficazes.
+        - Plano de Resposta à Oportunidade: Aumentar, aumentar a probabilidade e/ou o impacto da oportunidade.
+    4. Melhoria na comunicação interna de equipe
+        - Impacto: Com uma comunicação interna boa e efetiva, acaba reduzindo mal-entendidos e também aumentando a eficiência da equipe.
+        - Plano de Resposta à Oportunidade: Aumentar, aumentar a probabilidade e/ou o impacto da oportunidade.
+    5. Rápido entrosamento da equipe
+        - Impacto: Com uma equipe bem entrosada, a comunicação flui melhor, as tarefas são realizadas de forma mais coordenada, o que contribui para a produção de resultados de maior qualidade no projeto.
+        - Plano de Resposta à Oportunidade: Aumentar, aumentar a probabilidade e/ou o impacto da oportunidade.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Por fim, a análise completa dos possíveis riscos que podem influenciar o desenvolvimento da solução IoT é facilitada pela Matriz de Riscos. Ao identificar os riscos com base em seu impacto e probabilidade de ocorrência, é possível estabelecer uma ordem de prioridades para as ameaças. Além disso, a Matriz de Riscos também permite identificar e explorar oportunidades que podem potencialmente beneficiar o projeto. Assim, além de prever ameaças, a matriz também serve como um guia para aproveitar ao máximo as condições favoráveis, contribuindo para o alcance dos objetivos e o sucesso do projeto.
+
 
 ### 3.1.6. Política de Privacidade de acordo com a LGPD
 
@@ -243,7 +388,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 ## 3.4. Resultados	
 
-_Nesta seção, detalhe os resultados obtidos com a implementação, de acordo com o disposto nas subseções._
+Nesta seção, iremos detalhar os resultados obtidos com a implementação, visando mostrar passo a passo como foi o desenvolvimento do projeto de acordo com as devidas subseções.
 
 ### 3.4.1.Protótipo Inicial do Projeto usando o Simulador Wokwi (sprint 1)
 
@@ -294,7 +439,14 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 _Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site: <br>
 LUCK, Heloisa. Liderança em gestão escolar. 4. ed. Petrópolis: Vozes, 2010. <br>
 SOBRENOME, Nome. Título do livro: subtítulo do livro. Edição. Cidade de publicação: Nome da editora, Ano de publicação. <br>
+
+NAPOLEÃO, B. M. (2019). Matriz de Riscos: Matriz de Probabilidade e Impacto. Disponível em: https://ferramentasdaqualidade.org/matriz-de-riscos-matriz-de-probabilidade-e-impacto/. Acesso em: 17 out. 2024.
+
 Disponível em: https://adalove.inteli.edu.br/feed. Acesso em: 1 out. 2023 <br>
 Disponível em: LINK DO SITE. Acesso em: Dia Mês Ano_
 
+
 INTELI - Instituto de Tecnologia e Liderança. Elétron [projeto na internet]. São Paulo; 2023 [acesso em 16 out. 2024]. Disponível em: https://github.com/InteliProjects/2023M4T9Inteli-grupo4/blob/main/document/documentacao.md
+
+1 - DOS, C. Instituto de Pesquisas Tecnológicas do Estado de São Paulo. Disponível em: <https://pt.wikipedia.org/wiki/Instituto_de_Pesquisas_Tecnol%C3%B3gicas_do_Estado_de_S%C3%A3o_Paulo>. Acesso em: 16 out. 2024.
+
