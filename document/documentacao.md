@@ -151,7 +151,66 @@ Em conclusão, o IPT opera em um mercado que se caracteriza por uma alta rivalid
 	
 ### 3.1.4. Value Proposition Canvas (sprint 1)	
 
-_O Canvas da proposta de valor deve ser feito considerando a solução que vocês estão desenvolvendo. Usar o template disponível no drive da turma._     
+&nbsp;&nbsp;&nbsp;&nbsp;O Value Proposition Canvas é uma ferramenta visual utilizada para ajudar a desenvolver e alinhar a proposta de valor de um produto ou serviço às necessidades dos clientes. Ele é dividido em duas áreas principais: o Perfil do Cliente e o Mapa de Valor.
+
+&nbsp;&nbsp;&nbsp;&nbsp;No Perfil do Cliente, são analisadas as tarefas que o cliente precisa realizar (jobs), os problemas ou desafios que ele enfrenta (pains) e os benefícios ou resultados que ele deseja alcançar (gains). Isso ajuda a entender com maior profundidade o que realmente importa para o cliente e quais são suas principais preocupações e desejos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Já o Mapa de Valor descreve como o produto ou serviço(Products & services) atende a essas necessidades. Aqui são detalhados os produtos e serviços oferecidos, como eles ajudam a resolver os problemas do cliente (Pain relievers) e como eles criam valor adicional, gerando benefícios que o cliente valoriza (Gain creators).
+
+&nbsp;&nbsp;&nbsp;&nbsp;O objetivo do Value Proposition Canvas é garantir que a solução desenvolvida esteja diretamente conectada às dores e necessidades do cliente, oferecendo um valor claro e relevante. Ele ajuda a identificar se a proposta de valor realmente faz sentido para o cliente, focado em entregar uma solução que resolva seus problemas e maximize os benefícios desejados.
+<div align="center">
+<sub>Figura X - Value Proposition Canvas</sub><br>
+<img src="../assets/ValuePropositionCanvas.png" width="80%" ><br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+#### 1. Customer Profile(Perfil do usuário)
+##### Pains(Dores)
+1.  Dificuldade de planejar trocas ou manutenção por falta de dados
+Sem monitoramento contínuo, a equipe de manutenção depende de ciclos predefinidos ou de diagnósticos manuais, o que muitas vezes resulta em manutenções mal planejadas ou desnecessárias. A solução IoT resolve esse problema fornecendo dados em tempo real, possibilitando decisões baseadas em evidências, o que resulta em planejamento otimizado e maior eficiência operacional.
+2.  Falta de monitoramento contínuo, levando a manutenções corretivas mais caras e demoradas
+Sem um sistema de monitoramento contínuo, a equipe de manutenção muitas vezes só percebe problemas quando o equipamento já está danificado ou funcionando abaixo do ideal. Isso resulta em manutenções corretivas, que são mais caras e demoradas do que as manutenções preventivas. Além disso, a interrupção causada pela falha do equipamento pode impactar diretamente as operações laboratoriais, gerando atrasos nas pesquisas e aumento de custos operacionais. A ausência de dados em tempo real também dificulta o planejamento adequado das intervenções, aumentando o risco de tempos de inatividade longos e não programados.
+
+3. Risco de falhas inesperadas que impactam a produtividade
+O risco de falhas inesperadas em equipamentos é elevado quando não há um sistema de monitoramento eficiente. Equipamentos críticos podem falhar subitamente, paralisando processos de laboratório e comprometendo prazos de projetos importantes. Além do impacto direto na produtividade, as falhas inesperadas podem gerar custos significativos, tanto pela substituição de componentes quanto pelo tempo ocioso causado pela interrupção das atividades. Sem monitoramento, essas falhas não são previstas e corrigidas a tempo, gerando uma cadeia de problemas que poderia ser evitada com uma solução de IoT que acompanhe continuamente as condições dos equipamentos.
+##### Gains(ganhos)
+1. Redução dos custos de manutenção, evitando manutenções corretivas
+A solução permite que a maioria das falhas seja prevista com antecedência, o que reduz a necessidade de reparos de emergência, normalmente mais caros e que causam longos períodos de inatividade. Manutenções preventivas são agendadas com base no estado real do equipamento, otimizando o ciclo de manutenção e evitando gastos desnecessários com consertos urgentes.
+2. Redução do tempo de inatividade não planejado com ações preventivas automáticas
+Com o monitoramento contínuo e a geração de alertas automáticos, o sistema detecta problemas potenciais antes que se tornem críticos. A partir daí, ações preventivas são recomendadas e podem ser agendadas para momentos em que o impacto sobre a operação seja mínimo. Isso resulta em uma diminuição significativa do tempo de inatividade não planejado, garantindo maior disponibilidade dos equipamentos.
+3. Aumento da vida útil dos equipamentos com monitoramento contínuo
+Ao monitorar constantemente o estado dos equipamentos, o sistema de IoT ajuda a prolongar a vida útil das máquinas, uma vez que falhas catastróficas são evitadas, e o uso inadequado é corrigido rapidamente. Intervenções preventivas ajudam a manter as máquinas em condições ideais de funcionamento, evitando que pequenos problemas se agravem.
+4. Melhoria da eficiência operacional com menos tempo de inatividade não planejado
+A redução de paradas inesperadas significa que os processos laboratoriais podem continuar sem interrupções, melhorando a eficiência geral das operações. Isso é especialmente importante em ambientes de laboratório, onde o tempo de inatividade pode prejudicar a continuidade das pesquisas e gerar atrasos nos resultados.
+
+##### Customer Jobs(Tarefas do cliente)
+
+1. Monitoramento do estado e da vida útil para evitar falhas e minimizar paradas
+A principal função do sistema de IoT é monitorar o estado e o desempenho dos equipamentos continuamente, fornecendo alertas quando o desempenho começa a cair ou se aproxima do fim da vida útil. Isso permite que intervenções sejam realizadas antes de qualquer falha, minimizando paradas inesperadas e maximizando o tempo produtivo das máquinas.
+2. Cumprimento de requisitos de manutenção preventiva e regulatórios
+Muitos equipamentos de laboratório estão sujeitos a regulamentos rigorosos quanto à manutenção e operação, especialmente quando usados em pesquisas críticas. A solução de IoT garante que os equipamentos estejam sempre dentro dos padrões operacionais exigidos, gerando relatórios que facilitam o cumprimento das normas de manutenção preventiva e regulatória.
+#### 2. Value Map (Mapa de Valor):
+##### Pain relievers(Aliviadores de Dores)
+1.  Planejamento preciso para substituições ou reparos com base em dados reais
+O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste de cada equipamento. Isso possibilita previsões exatas sobre a vida útil restante das máquinas, permitindo que os gestores planejem substituições ou reparos com base em informações confiáveis. Dessa forma, evita-se tanto a substituição prematura de equipamentos que ainda têm vida útil quanto a manutenção atrasada de equipamentos que estão perto do fim de sua capacidade operacional.
+2. Redução dos custos de manutenção, evitando manutenções corretivas
+A solução permite que a maioria das falhas seja prevista com antecedência, o que reduz a necessidade de reparos de emergência, normalmente mais caros e que causam longos períodos de inatividade. Manutenções preventivas são agendadas com base no estado real do equipamento, otimizando o ciclo de manutenção e evitando gastos desnecessários com consertos urgentes.
+3. Redução do tempo de inatividade não planejado com ações preventivas automáticas
+Com o monitoramento contínuo e a geração de alertas automáticos, o sistema detecta problemas potenciais antes que se tornem críticos. A partir daí, ações preventivas são recomendadas e podem ser agendadas para momentos em que o impacto sobre a operação seja mínimo. Isso resulta em uma diminuição significativa do tempo de inatividade não planejado, garantindo maior disponibilidade dos equipamentos.
+##### Products & Services(Aliviadores de Dores)
+1. Aplicação de IOT para o monitoramento de condição de equipamentos de laboratório.
+A aplicação de IoT (Internet of Things) para o monitoramento de condição de equipamentos de laboratório envolve o uso de sensores conectados a uma rede que coleta, processa e transmite dados em tempo real sobre o estado dos equipamentos. Esses sensores podem monitorar diversas condições, como temperatura, vibração, tempo de uso e outros parâmetros críticos que indicam o desempenho e a saúde das máquinas.
+Com o monitoramento contínuo, é possível prever falhas, realizar manutenções preventivas e otimizar o tempo de vida útil dos equipamentos. A IoT permite que os gestores de laboratório acompanhem remotamente as condições dos dispositivos, recebam alertas automáticos quando algum parâmetro estiver fora do padrão e gerem relatórios detalhados para melhorar o planejamento da manutenção. Isso resulta em menor tempo de inatividade, redução de custos operacionais e maior eficiência nos processos laboratoriais.
+##### Gains Creator(Criadores de ganho)
+1. Solução de baixo custo para monitoramento contínuo e independente
+A solução de IoT oferecida é projetada para ser acessível, proporcionando monitoramento contínuo das condições dos equipamentos, sem a necessidade de alocação constante de recursos humanos. Sensores de baixo custo conectados a uma plataforma central monitoram parâmetros críticos (como temperatura, vibração e horas de operação) 24 horas por dia, 7 dias por semana. Isso elimina a necessidade de inspeções manuais frequentes, permitindo um sistema autônomo que coleta e transmite dados em tempo real.
+2. Melhor organização da equipe de manutenção com planejamento proativo
+Com a integração de IoT, os dados dos equipamentos são analisados e disponibilizados para a equipe de manutenção, permitindo um planejamento mais eficiente. Ao invés de manutenções corretivas que interrompem o funcionamento inesperadamente, as intervenções são agendadas de forma proativa, quando necessário, com base no desgaste real dos componentes. Isso otimiza o uso dos técnicos, evitando sobrecarga e reduzindo o tempo ocioso causado por falhas não previstas.
+3. Planejamento preciso para substituições ou reparos com base em dados reais
+O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste de cada equipamento. Isso possibilita previsões exatas sobre a vida útil restante das máquinas, permitindo que os gestores planejem substituições ou reparos com base em informações confiáveis. Dessa forma, evita-se tanto a substituição prematura de equipamentos que ainda têm vida útil quanto a manutenção atrasada de equipamentos que estão perto do fim de sua capacidade operacional.
+#### Conclusão
+Em conclusão, a aplicação do Value Proposition Canvas ao contexto de monitoramento de equipamentos laboratoriais por meio de IoT é fundamental para alinhar a proposta de valor às reais necessidades do cliente. Ao identificar as dores e desafios, como a falta de monitoramento contínuo e o risco de falhas inesperadas, o Canvas permite o desenvolvimento de uma solução que não só alivia esses problemas, mas também cria valor tangível para o cliente, como a redução de custos operacionais, aumento da eficiência e prolongamento da vida útil dos equipamentos. A implementação de uma solução IoT acessível e autônoma, que oferece monitoramento contínuo e facilita o planejamento proativo da manutenção, transforma a maneira como os laboratórios gerenciam seus ativos, garantindo maior produtividade e eficiência.
+    
 
 ### 3.1.5. Matriz de Riscos (sprint 1)	
 
