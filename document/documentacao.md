@@ -79,7 +79,7 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
 
 ### 3.1.5. Matriz de Riscos (sprint 1)	
 
-&nbsp;&nbsp;&nbsp;&nbsp;A Matriz de Risco é ferramenta utilizada para analisar e avaliar os potenciais riscos de um projeto. Esses riscos são organizados e classificados em uma matriz que analisa a probabilidade de ocorrência do risco e o impacto caso ele se concretize. Com isso, é possível realizar a análise de quais riscos devem ser priorizados, a partir do encontro entre a probabilidade e o impacto, permitindo assim uma melhor gestão do projeto.
+&nbsp;&nbsp;&nbsp;&nbsp;A Matriz de Risco é uma ferramenta utilizada para analisar e avaliar os potenciais riscos de um projeto. Esses riscos são organizados e classificados em uma matriz que analisa a probabilidade de ocorrência do risco e o impacto caso ele se concretize. Com isso, é possível realizar a análise de quais riscos devem ser priorizados, a partir do encontro entre a probabilidade e o impacto, permitindo assim uma melhor gestão do projeto.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Agora a Matriz de Oportunidades é uma ferramenta utilizada para identificar e avaliar as potenciais oportunidades de um projeto ou iniciativa. Essas oportunidades são organizadas e classificadas em uma matriz que considera a probabilidade de sua ocorrência e o impacto positivo que podem gerar, caso sejam aproveitadas, permitindo a visualização clara de quais delas têm o maior potencial de benefício para o projeto. A matriz auxilia na priorização das oportunidades que devem ser exploradas, contribuindo para uma gestão mais proativa e estratégica do projeto.
 
