@@ -82,6 +82,8 @@ A **rivalidade entre os concorrentes**no setor de pesquisa e inovação tecnoló
 
 O **poder de barganha dos clientes** no caso do IPT é baixo. O instituto oferece uma vasta variedade de serviços especializados e personalizados para atender às necessidades de cada cliente, desde consultorias técnicas até desenvolvimento de produtos em escalas diversas. A abordagem multidisciplinar do IPT, combinada com sua capacidade de realizar análises complexas, cria uma dependência dos clientes em relação aos serviços prestados. Além disso, o reconhecimento da qualidade e confiabilidade dos resultados do IPT faz com que os clientes tenham poucas opções alternativas com o mesmo nível de qualidade, reduzindo o poder de barganha dos clientes.
 
+Em conclusão, o IPT opera em um mercado que se caracteriza por uma alta rivalidade, porém com baixa ameaça de substitutos, baixa possibilidade de novos entrantese e  pouco poder de barganha dos clientes, o que fortalece sua posição competitiva. No entanto, o poder moderado dos fornecedores junto a essa alta rivalidade no mercado exige que o IPT continue investindo em inovação e na manutenção de sua infraestrutura tecnológica para sustentar sua vantagem competitiva. Essas forças combinadas indicam que o IPT está bem posicionado no mercado, mas deve continuar atento às mudanças externas.
+
 ### 3.1.2. Análise SWOT (sprint 1)
 
 &nbsp;&nbsp;&nbsp;&nbsp;A matriz SWOT é uma ferramenta de análises de mercado utilizada para identificar e analisar as forças (Strengths), fraquezas (Weaknesses), oportunidades (Opportunities) e ameaças (Threats) de uma empresa ou projeto. O objetivo dessa análise é oferecer uma visão clara e agrangente das condições internas e externas que podem impactar no desenvolvimento de um projeto e no desempenho da empresa, o que ajuda na formulação de estratégias eficientes para alcançar os objetivos empresariais.
@@ -132,7 +134,6 @@ O **poder de barganha dos clientes** no caso do IPT é baixo. O instituto oferec
 
 3. **Concorrência com Outros Laboratórios de Pesquisa**
    - O IPT enfrenta uma crescente concorrência tanto de instituições privadas quanto de laboratórios de pesquisa internacionais, que oferecer serviços com menos burocracia e maior agilidade, além de que podem estar tecnologicamente mais atualizados, com maior corpo acadêmico e acesso facilitado às inovações mais recentes do mercado.
-
 
 ### 3.1.3. Descrição da Solução a ser Desenvolvida (sprint 1)	
 
