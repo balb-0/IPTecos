@@ -95,7 +95,7 @@ _A Matriz de Risco deve ser desenhada considerando o projeto que os alunos estã
 
 #### 3.1.6.3 Quais são os dados coletados
 
-&nbsp;&nbsp;&nbsp;&nbsp;Foram coletados dados como nome, CPF, cargo no IPT, além de dados não fornecidos diretamente pelo usuário, como IP e localização. Além disso, dados de sensores, incluindo temperatura, pressão e vibração, também foram coletados.
+&nbsp;&nbsp;&nbsp;&nbsp;Foram coletados dados como nome, *e-mail*, cargo no IPT, além de dados não fornecidos diretamente pelo usuário, como IP e localização. Além disso, dados de sensores, incluindo temperatura, pressão e vibração, também foram coletados.
 
 #### 3.1.6.4 Onde os dados são coletados 
 
