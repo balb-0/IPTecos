@@ -129,7 +129,23 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
 <sup>Fonte: Os autores (2024)</sup>
 </div>
 
-
+&nbsp;&nbsp;&nbsp;&nbsp;Prioridades das Oportunidades:
+ - Média Prioridade:
+    1. Documentação detalhada do projeto
+        - Impacto: Facilita a manutenção ou a implementação de *features* no futuro do projeto.
+        - Plano de Resposta à Oportunidade: Aumentar, aumentar a probabilidade e/ou o impacto da oportunidade.
+    2. Rede de Networking
+        - Impacto: Com um networking bem-sucedido pode abrir portas para futuras colaborações, proporcionar acesso a novas oportunidades de carreira, e fortalecer a reputação dos profissionais e da organização.
+        - Plano de Resposta à Oportunidade: Aumentar, aumentar a probabilidade e/ou o impacto da oportunidade.
+    3. Equipe em geral adquirir um grande conhecimento técnico
+        - Impacto: Um aumento na competência técnica permitiria à equipe enfrentar desafios complexos com maior eficiência, resultando em soluções mais inovadoras e eficazes.
+        - Plano de Resposta à Oportunidade: Aumentar, aumentar a probabilidade e/ou o impacto da oportunidade.
+    4. Melhoria na comunicação interna de equipe
+        - Impacto: Com uma comunicação interna boa e efetiva, acaba reduzindo mal-entendidos e também aumentando a eficiência da equipe.
+        - Plano de Resposta à Oportunidade: Aumentar, aumentar a probabilidade e/ou o impacto da oportunidade.
+    5. Rápido entrosamento da equipe
+        - Impacto: Com uma equipe bem entrosada, a comunicação flui melhor, as tarefas são realizadas de forma mais coordenada, o que contribui para a produção de resultados de maior qualidade no projeto.
+        - Plano de Resposta à Oportunidade: Aumentar, aumentar a probabilidade e/ou o impacto da oportunidade.
 
 ### 3.1.6. Política de Privacidade de acordo com a LGPD (sprint 1)	
 
