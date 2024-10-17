@@ -226,36 +226,65 @@ _O Canvas da proposta de valor deve ser feito considerando a solução que você
 &nbsp;&nbsp;&nbsp;&nbsp;Por fim, a análise completa dos possíveis riscos que podem influenciar o desenvolvimento da solução IoT é facilitada pela Matriz de Riscos. Ao identificar os riscos com base em seu impacto e probabilidade de ocorrência, é possível estabelecer uma ordem de prioridades para as ameaças. Além disso, a Matriz de Riscos também permite identificar e explorar oportunidades que podem potencialmente beneficiar o projeto. Assim, além de prever ameaças, a matriz também serve como um guia para aproveitar ao máximo as condições favoráveis, contribuindo para o alcance dos objetivos e o sucesso do projeto.
 
 
-### 3.1.6. Política de Privacidade de acordo com a LGPD (sprint 1)	
+### 3.1.6. Política de Privacidade de acordo com a LGPD
 
-_A Política de privacidade para o projeto de acordo com a LGPD deve ser escrita considerando o projeto que os alunos estão criando. Os pontos a seguir precisam ser apresentados. O aluno pode utilizar  o Gerador de Política de Privacidade (https://www.nuvemshop.com.br/ferramentas/gerador-politica-de-privacidade), criado pela Nuvemshop e, de acordo com a empresa, já adaptado a LGPD para ter uma prévia e ajustar de acordo com o seu projeto._
+&nbsp;&nbsp;&nbsp;&nbsp;A Política de Privacidade é um documento importante no contexto de colaboração entre o IPTecos — o Grupo 03 do 4º módulo de 2024 da Turma 12 de alunos do Inteli — e o Instituto de Pesquisas Tecnológicas (IPT) dada a necessidade de coleta e análise de dados. Esse documento serve para assegurar aos usuários, colaboradores e parceiros, enquanto titulares dos dados, que seus dados pessoais estão sendo tratados com respeito e de acordo com as Lei Geral de Proteção de Dados (LGPD).
 
 #### 3.1.6.1 Informações gerais sobre a empresa / organização
 
+&nbsp;&nbsp;&nbsp;&nbsp;O Instituto de Tecnologia e Liderança (Inteli), pessoa jurídica de direito privado, está localizada na Av. Prof. Almeida Prado, 520 - Butantã, São Paulo - SP, 05508-070, e inscrita no CNPJ/MF sob o nº 28.226.170/0001-08. A equipe IPTecos valoriza a privacidade e a segurança dos dados de todos os parceiros, colaboradores e usuários relacionados ao projeto desenvolvido.
+
 #### 3.1.6.2 Informações sobre o tratamento de dados
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os dados pessoais coletados serão tratados com o objetivo de gerenciar o relacionamento com o usuário, melhorar a experiência na plataforma e garantir a segurança dessa aplicação. Além disso, os dados coletados via sensores conforme descrito no RF1 (Requisitos funcionais os quais estão descritos na seção 3.3.1).
 
 #### 3.1.6.3 Quais são os dados coletados
 
+&nbsp;&nbsp;&nbsp;&nbsp;Foram coletados dados como nome, *e-mail*, cargo no IPT, além de dados não fornecidos diretamente pelo usuário, como IP e localização. Além disso, dados de sensores, incluindo temperatura, pressão e vibração, também foram coletados.
+
 #### 3.1.6.4 Onde os dados são coletados 
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os dados são coletados através da plataforma *web* desenvolvida, bem como diretamente dos sensores conectados ao sistema produzido.
 
 #### 3.1.6.5 Para quais finalidades os dados serão utilizadas
 
+&nbsp;&nbsp;&nbsp;&nbsp;Os dados são utilizados para proteção da plataforma *web*, identificação do usuário, monitoramento e análise de condições ambientais através dos sensores.
+
 #### 3.1.6.6 Onde os dados ficam armazenados 
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os dados ficam armazenados na nuvem e em servidores locais, para processamento imediato dos dados coletados pelos sensores.
 
 #### 3.1.6.7 Qual o período de armazenamento dos dados (retenção)
 
-#### 3.1.6.8 Uso de cookies e/ou tecnologias semelhantes
+&nbsp;&nbsp;&nbsp;&nbsp;O período de armazenamento dos dados é de 3 meses, podendo variar conforme a necessidade e sempre com avisos prévios.
+
+#### 3.1.6.8 Uso de *cookies* e/ou tecnologias semelhantes
+
+&nbsp;&nbsp;&nbsp;&nbsp;Não são utilizados *cookies* ou tecnologias semelhantes na plataforma *web* desenvolvida.
 
 #### 3.1.6.9 Com quem esses dados são compartilhados (parceiros, fornecedores, subcontratados)
 
+&nbsp;&nbsp;&nbsp;&nbsp;Os dados são compartilhados com o IPT, possivelmente com a empresa provedora do servidor *cloud*, e com dispositivos conectados à rede IoT, seguindo as diretrizes de segurança e privacidade.
+
 #### 3.1.6.10 Informações sobre medidas de segurança adotadas pela empresa
+
+&nbsp;&nbsp;&nbsp;&nbsp;Serão adotadas medidas técnicas e organizacionais adequadas para proteger os dados pessoais, conforme previsto na LGPD, incluindo criptografia e protocolos de segurança para a transmissão de dados entre sensores e nossa plataforma.
 
 #### 3.1.6.11 Orientações sobre como a empresa/organização atende aos direitos dos usuários
 
+&nbsp;&nbsp;&nbsp;&nbsp;Os usuários podem exercer seus direitos entrando em contato conosco através do e-mail parcerias@inteli.edu.br. O time IPTecos garante a transparência e o acesso aos dados pessoais, bem como a correção e eliminação dos mesmos quando solicitado.
+
 #### 3.1.6.12 Informações sobre como o titular de dados pode solicitar e exercer os seus direitos
+
+&nbsp;&nbsp;&nbsp;&nbsp;O titular dos dados pode solicitar acesso, correção, eliminação, entre os outros direitos previtos pela LGPD, entrando em contato através do e-mail parcerias@inteli.edu.br. É garantido pelo time IPTecos a resposta de todas as solicitações em um prazo razoável e conforme a legislação aplicável.
 
 #### 3.1.6.13 Informações de contato do Data Protection Officer (DPO) ou encarregado de proteção de dados da organização
 
+&nbsp;&nbsp;&nbsp;&nbsp;O IPTecos está comprometido com a transparência e a proteção dos dados pessoais de seus usuários, clientes, parceiros e fornecedores. Para garantir que todos os processos relacionados ao tratamento de dados pessoais estejam em conformidade com a Lei Geral de Proteção de Dados (LGPD), é possível o contato com o Encarregado de Proteção de Dados (Data Protection Officer - DPO), responsável por supervisionar todas as atividades relacionadas ao tratamento de dados pessoais, assegurando que a conformidade com as leis de proteção de dados aplicáveis, e atuando como ponto de contato entre o IPTecos, os titulares dos dados e a Autoridade Nacional de Proteção de Dados (ANPD).
+
+&nbsp;&nbsp;&nbsp;&nbsp;Para entrar em contato com o DPO, o titular dos dados pode enviar um e-mail para parcerias@inteli.edu.br, detalhando o motivo do contato e fornecendo informações suficientes para que seja possível identificar os dados nos sistemas e atender à solicitação de forma eficiente. O DPO estará à disposição para esclarecer dúvidas, receber reclamações ou sugestões, e tratar de quaisquer questões relacionadas à proteção de dados pessoais.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Reforça-se, por fim, o compromisso do IPTecos com a privacidade e a segurança dos dados pessoais coletados, de forma que o time se coloca à disposição para ajudar em qualquer questão relacionada à proteção desses dados.
 
 ### 3.1.7. Bill of Material (BOM) (sprint 1)
 _BOM (Bill of Material) pode ser definido como uma lista completa de materiais, que detalha todos os itens necessários para construir, fabricar ou reparar um produto. Deve-se preencher o template fornecido.
@@ -416,6 +445,8 @@ NAPOLEÃO, B. M. (2019). Matriz de Riscos: Matriz de Probabilidade e Impacto. Di
 Disponível em: https://adalove.inteli.edu.br/feed. Acesso em: 1 out. 2023 <br>
 Disponível em: LINK DO SITE. Acesso em: Dia Mês Ano_
 
+
+INTELI - Instituto de Tecnologia e Liderança. Elétron [projeto na internet]. São Paulo; 2023 [acesso em 16 out. 2024]. Disponível em: https://github.com/InteliProjects/2023M4T9Inteli-grupo4/blob/main/document/documentacao.md
+
 1 - DOS, C. Instituto de Pesquisas Tecnológicas do Estado de São Paulo. Disponível em: <https://pt.wikipedia.org/wiki/Instituto_de_Pesquisas_Tecnol%C3%B3gicas_do_Estado_de_S%C3%A3o_Paulo>. Acesso em: 16 out. 2024.
 
-‌
