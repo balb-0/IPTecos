@@ -353,6 +353,12 @@ _BOM (Bill of Material) pode ser definido como uma lista completa de materiais, 
 
 Personas são perfis semifictícios que representam os usuários ideais de um produto ou serviço.Ao utilizar personas, as equipes de projeto conseguem direcionar suas soluções de maneira mais eficaz, garantindo que cada funcionalidade atenda diretamente às expectativas e necessidades dos usuários. Isso não apenas facilita o design de experiências mais intuitivas e agradáveis, mas também ajuda a alinhar os esforços das diversas áreas envolvidas no projeto. Dessa forma, as personas se tornam uma ferramenta para identificar problemas, explorar oportunidades e aumentar as chances de sucesso da solução desenvolvida. Dito isso, foram desenvolvidas duas personas para a problemática traga pelo IPT:
 
+<div align="center">
+<sub><a name="f"></a>Figura X- Persona 1</sub>
+<img src="..\assets\Persona_Alana_Martisn.png" width="100%" alt="Foto Persona 1"/>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+<p>
 
 ### 3.2.2. Jornada do Usuário e Storyboard (sprint 2)	
 
