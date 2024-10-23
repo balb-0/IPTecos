@@ -361,6 +361,17 @@ Dito isso, foram desenvolvidas duas personas para a problemática traga pelo IPT
 </div>
 <p>
 
+Para um entender de forma mais profunda o comportamento, as necessidades, os pensamentos e os sentimentos da persona, foi desenvolvido um mapa de empatia. Esse mapa serve para desenvolvimento do projeto com o pensamento no lugar do usuário, permitindo que se compreenda melhor como ele enxerga o mundo, quais são suas dores, expectativas e motivações.</br>
+
+<div align="center">
+<sub><a name="f"></a>Figura X- Mapa de empatia - Alana</sub></br>
+<img src="..\assets\Alana_MapEmpatia.png" width="70%" alt="Mapa Empatia Alana"/></br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+<p>
+
+Em conclusão, as personas desenvolvidas para o projeto do IPT proporcionam uma visão clara e focada dos usuários ideais, permitindo que as soluções sejam criadas de maneira alinhada às suas necessidades. Com base nessas representações, as equipes podem trabalhar de forma mais integrada e eficiente, garantindo que o produto final seja útil, acessível e capaz de resolver os problemas propostos. Através do uso dessas personas, o processo de desenvolvimento se torna mais orientado e preciso, contribuindo para um resultado que não apenas atende, mas supera as expectativas dos usuários.
+
 ### 3.2.2. Jornada do Usuário e Storyboard (sprint 2)	
 
 _Coloque aqui seu Mapa de Jornada do Usuário:_
