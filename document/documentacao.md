@@ -66,7 +66,7 @@ Tendo em vista isso, o mercado no qual o IPT está inserido demonstra-se extrema
 Para melhor compreensão do contexto da indúdria foi realizada uma análise das 5 forças de Porter:</p>
 
 <div align="center">
-<sub><a name="f"></a>Figura X- 5 forças de porter IPT</sub>
+<sub><a name="f"></a>Figura X - 5 forças de porter IPT</sub>
 <img src="../assets/5_forcas_IPT.png" width="100%" alt="Foto 5 forças de porter IPT"/>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -343,9 +343,17 @@ Em conclusão, a aplicação do Value Proposition Canvas ao contexto de monitora
 
 &nbsp;&nbsp;&nbsp;&nbsp;Reforça-se, por fim, o compromisso do IPTecos com a privacidade e a segurança dos dados pessoais coletados, de forma que o time se coloca à disposição para ajudar em qualquer questão relacionada à proteção desses dados.
 
-### 3.1.7. Bill of Material (BOM) (sprint 1)
-_BOM (Bill of Material) pode ser definido como uma lista completa de materiais, que detalha todos os itens necessários para construir, fabricar ou reparar um produto. Deve-se preencher o template fornecido.
+### 3.1.7. Bill of Material (BOM)
 
+&nbsp;&nbsp;&nbsp;&nbsp;O Bill of material (_BOM_) é um processo utilizado por empresas para estimar o valor do desenvolvimento de um produto. Isso auxilia a empresa a garantir uma previsibilidade de custos de produção, os possíveis fornecedores e como gerir os gastos da produção sem que ultrapassem, de forma prejudicial, os valores estimados. A seguir, está listado o _BOM_ inicial do projeto, tendo em vista cada o valor unitário. Assim, a figura evicendia todos os materiais necessários para desenvolver o protótipo da solução IoT para o IPT.
+
+<div align="center">
+<sub>Figura X - Bill of Material (BOM) </sub><br>
+<img src="../assets/tabela_bom.png" width="80%" ><br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Por fim, a formulação da Bill of Material é uma etapa importante para projetos que envolvem a compra de produtos físicos para a montagem de um protótipo. Com uma lista específica, colaboradores e gestores têm acesso ao escopo completo e objetivo dos recursos necessários para a execução do projeto. Para esse projeto, a utilização da _BOM_, juntamente com informações extraídas de diversos sites de compra online, permitiu estimar um valor total de custos. Embora seja uma estimativa, esse valor fornece uma base confiável para o planejamento financeiro e para a tomada de decisões. Além disso, a _BOM_ traz dados importantes sobre a quantidade de componentes necessários por placa de circuito impresso (PCB). Essa informação é importante para garantir uma montagem eficiente, evitando erros ou gastos adicionais. Assim, a _Bill of Material_ facilita o planejamento e a organização, e serve como uma maneira prática para garantir a execução bem-sucedida do projeto.
 
 
 
