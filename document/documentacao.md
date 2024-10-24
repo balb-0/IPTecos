@@ -457,6 +457,11 @@ Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esq
 **#** | **Bloco** | **Componente de entrada** | **Leitura da entrada** | **Componente de saída** | **Leitura da saída** | **Descrição**
 |----------|----------|----------|----------|----------|----------|----------|
 |01|ex. medidor de umidade relativa do ar|ex. “sensor de umidade XPTO”| < 100 | ex. led amarelo | piscante em intervalo de 1s | quando a umidade está baixa, o led amarelo pisca
+|01| Medidor de temperatura| Sensor de Temperatura DHT22 | != NaN | Monitor Serial  | Temperatura atual em °C | Ao medir a temperatura, imprimi no monitor serial o valor
+|02| Medidor de temperatura| Sensor de Temperatura DHT22 | = NaN | Monitor Serial  | Mensagem de Alerta | Ao tentar ler a temperatura e não conseguir ele emite uma mensagem de alerta
+|03| Medidor de temperatura | Sensor de Temperatura DHT22 | > 50 | Led verde e led vermelho | piscantes em intervalo de 1s | Quando a temperatura atual passar de 50 os led's começam a piscar
+|04| Medidor de temperatura | Sensor de Temperatura DHT22 | > 50 | Monitor Serial | piscantes em intervalo de 1s | Quando a temperatura atual passar de 50 os led's começam a piscar
+
 
 ### 3.4.2. Protótipo Físico do Projeto (offline) (sprint 2)	
 
