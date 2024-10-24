@@ -351,8 +351,8 @@ _BOM (Bill of Material) pode ser definido como uma lista completa de materiais, 
 
 ### 3.2.1. Personas (sprint 1)	
 
-Personas são perfis semifictícios que representam os usuários ideais de um produto ou serviço.Ao utilizar personas, as equipes de projeto conseguem direcionar suas soluções de maneira mais eficaz, garantindo que cada funcionalidade atenda diretamente às expectativas e necessidades dos usuários. Isso não apenas facilita o design de experiências mais intuitivas e agradáveis, mas também ajuda a alinhar os esforços das diversas áreas envolvidas no projeto. Dessa forma, as personas se tornam uma ferramenta para identificar problemas, explorar oportunidades e aumentar as chances de sucesso da solução desenvolvida. </br>
-Dito isso, foram desenvolvidas duas personas para a problemática traga pelo IPT:
+&nbsp;&nbsp;&nbsp;&nbsp;Personas são perfis semifictícios que representam os usuários ideais de um produto ou serviço.Ao utilizar personas, as equipes de projeto conseguem direcionar suas soluções de maneira mais eficaz, garantindo que cada funcionalidade atenda diretamente às expectativas e necessidades dos usuários. Isso não apenas facilita o design de experiências mais intuitivas e agradáveis, mas também ajuda a alinhar os esforços das diversas áreas envolvidas no projeto. Dessa forma, as personas se tornam uma ferramenta para identificar problemas, explorar oportunidades e aumentar as chances de sucesso da solução desenvolvida. </br>
+&nbsp;&nbsp;&nbsp;&nbsp;Dito isso, foram desenvolvidas duas personas para a problemática traga pelo IPT:
 
 <div align="center">
 <sub><a name="f"></a>Figura X- Persona 1 - Alana</sub></br>
@@ -361,7 +361,14 @@ Dito isso, foram desenvolvidas duas personas para a problemática traga pelo IPT
 </div>
 <p>
 
-Para um entender de forma mais profunda o comportamento, as necessidades, os pensamentos e os sentimentos da persona, foi desenvolvido um mapa de empatia. Esse mapa serve para desenvolvimento do projeto com o pensamento no lugar do usuário, permitindo que se compreenda melhor como ele enxerga o mundo, quais são suas dores, expectativas e motivações.</br>
+<div align="center">
+<sub><a name="f"></a>Figura X- Persona 2 - Pablo</sub></br>
+<img src="..\assets\persona_pablo_maia.png" width="70%" alt="Foto Persona Alana"/></br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+<p>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Para um entender de forma mais profunda o comportamento, as necessidades, os pensamentos e os sentimentos da persona, foi desenvolvido um mapa de empatia. Esse mapa serve para desenvolvimento do projeto com o pensamento no lugar do usuário, permitindo que se compreenda melhor como ele enxerga o mundo, quais são suas dores, expectativas e motivações.</br>
 
 <div align="center">
 <sub><a name="f"></a>Figura X- Mapa de empatia - Alana</sub></br>
@@ -370,7 +377,14 @@ Para um entender de forma mais profunda o comportamento, as necessidades, os pen
 </div>
 <p>
 
-Em conclusão, as personas desenvolvidas para o projeto do IPT proporcionam uma visão clara e focada dos usuários ideais, permitindo que as soluções sejam criadas de maneira alinhada às suas necessidades. Com base nessas representações, as equipes podem trabalhar de forma mais integrada e eficiente, garantindo que o produto final seja útil, acessível e capaz de resolver os problemas propostos. Através do uso dessas personas, o processo de desenvolvimento se torna mais orientado e preciso, contribuindo para um resultado que não apenas atende, mas supera as expectativas dos usuários.
+<div align="center">
+<sub><a name="f"></a>Figura X- Mapa de empatia - Pablo</sub></br>
+<img src="..\assets\mapa_de_empatia_pablo.png" width="70%" alt="Mapa Empatia Alana"/></br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+<p>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, as personas desenvolvidas para o projeto do IPT proporcionam uma visão clara e focada dos usuários ideais, permitindo que as soluções sejam criadas de maneira alinhada às suas necessidades. Com base nessas representações, as equipes podem trabalhar de forma mais integrada e eficiente, garantindo que o produto final seja útil, acessível e capaz de resolver os problemas propostos. Através do uso dessas personas, o processo de desenvolvimento se torna mais orientado e preciso, contribuindo para um resultado que não apenas atende, mas supera as expectativas dos usuários.
 
 ### 3.2.2. Jornada do Usuário e Storyboard (sprint 2)	
 
