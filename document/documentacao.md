@@ -392,14 +392,19 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 ### 3.3.1. Requisitos Funcionais (sprint 1)	
 
-_Descreva quais são os requisitos funcionais e sua relação com as demandas e problemas de negócios (visão de funcionalidades). Evolua estes requisitos conforme o desenvolvimento do projeto._
+## 3.3.1 Requisitos Funcionais
 
-_Atente-se as regras de negócios. Caso necessário, as aponte nos cenários dos requisitos funcionais._
+Os requisitos funcionais são detalhados a seguir e estão diretamente relacionados às demandas de negócios e à solução proposta, assegurando que o sistema atenda às expectativas do parceiro (IPT) e cumpra suas funções operacionais.
 
 | **RF#** | **Descrição** | **Regra de negócio** | 
 |----------|----------|----------|
-|RF01|Ex. O dispositivo deve permitir acionamento por botão liga e desliga|Ex. A solução deve funcionar apenas durante seu uso por operadores|
-|RF02|Preencha aqui seus requisitos|Preencha aqui as regras de negócio relacionadas|
+| **RF01** | O sistema deve monitorar e exibir a temperatura dos equipamentos em tempo real. | A solução deve garantir que os dados de temperatura sejam atualizados a cada 10 segundos sempre que o equipamento estiver ligado. |
+| **RF02** | O sistema deve gerar alertas visuais e sonoros quando a temperatura ultrapassar o limite estabelecido. | Os alertas devem ser gerados sempre que a temperatura exceder o limite de segurança predefinido. |
+| **RF03** | O sistema deve registrar e armazenar os dados de operação dos equipamentos, como temperatura e número de ciclos, para relatórios futuros. | Os dados históricos devem ser armazenados por um período configurável de acordo com as necessidades do usuário. |
+| **RF04** | O dashboard deve apresentar os dados de operação de forma gráfica, incluindo curvas de temperatura e alertas. | A visualização gráfica deve permitir ao operador acompanhar tanto o histórico quanto o status atual dos equipamentos. |
+| **RF05** | Deve haver uma interface de login com controle de acesso baseado em permissões de usuário. | Apenas usuários com permissões adequadas podem acessar funções específicas no sistema. |
+| **RF06** | O sistema deve permitir a exportação de relatórios de desempenho dos equipamentos em formato CSV. | Relatórios devem ser gerados automaticamente e estar disponíveis para exportação pelo usuário. |
+
 
 ### 3.3.2. Requisitos Não Funcionais (sprint 2)	
 
