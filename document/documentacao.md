@@ -457,11 +457,12 @@ Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esq
 **#** | **Bloco** | **Componente de entrada** | **Leitura da entrada** | **Componente de saída** | **Leitura da saída** | **Descrição**
 |----------|----------|----------|----------|----------|----------|----------|
 |01|ex. medidor de umidade relativa do ar|ex. “sensor de umidade XPTO”| < 100 | ex. led amarelo | piscante em intervalo de 1s | quando a umidade está baixa, o led amarelo pisca
-|01| Medidor de temperatura| Sensor de Temperatura DHT22 | != NaN | Monitor Serial  | Temperatura atual em °C | Ao medir a temperatura, imprimi no monitor serial o valor
-|02| Medidor de temperatura| Sensor de Temperatura DHT22 | = NaN | Monitor Serial  | Mensagem de Alerta | Ao tentar ler a temperatura e não conseguir ele emite uma mensagem de alerta
-|03| Medidor de temperatura | Sensor de Temperatura DHT22 | > 50 | Led verde e led vermelho | piscantes em intervalo de 1s | Quando a temperatura atual passar de 50 os led's começam a piscar
-|04| Medidor de temperatura | Sensor de Temperatura DHT22 | > 50 | Monitor Serial | piscantes em intervalo de 1s | Quando a temperatura atual passar de 50 os led's começam a piscar
-
+|01| Medidor de temperatura| Sensor de temperatura DHT22 | != NaN | Monitor serial | Temperatura atual em °C | Ao medir a temperatura, imprime no monitor serial o valor
+|02| Medidor de temperatura| Sensor de temperatura DHT22 | == NaN | Monitor serial | Mensagem de Alerta | Ao tentar não conseguir ler a temperatura, emite uma mensagem de alerta
+|03| Medidor de temperatura | Sensor de temperatura DHT22 | >= 50 | LED verde e LED vermelho | Piscantes em intervalo de 1s | Quando a temperatura atual passar de 50º C, os LEDs começam a piscar
+|04| Medidor de temperatura | Sensor de temperatura DHT22 | < 50 | LED verde | Aceso | Em condições de temperatura ideal, permanece aceso
+|05| Botão liga/desliga | Botão de Pressão | leitura == HIGH and ultimoEstado == LOW | LED verde | Aceso | Ao pressionar o botão com o sistema desligado, o LED acende, indicando que o sistema iniciou
+|06| Botão liga/desliga | Botão de Pressão | leitura == LOW and ultimoEstado == HIGH | LED vermelho e monitor serial | Aceso e mensagem de alerta | Ao pressionar o botão com o sistema ligado, o LED acende, indicando que o sistema desligou, enquanto emite uma mensagem de alerta periodicamente
 
 ### 3.4.2. Protótipo Físico do Projeto (offline) (sprint 2)	
 
