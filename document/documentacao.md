@@ -451,7 +451,7 @@ Nesta seção, iremos detalhar os resultados obtidos com a implementação, visa
 
 &nbsp;&nbsp;&nbsp;&nbsp;Neste primeiro protótipo, desenvolveu-se o protótipo da solução de monitoramento baseada em IoT proposta. Essa prototipação foi realizada utilizando o ESP32, com a implementação de sensores de temperatura e de distância (ultrassom), por meio do simulador Wokwi, o que permitiu a validação inicial das funcionalidades essenciais do projeto antes da efetiva implementação física. As informações coletadas pelos sensores serão utilizadas para alertar sobre potenciais falhas ou condições adversas nas máquinas monitoradas.
 
-&nbsp;&nbsp;&nbsp;&nbsp;A imagem do protótipo desenvolvido no simulador Wokwi está apresentada a seguir, ilustrando a disposição dos componentes e a arquitetura do sistema.
+&nbsp;&nbsp;&nbsp;&nbsp;A imagem do protótipo desenvolvido no simulador Wokwi está apresentada a seguir, ilustrando a disposição dos componentes e a arquitetura do sistema. O acesso ao protótipo no simulador Wokwi também pode ser realizado por meio [desse *link*](https://wokwi.com/projects/412588137928217601).
 
 <div align="center">
 <sub>Figura X - Protótipo sprint 1 desenvolvido no Wokwi </sub>
@@ -471,6 +471,9 @@ Nesta seção, iremos detalhar os resultados obtidos com a implementação, visa
 |04| Medidor de temperatura | Sensor de temperatura DHT22 | < 50 | LED verde | Aceso | Em condições de temperatura ideal, permanece aceso
 |05| Botão liga/desliga | Botão de Pressão | leitura == HIGH and ultimoEstado == LOW | LED verde | Aceso | Ao pressionar o botão com o sistema desligado, o LED acende, indicando que o sistema iniciou
 |06| Botão liga/desliga | Botão de Pressão | leitura == LOW and ultimoEstado == HIGH | LED vermelho e monitor serial | Aceso e mensagem de alerta | Ao pressionar o botão com o sistema ligado, o LED acende, indicando que o sistema desligou, enquanto emite uma mensagem de alerta periodicamente
+|07| Medidor de distância | Sensor ultrassônico | duration != 0 | Monitor serial | Distância em cm | Ao medir a distância, imprime no monitor serial o valor da distância medida em cm  
+|08| Medidor de distância | Sensor ultrassônico | duration == 0 | Monitor serial | Mensagem de Alerta | Se a leitura falhar ou não detectar nada, exibe uma mensagem de erro
+
 
 &nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, o primeiro protótipo desenvolvido para o sistema de monitoramento IoT apresentou resultados promissores, validando as funcionalidades essenciais como a leitura de temperatura, o controle por botão e a sinalização de alertas por LEDs. A simulação realizada no Wokwi permitiu uma análise inicial da interação entre os componentes, facilitando a identificação de possíveis melhorias antes da implementação física. A partir disso, o próximo passo é o desenvolvimento do *hardware* físico.
 
