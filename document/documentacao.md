@@ -138,15 +138,20 @@ Em conclusão, o IPT opera em um mercado que se caracteriza por uma alta rivalid
 ### 3.1.3. Descrição da Solução a ser Desenvolvida (sprint 1)	
 
 #### 3.1.3.1 Qual é o problema a ser resolvido
+&nbsp;&nbsp;&nbsp;&nbsp;O problema identificado é a falta de um sistema automatizado para o monitoramento contínuo dos equipamentos no laboratório de processos metalúrgicos. Essa ausência resulta em altos custos operacionais, desgaste prematuro dos equipamentos e frequentes interrupções no funcionamento, devido à supervisão inadequada das condições operacionais.
 
 #### 3.1.3.2 Qual a solução proposta (visão de negócios)
+&nbsp;&nbsp;&nbsp;&nbsp;A solução proposta envolve o desenvolvimento de um dispositivo de baixo custo, capaz de monitorar de forma automatizada as condições operacionais dos equipamentos, independentemente de estarem em uso. Este sistema visa monitorar variáveis críticas, como temperatura, vibração e tempo de uso, permitindo a detecção de falhas ou a necessidade de manutenção preventiva, antes que os problemas causem falhas maiores ou paradas inesperadas.
 
 #### 3.1.3.3 Como a solução proposta deverá ser utilizada
+&nbsp;&nbsp;&nbsp;&nbsp;A solução será implementada como um sistema de monitoramento integrado aos equipamentos, funcionando de maneira contínua e coletando dados em tempo real. As informações serão transmitidas para uma central de controle, onde alertas e relatórios de manutenção serão gerados automaticamente. O sistema deverá ser de fácil integração com os sistemas já existentes, com uma interface amigável para o acompanhamento pelos técnicos e engenheiros.
 
 #### 3.1.3.4 Quais os benefícios trazidos pela solução proposta
+&nbsp;&nbsp;&nbsp;&nbsp;Os benefícios esperados da solução proposta são diversos. Em primeiro lugar, haverá uma significativa redução dos custos operacionais, já que o monitoramento automatizado permitirá a realização de manutenções preventivas, evitando falhas inesperadas e, consequentemente, prolongando a vida útil dos equipamentos. Além disso, a eficiência operacional será aumentada, pois o monitoramento contínuo garantirá maior disponibilidade dos equipamentos, reduzindo o tempo de inatividade. Outro benefício importante é a melhoria na tomada de decisões, que será baseada em dados coletados em tempo real sobre o estado dos equipamentos, o que possibilitará uma gestão mais eficaz dos recursos. Por fim, a solução também contribuirá para aumentar a segurança no ambiente de trabalho, ao detectar falhas antecipadamente, prevenindo acidentes e garantindo a segurança dos operadores.
 
 #### 3.1.3.5 Qual será o critério de sucesso e qual medida será utilizada para o avaliar
-	
+&nbsp;&nbsp;&nbsp;&nbsp;O sucesso do projeto será alcançado se a solução proposta for capaz de monitorar continuamente os equipamentos do laboratório de processos metalúrgicos, solucionando de maneira eficaz os problemas relacionados à manutenção e disponibilidade dos equipamentos. Para medir esse sucesso, será fundamental utilizar indicadores de satisfação dos operadores e técnicos, verificando se o sistema automatizado melhora a experiência de uso e gestão dos equipamentos. Além disso, será considerada a redução de falhas e interrupções frequentes, que anteriormente impactavam a operação devido à falta de monitoramento adequado. A implementação bem-sucedida será confirmada pela capacidade da solução em prevenir erros, aumentar a eficiência e prolongar a vida útil dos equipamentos, garantindo a disponibilidade contínua para os projetos e ensaios realizados no laboratório.
+
 ### 3.1.4. Value Proposition Canvas (sprint 1)	
 
 &nbsp;&nbsp;&nbsp;&nbsp;O Value Proposition Canvas é uma ferramenta visual utilizada para ajudar a desenvolver e alinhar a proposta de valor de um produto ou serviço às necessidades dos clientes. Ele é dividido em duas áreas principais: o Perfil do Cliente e o Mapa de Valor.
