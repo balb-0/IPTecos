@@ -212,7 +212,7 @@ Com a integração de IoT, os dados dos equipamentos são analisados e disponibi
 3. Planejamento preciso para substituições ou reparos com base em dados reais
 O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste de cada equipamento. Isso possibilita previsões exatas sobre a vida útil restante das máquinas, permitindo que os gestores planejem substituições ou reparos com base em informações confiáveis. Dessa forma, evita-se tanto a substituição prematura de equipamentos que ainda têm vida útil quanto a manutenção atrasada de equipamentos que estão perto do fim de sua capacidade operacional.
 #### Conclusão
-Em conclusão, a aplicação do Value Proposition Canvas ao contexto de monitoramento de equipamentos laboratoriais por meio de IoT é fundamental para alinhar a proposta de valor às reais necessidades do cliente. Ao identificar as dores e desafios, como a falta de monitoramento contínuo e o risco de falhas inesperadas, o Canvas permite o desenvolvimento de uma solução que não só alivia esses problemas, mas também cria valor tangível para o cliente, como a redução de custos operacionais, aumento da eficiência e prolongamento da vida útil dos equipamentos. A implementação de uma solução IoT acessível e autônoma, que oferece monitoramento contínuo e facilita o planejamento proativo da manutenção, transforma a maneira como os laboratórios gerenciam seus ativos, garantindo maior produtividade e eficiência.
+&nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, a aplicação do Value Proposition Canvas ao contexto de monitoramento de equipamentos laboratoriais por meio de IoT é fundamental para alinhar a proposta de valor às reais necessidades do cliente. Ao identificar as dores e desafios, como a falta de monitoramento contínuo e o risco de falhas inesperadas, o Canvas permite o desenvolvimento de uma solução que não só alivia esses problemas, mas também cria valor tangível para o cliente, como a redução de custos operacionais, aumento da eficiência e prolongamento da vida útil dos equipamentos. A implementação de uma solução IoT acessível e autônoma, que oferece monitoramento contínuo e facilita o planejamento proativo da manutenção, transforma a maneira como os laboratórios gerenciam seus ativos, garantindo maior produtividade e eficiência.
     
 
 ### 3.1.5. Matriz de Riscos (sprint 1)	
@@ -394,7 +394,7 @@ _Nesta seção, detalhe a especificação da solução, de acordo com o disposto
 
 ## 3.3.1 Requisitos Funcionais
 
-Os requisitos funcionais são detalhados a seguir e estão diretamente relacionados às demandas de negócios e à solução proposta, assegurando que o sistema atenda às expectativas do parceiro (IPT) e cumpra suas funções operacionais.
+&nbsp;&nbsp;&nbsp;&nbsp;Os requisitos funcionais são detalhados a seguir e estão diretamente relacionados às demandas de negócios e à solução proposta, assegurando que o sistema atenda às expectativas do parceiro (IPT) e cumpra suas funções operacionais.
 
 | **RF#** | **Descrição** | **Regra de negócio** | 
 |----------|----------|----------|
@@ -463,7 +463,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 ## 3.4. Resultados	
 
-Nesta seção, iremos detalhar os resultados obtidos com a implementação, visando mostrar passo a passo como foi o desenvolvimento do projeto de acordo com as devidas subseções.
+&nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, iremos detalhar os resultados obtidos com a implementação, visando mostrar passo a passo como foi o desenvolvimento do projeto de acordo com as devidas subseções.
 
 ### 3.4.1.Protótipo Inicial do Projeto usando o Simulador Wokwi (sprint 1)
 
