@@ -25,7 +25,7 @@
 
 # <a name="c1"></a>1. Introdução (sprint 1)
 
-&nbsp;&nbsp;&nbsp;&nbsp;O Instituto de Pesquisa e Tecnologia (IPT) é uma organização de grande porte, localizada em São Paulo, e conta com laboratórios em Franca e outro em São José dos Campos[[1]](#6-referências). que atua na área de pesquisa científica e desenvolvimento tecnológico. Com um forte posicionamento no mercado nacional, o instituto se destaca por sua contribuição significativa para o avanço tecnológico em diversos setores, fornecendo soluções inovadoras e suporte técnico de alta qualidade.
+&nbsp;&nbsp;&nbsp;&nbsp;O Instituto de Pesquisa e Tecnologia (IPT) é uma organização de grande porte, localizada em São Paulo, e conta com laboratórios na cidade de São Paulo, Franca e São José dos Campos[[1]](#6-referências) que atua na área de pesquisa científica e desenvolvimento tecnológico. Com um forte posicionamento no mercado nacional, o instituto se destaca por sua contribuição significativa para o avanço tecnológico em diversos setores, fornecendo soluções inovadoras e suporte técnico de alta qualidade.
  
 &nbsp;&nbsp;&nbsp;&nbsp;Atualmente, o laboratório de processos metalúrgicos do IPT enfrenta o desafio da ausência de um sistema automatizado de monitoramento contínuo para seus mais de 500 equipamentos, que operam sob demanda. Essa falta de automação na supervisão das variáveis de manutenção dificulta o controle efetivo do estado dos equipamentos, resultando em custos mais altos de operação, menor vida útil e uma disponibilidade reduzida dos recursos para projetos e ensaios, impactando diretamente a eficiência do laboratório.
 
@@ -48,8 +48,6 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 # <a name="c3"></a>3. Desenvolvimento e Resultados 
 
 ## 3.1. Domínio de Fundamentos de Negócio
-
-_Link para os templates de negócios: https://drive.google.com/drive/folders/1lTqisJ_gxxtc5J5aXM8ula2kQ4MsII_M?usp=sharing_
 
 ### 3.1.1. Contexto da Indústria (sprint 1)	
 
@@ -360,17 +358,44 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 &nbsp;&nbsp;&nbsp;&nbsp;Por fim, a formulação da Bill of Material é uma etapa importante para projetos que envolvem a compra de produtos físicos para a montagem de um protótipo. Com uma lista específica, colaboradores e gestores têm acesso ao escopo completo e objetivo dos recursos necessários para a execução do projeto. Para esse projeto, a utilização da _BOM_, juntamente com informações extraídas de diversos sites de compra online, permitiu estimar um valor total de custos. Embora seja uma estimativa, esse valor fornece uma base confiável para o planejamento financeiro e para a tomada de decisões. Além disso, a _BOM_ traz dados importantes sobre a quantidade de componentes necessários por placa de circuito impresso (PCB). Essa informação é importante para garantir uma montagem eficiente, evitando erros ou gastos adicionais. Assim, a _Bill of Material_ facilita o planejamento e a organização, e serve como uma maneira prática para garantir a execução bem-sucedida do projeto.
 
-
-
 ## 3.2. Domínio de Fundamentos de Experiência de Usuário 
 
 ### 3.2.1. Personas (sprint 1)	
 
-_Coloque aqui suas Personas:_
-- _Representação fictícia do público-alvo._
-- _Baseada em dados reais e pesquisas._
-- _Humaniza o público, facilitando decisões centradas no usuário._
-- _Trabalhar na criação de pelo menos uma Persona_
+&nbsp;&nbsp;&nbsp;&nbsp;Personas são perfis semifictícios que representam os usuários ideais de um produto ou serviço.Ao utilizar personas, as equipes de projeto conseguem direcionar suas soluções de maneira mais eficaz, garantindo que cada funcionalidade atenda diretamente às expectativas e necessidades dos usuários. Isso não apenas facilita o design de experiências mais intuitivas e agradáveis, mas também ajuda a alinhar os esforços das diversas áreas envolvidas no projeto. Dessa forma, as personas se tornam uma ferramenta para identificar problemas, explorar oportunidades e aumentar as chances de sucesso da solução desenvolvida. </br>
+&nbsp;&nbsp;&nbsp;&nbsp;Dito isso, foram desenvolvidas duas personas para a problemática traga pelo IPT:
+
+<div align="center">
+<sub><a name="f"></a>Figura X- Persona 1 - Alana</sub></br>
+<img src="../assets/Persona_Alana_Martisn.png" width="70%" alt="Foto Persona Alana"/></br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+<p>
+
+<div align="center">
+<sub><a name="f"></a>Figura X- Persona 2 - Pablo</sub></br>
+<img src="../assets/persona_pablo_maia.png" width="70%" alt="Foto Persona Alana"/></br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+<p>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Para um entender de forma mais profunda o comportamento, as necessidades, os pensamentos e os sentimentos da persona, foi desenvolvido um mapa de empatia. Esse mapa serve para desenvolvimento do projeto com o pensamento no lugar do usuário, permitindo que se compreenda melhor como ele enxerga o mundo, quais são suas dores, expectativas e motivações.</br>
+
+<div align="center">
+<sub><a name="f"></a>Figura X- Mapa de empatia - Alana</sub></br>
+<img src="../assets/Alana_MapEmpatia.png" width="70%" alt="Mapa Empatia Alana"/></br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+<p>
+
+<div align="center">
+<sub><a name="f"></a>Figura X- Mapa de empatia - Pablo</sub></br>
+<img src="../assets/mapa_de_empatia_pablo_maia.png" width="70%" alt="Mapa Empatia Pablo"/></br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+<p>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, as personas desenvolvidas para o projeto do IPT proporcionam uma visão clara e focada dos usuários ideais, permitindo que as soluções sejam criadas de maneira alinhada às suas necessidades. Com base nessas representações, as equipes podem trabalhar de forma mais integrada e eficiente, garantindo que o produto final seja útil, acessível e capaz de resolver os problemas propostos. Através do uso dessas personas, o processo de desenvolvimento se torna mais orientado e preciso, contribuindo para um resultado que não apenas atende, mas supera as expectativas dos usuários.
 
 ### 3.2.2. Jornada do Usuário e Storyboard (sprint 2)	
 
