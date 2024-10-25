@@ -25,7 +25,7 @@
 
 # <a name="c1"></a>1. Introdução (sprint 1)
 
-&nbsp;&nbsp;&nbsp;&nbsp;O Instituto de Pesquisa e Tecnologia (IPT) é uma organização de grande porte, localizada em São Paulo, e conta com laboratórios em Franca e outro em São José dos Campos[[1]](#6-referências). que atua na área de pesquisa científica e desenvolvimento tecnológico. Com um forte posicionamento no mercado nacional, o instituto se destaca por sua contribuição significativa para o avanço tecnológico em diversos setores, fornecendo soluções inovadoras e suporte técnico de alta qualidade.
+&nbsp;&nbsp;&nbsp;&nbsp;O Instituto de Pesquisa e Tecnologia (IPT) é uma organização de grande porte, localizada em São Paulo, e conta com laboratórios na cidade de São Paulo, Franca e São José dos Campos[[1]](#6-referências) que atua na área de pesquisa científica e desenvolvimento tecnológico. Com um forte posicionamento no mercado nacional, o instituto se destaca por sua contribuição significativa para o avanço tecnológico em diversos setores, fornecendo soluções inovadoras e suporte técnico de alta qualidade.
  
 &nbsp;&nbsp;&nbsp;&nbsp;Atualmente, o laboratório de processos metalúrgicos do IPT enfrenta o desafio da ausência de um sistema automatizado de monitoramento contínuo para seus mais de 500 equipamentos, que operam sob demanda. Essa falta de automação na supervisão das variáveis de manutenção dificulta o controle efetivo do estado dos equipamentos, resultando em custos mais altos de operação, menor vida útil e uma disponibilidade reduzida dos recursos para projetos e ensaios, impactando diretamente a eficiência do laboratório.
 
@@ -48,8 +48,6 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 # <a name="c3"></a>3. Desenvolvimento e Resultados 
 
 ## 3.1. Domínio de Fundamentos de Negócio
-
-_Link para os templates de negócios: https://drive.google.com/drive/folders/1lTqisJ_gxxtc5J5aXM8ula2kQ4MsII_M?usp=sharing_
 
 ### 3.1.1. Contexto da Indústria (sprint 1)	
 
