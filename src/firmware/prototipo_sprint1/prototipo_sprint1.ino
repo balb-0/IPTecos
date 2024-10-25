@@ -1,93 +1,144 @@
-#include <Arduino.h>
-#include <BME280_Arduino_I2C.h>
-
-// Instância da classe BME280_Arduino_I2C
-BME280_Arduino_I2C bme;
-
-// Função para inicializar o sensor BME280
-void inicializarBME280() {
-    if (bme.begin() == 0) {
-        Serial.println("BME280 inicializado com sucesso, sistema Ligado!");
-    } else {
-        Serial.println("Falha ao inicializar o BME280.");
-    }
-}
+// importando a biblioteca do sensor de temperatura
+#include "DHT.h"
 
 
-class Botao{
+//criando a classe botão
+class Botao {
   private:
-    int pin;              
-    bool estadoAtual;     
-    int ultimoEstado;     
-
+    int pin;
+    bool estadoAtual;
+    int ultimoEstado;
   public:
-    // Construtor da classe Botao
-    Botao(int numPin) {
+    // Construtor
+    Botao(int numPin)
+    {
       pin = numPin;
-      pinMode(pin, INPUT);  // Configura o pino como entrada
-      estadoAtual = false;  // Inicialmente desligado
-      ultimoEstado = LOW;   // Último estado inicial
+      pinMode(pin, INPUT);  
+      estadoAtual = false;  
+      ultimoEstado = LOW;   
     }
-
-    int atualiza() {
+    int atualiza()
+    {
       int leitura = digitalRead(pin);
-  
-      // Verifica se o botão foi pressionado (mudança de LOW para HIGH)
-      if (leitura == HIGH && ultimoEstado == LOW) {
-        alternaEstado();     
+      // verifica se o botão foi pressionado 
+      if (leitura == HIGH && ultimoEstado == LOW)
+      {
+        alternaEstado(); //chama a função de alterar o estado do botão
+        
       }
-  
-      ultimoEstado = leitura;  // Atualiza o último estado do botão
-
-      return ultimoEstado;  // Retorna o estado atual (ligado/desligado)
+      ultimoEstado = leitura;  // atualiza o último estado do botão
+      return ultimoEstado;  
     }
 
-
-    bool alternaEstado() {
-      estadoAtual = !estadoAtual; 
-      if (estadoAtual) {
-        Serial.println("Ligado");
-        inicializarBME280();  // Chama a função para inicializar o sensor
-        return true;
-      } else {
-        Serial.println("Desligado");
-        return false;
-
+    void alternaEstado()
+    {
+      // altera o estado do botão
+      estadoAtual = !estadoAtual;
+      if (estadoAtual)
+      {
+        Serial.println(F("Ligando Máquina"));
+      }
+      else
+      {
+        Serial.println(F("Desligando Máquina"));
       }
     }
 };
 
+// cria a classe sensor
+class Sensor {
+  private:
+    DHT& sensor;  
+  public:
+    // Construtor
+    Sensor(DHT& sensorObject) : sensor(sensorObject){
 
-
-// Função para exibir os dados lidos do sensor
-void exibirDados() {
-    BME280Data* data = bme.read();
-    
-    if (data != nullptr) {
-        Serial.print("> Temperatura (C): ");
-        Serial.println(data->temperature);
-        
-    } else {
-        Serial.println("Falha ao ler dados do BME280.");
     }
+    // método para medir a temperatura e imprimir ela
+    int medirTemp() {
+      delay(2000);
+      float t = sensor.readTemperature();
+      // condição para verificar se o sensor foi realmente ligado
+      if (isnan(t)) {
+        Serial.println(F("Failed to read from DHT sensor!"));
+      } else {
+        Serial.print(F("Temperature: "));
+        Serial.print(t);
+        Serial.print(F("°C \n"));
+      }
+
+      return t;
+    }
+};
+
+
+// função para medir distância
+int medirDistancia() {
+  //comandos para medir a distância a partir de um sonar 
+  digitalWrite(18, LOW);
+  delayMicroseconds(2);
+  digitalWrite(18, HIGH);
+  delayMicroseconds(10);
+  digitalWrite(18, LOW);
+  // coletando o tempo de duração que teve um pulso
+  int duration = pulseIn(17, HIGH);
+  //calcula a distância a partir da duração do pulso
+  float distance = duration * 0.034 / 2;
+  //imprimindo essa distância
+  Serial.print("Distância: ");
+  Serial.print(distance);
+  Serial.print(" cm \n");
+  return distance;
 }
 
-Botao botao_on_off(16);  // Exemplo: botão conectado ao pino 7
 
-// Função setup
+
+DHT dht(21, DHT22);  // Inicializa o sensor DHT
+// instânciando as classes
+Botao botaoOnOff(14); // classe do botão
+Sensor sensorTemp(dht); // classe do sensor de temp
+
+
 void setup() {
-    Serial.begin(9600);
+  Serial.begin(9600);
+  // definindo as portas dos LED's
+  pinMode(25, OUTPUT);
+  pinMode(26, OUTPUT);
+  pinMode(18, OUTPUT);
+  //definindo a porta do botão
+  pinMode(17, INPUT);
+
+  //inicializando o sensor de temperatura
+  dht.begin();
 }
 
-// Função loop
 void loop() {
-    if(botao_on_off.atualiza() == HIGH ){
-      exibirDados();  // Chama a função para exibir os dados do sensor
-      delay(1000);    // Aguarda 1 segundo antes de ler novamente
+  // analisando se o botão está ligado ou não
+  if(botaoOnOff.atualiza() == HIGH){
+    // puxando o método que mede a temperatura e guarda a temperatura em uma variável
+    int t = sensorTemp.medirTemp();
+    // puxando a função que mede a distância e guarda a distância em uma variável
+    int distance = medirDistancia();
+    
+    // análise se a máquina está superaquecendo e emite um aviso visual (piscas os leds)
+    if(t>=50 ){
+      digitalWrite(25, HIGH);
+      digitalWrite(26, HIGH);
+      delay(300);
+      digitalWrite(25, LOW);
+      digitalWrite(26, LOW);
+      Serial.println("Máquina hiperaquecendo");
+
     } else{
-      Serial.print("Sistema Desligado :( \n");
-      delay(1000);
+      digitalWrite(25, HIGH);
+      digitalWrite(26, LOW);
     };
 
-    
+  } else{
+    //indica se o botão está desligado avisando no SerialMonitor
+    digitalWrite(25, LOW);
+    digitalWrite(26, HIGH);
+    Serial.println("Máquina Desligada");
+    delay(1500);
+  };
 }
