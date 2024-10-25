@@ -467,14 +467,33 @@ Nesta seção, iremos detalhar os resultados obtidos com a implementação, visa
 
 ### 3.4.1.Protótipo Inicial do Projeto usando o Simulador Wokwi (sprint 1)
 
-_Preencha aqui o link para o protótipo inicial no Wokwi_
+&nbsp;&nbsp;&nbsp;&nbsp;Neste primeiro protótipo, desenvolveu-se o protótipo da solução de monitoramento baseada em IoT proposta. Essa prototipação foi realizada utilizando o ESP32, com a implementação de sensores de temperatura e de distância (ultrassom), por meio do simulador Wokwi, o que permitiu a validação inicial das funcionalidades essenciais do projeto antes da efetiva implementação física. As informações coletadas pelos sensores serão utilizadas para alertar sobre potenciais falhas ou condições adversas nas máquinas monitoradas.
 
-_Abaixo você deve registrar diversas situações de teste, indicando exemplos de leitura (entrada) e escrita (saída) apresentadas pelo seu sistema no simulador. Estes registros serão utilizados para testar seus componentes, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de possíveis falhas nas leituras de entradas e saídas. <br>
-Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do simulador e descreva os testes realizados para ilustrar o funcionamento do protótipo simulado. A tabela a seguir serve como exemplo._
+&nbsp;&nbsp;&nbsp;&nbsp;A imagem do protótipo desenvolvido no simulador Wokwi está apresentada a seguir, ilustrando a disposição dos componentes e a arquitetura do sistema. O acesso ao protótipo no simulador Wokwi também pode ser realizado por meio [desse *link*](https://wokwi.com/projects/412588137928217601).
+
+<div align="center">
+<sub>Figura X - Protótipo sprint 1 desenvolvido no Wokwi </sub>
+<a href="https://wokwi.com/projects/412588137928217601" target="_blank">
+<img src="/assets/printWokwi_sprint1.png" alt="Protótipo desenvolvido no Wokwi" />
+</a>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A tabela a seguir apresenta uma descrição detalhada dos blocos funcionais do protótipo, especificando os componentes de entrada e saída, as condições de leitura e o comportamento esperado do sistema. O protótipo utiliza um sensor de temperatura DHT22 para monitorar as condições ambientais, LEDs para indicar estados do sistema e um botão de pressão para controle de liga/desliga. A interação entre esses componentes permite tanto a leitura precisa da temperatura quanto a sinalização de falhas, como a incapacidade de leitura, e condições críticas, como temperaturas elevadas.
 
 **#** | **Bloco** | **Componente de entrada** | **Leitura da entrada** | **Componente de saída** | **Leitura da saída** | **Descrição**
 |----------|----------|----------|----------|----------|----------|----------|
-|01|ex. medidor de umidade relativa do ar|ex. “sensor de umidade XPTO”| < 100 | ex. led amarelo | piscante em intervalo de 1s | quando a umidade está baixa, o led amarelo pisca
+|01| Medidor de temperatura| Sensor de temperatura DHT22 | != NaN | Monitor serial | Temperatura atual em °C | Ao medir a temperatura, imprime no monitor serial o valor
+|02| Medidor de temperatura| Sensor de temperatura DHT22 | == NaN | Monitor serial | Mensagem de Alerta | Ao tentar não conseguir ler a temperatura, emite uma mensagem de alerta
+|03| Medidor de temperatura | Sensor de temperatura DHT22 | >= 50 | LED verde e LED vermelho | Piscantes em intervalo de 1s | Quando a temperatura atual passar de 50º C, os LEDs começam a piscar
+|04| Medidor de temperatura | Sensor de temperatura DHT22 | < 50 | LED verde | Aceso | Em condições de temperatura ideal, permanece aceso
+|05| Botão liga/desliga | Botão de Pressão | leitura == HIGH and ultimoEstado == LOW | LED verde | Aceso | Ao pressionar o botão com o sistema desligado, o LED acende, indicando que o sistema iniciou
+|06| Botão liga/desliga | Botão de Pressão | leitura == LOW and ultimoEstado == HIGH | LED vermelho e monitor serial | Aceso e mensagem de alerta | Ao pressionar o botão com o sistema ligado, o LED acende, indicando que o sistema desligou, enquanto emite uma mensagem de alerta periodicamente
+|07| Medidor de distância | Sensor ultrassônico | duration != 0 | Monitor serial | Distância em cm | Ao medir a distância, imprime no monitor serial o valor da distância medida em cm  
+|08| Medidor de distância | Sensor ultrassônico | duration == 0 | Monitor serial | Mensagem de Alerta | Se a leitura falhar ou não detectar nada, exibe uma mensagem de erro
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, o primeiro protótipo desenvolvido para o sistema de monitoramento IoT apresentou resultados promissores, validando as funcionalidades essenciais como a leitura de temperatura, o controle por botão e a sinalização de alertas por LEDs. A simulação realizada no Wokwi permitiu uma análise inicial da interação entre os componentes, facilitando a identificação de possíveis melhorias antes da implementação física. A partir disso, o próximo passo é o desenvolvimento do *hardware* físico.
 
 ### 3.4.2. Protótipo Físico do Projeto (offline) (sprint 2)	
 
