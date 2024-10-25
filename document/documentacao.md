@@ -413,11 +413,10 @@ _Coloque aqui seu Storyboard:_
 
 ## 3.3. Solução Técnica	
 
-_Nesta seção, detalhe a especificação da solução, de acordo com o disposto nas subseções._
+&nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, são apresentados os principais aspectos técnicos do desenvolvimento da solução proposta, abrangendo desde os requisitos funcionais e não funcionais até a definição das arquiteturas em diferentes níveis de detalhamento.
 
-### 3.3.1. Requisitos Funcionais (sprint 1)	
 
-## 3.3.1 Requisitos Funcionais
+### 3.3.1. Requisitos Funcionais
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os requisitos funcionais são detalhados a seguir e estão diretamente relacionados às demandas de negócios e à solução proposta, assegurando que o sistema atenda às expectativas do parceiro (IPT) e cumpra suas funções operacionais.
 
