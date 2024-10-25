@@ -354,14 +354,14 @@ _BOM (Bill of Material) pode ser definido como uma lista completa de materiais, 
 
 <div align="center">
 <sub><a name="f"></a>Figura X- Persona 1 - Alana</sub></br>
-<img src="..\assets\Persona_Alana_Martisn.png" width="70%" alt="Foto Persona Alana"/></br>
+<img src="../assets/Persona_Alana_Martisn.png" width="70%" alt="Foto Persona Alana"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 <p>
 
 <div align="center">
 <sub><a name="f"></a>Figura X- Persona 2 - Pablo</sub></br>
-<img src="..\assets\persona_pablo_maia.png" width="70%" alt="Foto Persona Alana"/></br>
+<img src="../assets/persona_pablo_maia.png" width="70%" alt="Foto Persona Alana"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 <p>
@@ -370,14 +370,14 @@ _BOM (Bill of Material) pode ser definido como uma lista completa de materiais, 
 
 <div align="center">
 <sub><a name="f"></a>Figura X- Mapa de empatia - Alana</sub></br>
-<img src="..\assets\Alana_MapEmpatia.png" width="70%" alt="Mapa Empatia Alana"/></br>
+<img src="../assets/Alana_MapEmpatia.png" width="70%" alt="Mapa Empatia Alana"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 <p>
 
 <div align="center">
 <sub><a name="f"></a>Figura X- Mapa de empatia - Pablo</sub></br>
-<img src="..\assets\mapa_de_empatia_pablo.png" width="70%" alt="Mapa Empatia Alana"/></br>
+<img src="../assets/mapa_de_empatia_pablo_maia.png" width="70%" alt="Mapa Empatia Pablo"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 <p>
