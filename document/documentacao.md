@@ -16,30 +16,32 @@
 
 [3. Desenvolvimento e Resultados](#c3)
 
-[4. Possibilidades de Descarte](#c4)
+[4. Conclusões e Recomendações](#c4)
 
-[5. Conclusões e Recomendações](#c5)
-
-[6. Referências](#c6)
+[5. Referências](#c5)
 
 <br>
 
 
 # <a name="c1"></a>1. Introdução (sprint 1)
 
-_Apresente de forma sucinta o parceiro de negócio, seu porte, local, área de atuação e posicionamento no mercado. Maiores detalhes deverão ser descritos na seção 4. Descreva resumidamente o problema a ser resolvido (sem ainda mencionar a solução)._
+
+&nbsp;&nbsp;&nbsp;&nbsp;O Instituto de Pesquisa e Tecnologia (IPT) é uma organização de grande porte, localizada em São Paulo, e conta com laboratórios na cidade de São Paulo, Franca e São José dos Campos[[1]](#6-referências) que atua na área de pesquisa científica e desenvolvimento tecnológico. Com um forte posicionamento no mercado nacional, o instituto se destaca por sua contribuição significativa para o avanço tecnológico em diversos setores, fornecendo soluções inovadoras e suporte técnico de alta qualidade.
+ 
+&nbsp;&nbsp;&nbsp;&nbsp;Atualmente, o laboratório de processos metalúrgicos do IPT enfrenta o desafio da ausência de um sistema automatizado de monitoramento contínuo para seus mais de 500 equipamentos, que operam sob demanda. Essa falta de automação na supervisão das variáveis de manutenção dificulta o controle efetivo do estado dos equipamentos, resultando em custos mais altos de operação, menor vida útil e uma disponibilidade reduzida dos recursos para projetos e ensaios, impactando diretamente a eficiência do laboratório.
+
 
 ## 1.1 Objetivos
 
-_Descreva os objetivos gerais e específicos do seu parceiro de negócios, sem entrar em méritos técnicos ou especificações de tecnologia. Aqui importa o objetivo em si, não os meios para se chegar até lá._
+&nbsp;&nbsp;&nbsp;&nbsp;O objetivo geral do IPT com este projeto é criar um dispositivo de baixo custo capaz de monitorar, de forma contínua e independente da alocação de recursos, as condições dos equipamentos do Laboratório de Processos Metalúrgicos. Os objetivos específicos são: identificar os parâmetros críticos de monitoramento, como temperatura e horas de operação, desenvolver um dispositivo de baixo custo, implementar um sistema de alertas para notificar as equipes de manutenção sobre intervenções necessárias e avaliar a eficiência do dispositivo.
 
 ## 1.2 Proposta da solução
 
-_Descreva resumidamente sua proposta de solução (em alto nível) e como essa solução pretende resolver o problema, atendendo os objetivos listados na seção anterior._
+&nbsp;&nbsp;&nbsp;&nbsp;Nossa proposta de solução visa o desenvolvimento de um sistema integrado para o monitoramento contínuo dos status dos equipamentos do IPT. Esse sistema será projetado para permitir o acompanhamento em tempo real de uma ampla gama de variáveis relacionadas às condições operacionais dos equipamentos, como temperatura e duração de cada ciclo de operação. Dessa forma, será possível identificar rapidamente qualquer indício de falha, além de antecipar a necessidade de intervenções de manutenção de maneira mais ágil e preventiva. A implementação desse sistema trará como principal benefício uma melhora significativa da eficiência operacional, minimizando o tempo de inatividade e reduzindo não só os custos de manutenção, mas também as interrupções na produção. Com o monitoramento em tempo real e a detecção precoce de problemas, será possível evitar que pequenos defeitos se transformem em falhas graves, que exigem reparos custosos e demorados. O resultado esperado com a adoção dessa solução é uma operação mais estável e eficiente, com menos interrupções e uma redução significativa nos custos relacionados à manutenção.
 
 ## 1.3 Justificativa
 
-_Faça uma breve defesa de sua proposta de solução, escreva sobre seus potenciais, seus benefícios e como ela se diferencia._
+&nbsp;&nbsp;&nbsp;&nbsp;Nossa solução propõe um sistema integrado de monitoramento em tempo real dos equipamentos do IPT, permitindo acompanhar variáveis como temperatura e ciclos de operação. Isso facilita a detecção rápida de falhas e a redução de inatividade, melhorando a eficiência operacional. O sistema otimiza a gestão de manutenção, reduzindo custos e evitando paradas prolongadas, garantindo maior estabilidade e continuidade na produção. Um diferencial da nossa solução é o fato de estar diretamente integrada com o sistema do IPT facilitando significativamente a implementação real do projeto.
 
 # <a name="c2"></a>2. Metodologia (sprint 3)
 
@@ -49,84 +51,354 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 ## 3.1. Domínio de Fundamentos de Negócio
 
-_Link para os templates de negócios: https://drive.google.com/drive/folders/1lTqisJ_gxxtc5J5aXM8ula2kQ4MsII_M?usp=sharing_
-
 ### 3.1.1. Contexto da Indústria (sprint 1)	
 
-_O aluno deve fornecer informações sobre a concorrência (mínimo 3 competidores - 1 parágrafo; modelo de negócio - 1 parágrafo, e tendências - 1 parágrafo). Considere o setor do parceiro. Por exemplo, se o parceiro for a Rede Gazeta, o setor de Televisão.<br>
-<br>
-A análise de 5 forças deve ser feita considerando também o parceiro, o aluno deve preencher o template disponibilizado. No link a seguir há indicações de como avaliar as 5 forças: https://rockcontent.com/br/blog/5-forcas-de-porter/_
+&nbsp;&nbsp;&nbsp;&nbsp;O Instituto de Pesquisas Tecnológicas(IPT) é um instituto  vinculado ao Governo do Estado de São Paulo que  colabora para o desenvolvimento nacional na criação de soluções tecnológicas para setores da economia, governos e sociedade em apoio à superação de desafios. O IPT atua principalmente em áreas como: pesquisa, desenvolvimento e inovação, serviços tecnológicos, serviços metrológicos e educação em tecnologia.</p>
+&nbsp;&nbsp;&nbsp;&nbsp;O diferencial do IPT está na sua capacidade de oferecer soluções de inovação aberta, apoiando seus clientes na criação de redes de parceiros para projetos de pesquisa, desenvolvimento e inovação (PD&I), conectando-os a instituições científicas, startups e empresas. O instituto também desenvolve tecnologias para processos e produtos, desde a escala de bancada até a escala piloto, e oferece suporte para a obtenção de recursos de fomento junto a agências federais e estaduais, como Finep, BNDES e FAPESP, além de ser credenciado pela Embrapii nos temas de Materiais Avançados e Processos Biotecnológicos.</p>
+&nbsp;&nbsp;&nbsp;&nbsp;O IPT adota uma abordagem multidisciplinar em seus serviços tecnológicos, combinando diferentes áreas de conhecimento para oferecer consultoria e avaliações técnicas, com isenção e rigor técnico, além de realizar ensaios e análises em diferentes escalas, desde microscópica até equipamentos de grande porte, desenvolvendo métodos sob medida conforme a demanda dos clientes. Esses elementos permitem ao IPT desenvolver soluções tecnológicas completas e suporte para projetos em diferentes estágios, desde a concepção até a implementação, sempre alinhado às necessidades específicas de seus parceiros e clientes.</p>
+&nbsp;&nbsp;&nbsp;&nbsp;Quanto à concorrência, destaca-se outros institutos de pesquisa, universidades, e centros de inovação que também atuam no desenvolvimento tecnológico e prestação de serviços técnicos. Entre esses concorrentes estão instituições como o Instituto Nacional de Tecnologia (INT), a Embrapa (Empresa Brasileira de Pesquisa Agropecuária), o SENAI-CIMATEC, e universidades que possuem núcleos de pesquisa tecnológica, como USP, UNICAMP, e UFRJ.</p>
+&nbsp;&nbsp;&nbsp;&nbsp;O Instituto Nacional de Tecnologia (INT), ligado ao Ministério da Ciência, Tecnologia e Inovações, atua em várias áreas industriais, oferecendo soluções tecnológicas em setores como energia, materiais e meio ambiente. Assim como o IPT, o INT oferece serviços de inovação e desenvolvimento tecnológico, além de consultorias especializadas, o que cria uma competição direta em mercados como o de inovação aberta e transferência de tecnologia. A Embrapa, com foco na pesquisa agropecuária, é uma referência em soluções tecnológicas para o agronegócio. Embora o IPT não tenha um foco na agricultura, a Embrapa compete em áreas correlatas, como biotecnologia e desenvolvimento de materiais aplicados à agricultura, criando uma sobreposição em projetos interdisciplinares que envolvem essas áreas.</p>
+&nbsp;&nbsp;&nbsp;&nbsp;O SENAI-CIMATEC é uma das principais instituições de ensino e pesquisa aplicada do país, com forte atuação em tecnologia industrial, como automação, robótica, manufatura e energias renováveis. Por ter uma relação próxima com a indústria, o SENAI-CIMATEC disputa com o IPT projetos que envolvem inovação industrial e consultoria para o setor produtivo, impactando diretamente o mercado em que o IPT opera. </p>
 
-### 3.1.2. Análise SWOT (sprint 1)	
 
-_A entrega deve ser realizada no formato de quadrante (template), semelhante ao template disponibilizado. Em forças e fraquezas considerar aspectos internos e em oportunidades e ameaças, aspectos externos. Essa análise deve ser feita com relação ao parceiro, por exemplo a Rede Gazeta._   
+&nbsp;&nbsp;&nbsp;&nbsp;As universidades com núcleos de pesquisa tecnológica, como USP, UNICAMP e UFRJ, também são concorrentes relevantes, pois desenvolvem projetos de pesquisa aplicada em diversas áreas, além de terem infraestrutura de laboratórios e pesquisadores capacitados. Esses núcleos de pesquisa universitários oferecem serviços similares ao IPT, como desenvolvimento de novas tecnologias, ensaios laboratoriais e consultoria para empresas, o que pressiona a competitividade do IPT em projetos de inovação acadêmico-empresarial.</p>
+&nbsp;&nbsp;&nbsp;&nbsp;Tendo em vista isso, o mercado no qual o IPT está inserido demonstra-se extremamente concorrido e cada vez mais focado em inovação aberta, digitalização e sustentabilidade.Ao mesmo tempo, o mercado está migrando para modelos de colaboração com empresas, startups e universidades em ecossistemas de inovação cada vez mais valorizados. O IPT precisa se adaptar às novas tecnologias emergentes, como inteligência artificial, big data e internet das coisas (IoT), além de priorizar soluções voltadas para sustentabilidade e eficiência energética. Logo, investir na expansão de parcerias, no desenvolvimento de novas tecnologias e na capacitação de profissionais, para manter sua relevância e competitividade frente a instituições de peso como INT, Embrapa, SENAI-CIMATEC e as principais universidades brasileiras torna-se essencial para esse mercado.</p>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Para melhor compreensão do contexto da indúdria foi realizada uma análise das 5 forças de Porter:</p>
+
+<div align="center">
+<sub><a name="f"></a>Figura X - 5 forças de porter IPT</sub>
+<img src="../assets/5_forcas_IPT.png" width="100%" alt="Foto 5 forças de porter IPT"/>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+<p>
+
+&nbsp;&nbsp;&nbsp;&nbsp;O **poder de barganha dos fornecedores** para o IPT é moderado. Apesar do instituto depender de insumos tecnológicos, equipamentos de alta tecnologia e softwares especializados, há uma diversidade de fornecedores no mercado que pode atender a essas necessidades. Isso possibilita a negociação de melhores preços e condições. No entanto, para itens altamente especializados e de difícil substituição, como certos equipamentos científicos e insumos de laboratório específicos, o poder de barganha dos fornecedores aumenta, impactando os custos e a flexibilidade do IPT. Portanto, o impacto dessa força é moderado, pois a variedade de opções reduz o poder dos fornecedores, mas a dependência de itens especializados o aumenta.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Em relação à **ameaça de produtos substitutos**, o IPT se encontra em uma posição segura. A variedade de serviços oferecidos, que abrange várias áreas tecnológicas e científicas, torna difícil a substituição por produtos ou serviços equivalentes. A especialização e a capacidade de adaptação às demandas específicas de cada projeto reduzem essa ameaça, pois poucos concorrentes conseguem igualar ao conhecimento técnico e a qualidade dos serviços fornecidos pelo IPT. Logo, a ameaça de substitutos é considerada baixa, já que a instituição oferece serviços difíceis de replicar no mercado que está inserido.
+
+&nbsp;&nbsp;&nbsp;&nbsp;A **ameaça de novos entrantes** no mercado de pesquisa tecnológica é baixa para o IPT. A reputação consolidada ao longo de sua história, somada com a confiança que seus clientes depositam na qualidade dos serviços prestados, cria uma barreira significativa para novos competidores. Além disso, os altos custos de entrada no mercado, que exigem infraestrutura avançada, laboratórios especializados e capacidade técnica, tornam difícil para novos entrantes competirem diretamente. Portando, devido ao fato de o mercado ser altamente concorrido, com instituições como o INT, Embrapa, SENAI-CIMATEC e universidades estabelecidas, o a entrada de novos players é menos provável.
+
+&nbsp;&nbsp;&nbsp;&nbsp;A **rivalidade entre os concorrentes**no setor de pesquisa e inovação tecnológica é alta. O IPT enfrenta competição acirrada de outras grandes instituições de pesquisa, como o INT, Embrapa e centros universitários. Todas essas instituições competem por financiamento, projetos de pesquisa e parcerias com o setor privado. No entanto, a reputação e o longo histórico do IPT, juntamente com suas especialidades multidisciplinares e capacidade de execução de projetos em várias áreas, ajudam a manter sua posição e competitividade. Ainda assim, a rivalidade constante pressiona o IPT a continuar inovando e mantendo altos padrões de qualidade para se destacar no mercado.
+
+&nbsp;&nbsp;&nbsp;&nbsp;O **poder de barganha dos clientes** no caso do IPT é baixo. O instituto oferece uma vasta variedade de serviços especializados e personalizados para atender às necessidades de cada cliente, desde consultorias técnicas até desenvolvimento de produtos em escalas diversas. A abordagem multidisciplinar do IPT, combinada com sua capacidade de realizar análises complexas, cria uma dependência dos clientes em relação aos serviços prestados. Além disso, o reconhecimento da qualidade e confiabilidade dos resultados do IPT faz com que os clientes tenham poucas opções alternativas com o mesmo nível de qualidade, reduzindo o poder de barganha dos clientes.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, o IPT opera em um mercado que se caracteriza por uma alta rivalidade, porém com baixa ameaça de substitutos, baixa possibilidade de novos entrantese e  pouco poder de barganha dos clientes, o que fortalece sua posição competitiva. No entanto, o poder moderado dos fornecedores junto a essa alta rivalidade no mercado exige que o IPT continue investindo em inovação e na manutenção de sua infraestrutura tecnológica para sustentar sua vantagem competitiva. Essas forças combinadas indicam que o IPT está bem posicionado no mercado, mas deve continuar atento às mudanças externas.
+
+### 3.1.2. Análise SWOT (sprint 1)
+
+&nbsp;&nbsp;&nbsp;&nbsp;A matriz SWOT é uma ferramenta de análises de mercado utilizada para identificar e analisar as forças (Strengths), fraquezas (Weaknesses), oportunidades (Opportunities) e ameaças (Threats) de uma empresa ou projeto. O objetivo dessa análise é oferecer uma visão clara e agrangente das condições internas e externas que podem impactar no desenvolvimento de um projeto e no desempenho da empresa, o que ajuda na formulação de estratégias eficientes para alcançar os objetivos empresariais.
+
+<div align="center">
+<sub>Figura X - Matriz Swot</sub><br>
+<img src="../assets/matriz_swot.png" width="80%" ><br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+#### Forças (Strengths)
+
+1. **Infraestrutura Avançada**
+   - O IPT conta com uma infraestrutura de ponta, com laboratórios que possuem equipamentos altamente tecnológicos para realizar pesquisas, ensaios, análises e testes. Essa infraestrutura é um dos maiores ativos da instituição, pois permite que o instituto garanta precisão e confiabilidade em seus serviços.
+   
+2. **Acesso à Verba**
+   - O IPT, por ser uma instituição pública, possui acesso à verbas governamentais que possibilitam o financiamento de grandes projetos. Além disso, as parcerias com o setor privado também ampliam o fluxo de recursos financeiros para inovação.
+
+3. **Equipe Especializada**
+   - Com uma equipe de grande diversidade acadêmica composta por especialistas em diferentes áreas tecnológicas, o IPT se destaca pela capacidade técnica e experiência em solucionar desafios complexos, desde problemas industriais até pesquisas de alto impacto.
+
+#### Fraquezas (Weaknesses)
+
+1. **Burocracia para o Desenvolvimento dos Projetos**
+   - Como uma instituição pública, o IPT enfrenta desafios relacionados à burocracia, o que pode acabar atrasando processos e aumentando o tempo necessário para iniciar, desenvolver e finalizar projetos.
+
+2. **Dependência de Recursos Públicos**
+   - Embora o IPT possua acesso a verbas, a dependência intrínseca de recursos públicos pode representar um problema, especialmente em momentos de instabilidade econômica e política no país, que podem acarretar em cortes de financiamento de verbas para ciência e tecnologia.
+
+#### Oportunidades (Opportunities)
+
+1. **Mercado da Indústria 4.0 em Expansão**
+   - Com o avanço da indústria 4.0 e o crescimento de novas tecnologias emergentes, como IoT e inteligência artificial, o IPT tem uma oportunidade única de expandir sua atuação e se posicionar como um dos líderes na implementação dessas tecnologias de alto nível no Brasil.
+
+2. **Alta Demanda**
+   - A crescente demanda por soluções tecnológicas avançadas e sustentáveis no setor industrial proporciona ao IPT uma grande oportunidade de se consolidar como referência na criação de soluções inovadoras.
+
+3. **Busca por Avanços Tecnológicos no Ambiente Industrial**
+   - Empresas buscam cada vez mais otimizar seus processos e reduzir custos por meio das inovações tecnológicas. O IPT está no centro desse mercado e está preparado para atender a essa crescente demanda, ainda mais com projetos voltados para a sustentabilidade, eficiência energética e minimização de custos.
+
+#### Ameaças (Threats)
+
+1. **Alterações de Regulação no Campo Industrial**
+   - Mudanças em regulamentações governamentais e normativas industriais podem acontecer, e afetam a maneira como o IPT opera e financia seus projetos. A necessidade de se adequar constantemente às novas regras pode gerar custos adicionais e não previstos no orçamento inicial de investimento financeiro e de tempo.
+
+2. **Equipamentos com Mau Funcionamento e Aparelhos Obsoletos**
+   - Alguns dos equipamentos utilizados no IPT podem ser obsoletos e exigem manutenções mais frequentemente. A falta de atualização constante pode prejudicar a competitividade da instituição no mercado brasileiro de pesquisas, principalmente porque labotatórios de pesquisa privados sofrem menos com equipamentos datatos e obsoletos e estão em constante atualização em seus equipamentos.
+
+3. **Concorrência com Outros Laboratórios de Pesquisa**
+   - O IPT enfrenta uma crescente concorrência tanto de instituições privadas quanto de laboratórios de pesquisa internacionais, que oferecer serviços com menos burocracia e maior agilidade, além de que podem estar tecnologicamente mais atualizados, com maior corpo acadêmico e acesso facilitado às inovações mais recentes do mercado.
 
 ### 3.1.3. Descrição da Solução a ser Desenvolvida (sprint 1)	
 
 #### 3.1.3.1 Qual é o problema a ser resolvido
+&nbsp;&nbsp;&nbsp;&nbsp;O problema identificado é a falta de um sistema automatizado para o monitoramento contínuo dos equipamentos no laboratório de processos metalúrgicos. Essa ausência resulta em altos custos operacionais, desgaste prematuro dos equipamentos e frequentes interrupções no funcionamento, devido à supervisão inadequada das condições operacionais.
 
 #### 3.1.3.2 Qual a solução proposta (visão de negócios)
+&nbsp;&nbsp;&nbsp;&nbsp;A solução proposta envolve o desenvolvimento de um dispositivo de baixo custo, capaz de monitorar de forma automatizada as condições operacionais dos equipamentos, independentemente de estarem em uso. Este sistema visa monitorar variáveis críticas, como temperatura, vibração e tempo de uso, permitindo a detecção de falhas ou a necessidade de manutenção preventiva, antes que os problemas causem falhas maiores ou paradas inesperadas.
 
 #### 3.1.3.3 Como a solução proposta deverá ser utilizada
+&nbsp;&nbsp;&nbsp;&nbsp;A solução será implementada como um sistema de monitoramento integrado aos equipamentos, funcionando de maneira contínua e coletando dados em tempo real. As informações serão transmitidas para uma central de controle, onde alertas e relatórios de manutenção serão gerados automaticamente. O sistema deverá ser de fácil integração com os sistemas já existentes, com uma interface amigável para o acompanhamento pelos técnicos e engenheiros.
 
 #### 3.1.3.4 Quais os benefícios trazidos pela solução proposta
+&nbsp;&nbsp;&nbsp;&nbsp;Os benefícios esperados da solução proposta são diversos. Em primeiro lugar, haverá uma significativa redução dos custos operacionais, já que o monitoramento automatizado permitirá a realização de manutenções preventivas, evitando falhas inesperadas e, consequentemente, prolongando a vida útil dos equipamentos. Além disso, a eficiência operacional será aumentada, pois o monitoramento contínuo garantirá maior disponibilidade dos equipamentos, reduzindo o tempo de inatividade. Outro benefício importante é a melhoria na tomada de decisões, que será baseada em dados coletados em tempo real sobre o estado dos equipamentos, o que possibilitará uma gestão mais eficaz dos recursos. Por fim, a solução também contribuirá para aumentar a segurança no ambiente de trabalho, ao detectar falhas antecipadamente, prevenindo acidentes e garantindo a segurança dos operadores.
 
 #### 3.1.3.5 Qual será o critério de sucesso e qual medida será utilizada para o avaliar
-	
+&nbsp;&nbsp;&nbsp;&nbsp;O sucesso do projeto será alcançado se a solução proposta for capaz de monitorar continuamente os equipamentos do laboratório de processos metalúrgicos, solucionando de maneira eficaz os problemas relacionados à manutenção e disponibilidade dos equipamentos. Para medir esse sucesso, será fundamental utilizar indicadores de satisfação dos operadores e técnicos, verificando se o sistema automatizado melhora a experiência de uso e gestão dos equipamentos. Além disso, será considerada a redução de falhas e interrupções frequentes, que anteriormente impactavam a operação devido à falta de monitoramento adequado. A implementação bem-sucedida será confirmada pela capacidade da solução em prevenir erros, aumentar a eficiência e prolongar a vida útil dos equipamentos, garantindo a disponibilidade contínua para os projetos e ensaios realizados no laboratório.
+
 ### 3.1.4. Value Proposition Canvas (sprint 1)	
 
-_O Canvas da proposta de valor deve ser feito considerando a solução que vocês estão desenvolvendo. Usar o template disponível no drive da turma._     
+&nbsp;&nbsp;&nbsp;&nbsp;O Value Proposition Canvas é uma ferramenta visual utilizada para ajudar a desenvolver e alinhar a proposta de valor de um produto ou serviço às necessidades dos clientes. Ele é dividido em duas áreas principais: o Perfil do Cliente e o Mapa de Valor.
+
+&nbsp;&nbsp;&nbsp;&nbsp;No Perfil do Cliente, são analisadas as tarefas que o cliente precisa realizar (jobs), os problemas ou desafios que ele enfrenta (pains) e os benefícios ou resultados que ele deseja alcançar (gains). Isso ajuda a entender com maior profundidade o que realmente importa para o cliente e quais são suas principais preocupações e desejos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Já o Mapa de Valor descreve como o produto ou serviço(Products & services) atende a essas necessidades. Aqui são detalhados os produtos e serviços oferecidos, como eles ajudam a resolver os problemas do cliente (Pain relievers) e como eles criam valor adicional, gerando benefícios que o cliente valoriza (Gain creators).
+
+&nbsp;&nbsp;&nbsp;&nbsp;O objetivo do Value Proposition Canvas é garantir que a solução desenvolvida esteja diretamente conectada às dores e necessidades do cliente, oferecendo um valor claro e relevante. Ele ajuda a identificar se a proposta de valor realmente faz sentido para o cliente, focado em entregar uma solução que resolva seus problemas e maximize os benefícios desejados.
+<div align="center">
+<sub>Figura X - Value Proposition Canvas</sub><br>
+<img src="../assets/ValuePropositionCanvas.png" width="80%" ><br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+#### 1. Customer Profile(Perfil do usuário)
+##### Pains(Dores)
+1.  Dificuldade de planejar trocas ou manutenção por falta de dados
+Sem monitoramento contínuo, a equipe de manutenção depende de ciclos predefinidos ou de diagnósticos manuais, o que muitas vezes resulta em manutenções mal planejadas ou desnecessárias. A solução IoT resolve esse problema fornecendo dados em tempo real, possibilitando decisões baseadas em evidências, o que resulta em planejamento otimizado e maior eficiência operacional.
+2.  Falta de monitoramento contínuo, levando a manutenções corretivas mais caras e demoradas
+Sem um sistema de monitoramento contínuo, a equipe de manutenção muitas vezes só percebe problemas quando o equipamento já está danificado ou funcionando abaixo do ideal. Isso resulta em manutenções corretivas, que são mais caras e demoradas do que as manutenções preventivas. Além disso, a interrupção causada pela falha do equipamento pode impactar diretamente as operações laboratoriais, gerando atrasos nas pesquisas e aumento de custos operacionais. A ausência de dados em tempo real também dificulta o planejamento adequado das intervenções, aumentando o risco de tempos de inatividade longos e não programados.
+
+3. Risco de falhas inesperadas que impactam a produtividade
+O risco de falhas inesperadas em equipamentos é elevado quando não há um sistema de monitoramento eficiente. Equipamentos críticos podem falhar subitamente, paralisando processos de laboratório e comprometendo prazos de projetos importantes. Além do impacto direto na produtividade, as falhas inesperadas podem gerar custos significativos, tanto pela substituição de componentes quanto pelo tempo ocioso causado pela interrupção das atividades. Sem monitoramento, essas falhas não são previstas e corrigidas a tempo, gerando uma cadeia de problemas que poderia ser evitada com uma solução de IoT que acompanhe continuamente as condições dos equipamentos.
+##### Gains(ganhos)
+1. Redução dos custos de manutenção, evitando manutenções corretivas
+A solução permite que a maioria das falhas seja prevista com antecedência, o que reduz a necessidade de reparos de emergência, normalmente mais caros e que causam longos períodos de inatividade. Manutenções preventivas são agendadas com base no estado real do equipamento, otimizando o ciclo de manutenção e evitando gastos desnecessários com consertos urgentes.
+2. Redução do tempo de inatividade não planejado com ações preventivas automáticas
+Com o monitoramento contínuo e a geração de alertas automáticos, o sistema detecta problemas potenciais antes que se tornem críticos. A partir daí, ações preventivas são recomendadas e podem ser agendadas para momentos em que o impacto sobre a operação seja mínimo. Isso resulta em uma diminuição significativa do tempo de inatividade não planejado, garantindo maior disponibilidade dos equipamentos.
+3. Aumento da vida útil dos equipamentos com monitoramento contínuo
+Ao monitorar constantemente o estado dos equipamentos, o sistema de IoT ajuda a prolongar a vida útil das máquinas, uma vez que falhas catastróficas são evitadas, e o uso inadequado é corrigido rapidamente. Intervenções preventivas ajudam a manter as máquinas em condições ideais de funcionamento, evitando que pequenos problemas se agravem.
+4. Melhoria da eficiência operacional com menos tempo de inatividade não planejado
+A redução de paradas inesperadas significa que os processos laboratoriais podem continuar sem interrupções, melhorando a eficiência geral das operações. Isso é especialmente importante em ambientes de laboratório, onde o tempo de inatividade pode prejudicar a continuidade das pesquisas e gerar atrasos nos resultados.
+
+##### Customer Jobs(Tarefas do cliente)
+
+1. Monitoramento do estado e da vida útil para evitar falhas e minimizar paradas
+A principal função do sistema de IoT é monitorar o estado e o desempenho dos equipamentos continuamente, fornecendo alertas quando o desempenho começa a cair ou se aproxima do fim da vida útil. Isso permite que intervenções sejam realizadas antes de qualquer falha, minimizando paradas inesperadas e maximizando o tempo produtivo das máquinas.
+2. Cumprimento de requisitos de manutenção preventiva e regulatórios
+Muitos equipamentos de laboratório estão sujeitos a regulamentos rigorosos quanto à manutenção e operação, especialmente quando usados em pesquisas críticas. A solução de IoT garante que os equipamentos estejam sempre dentro dos padrões operacionais exigidos, gerando relatórios que facilitam o cumprimento das normas de manutenção preventiva e regulatória.
+#### 2. Value Map (Mapa de Valor):
+##### Pain relievers(Aliviadores de Dores)
+1.  Planejamento preciso para substituições ou reparos com base em dados reais
+O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste de cada equipamento. Isso possibilita previsões exatas sobre a vida útil restante das máquinas, permitindo que os gestores planejem substituições ou reparos com base em informações confiáveis. Dessa forma, evita-se tanto a substituição prematura de equipamentos que ainda têm vida útil quanto a manutenção atrasada de equipamentos que estão perto do fim de sua capacidade operacional.
+2. Redução dos custos de manutenção, evitando manutenções corretivas
+A solução permite que a maioria das falhas seja prevista com antecedência, o que reduz a necessidade de reparos de emergência, normalmente mais caros e que causam longos períodos de inatividade. Manutenções preventivas são agendadas com base no estado real do equipamento, otimizando o ciclo de manutenção e evitando gastos desnecessários com consertos urgentes.
+3. Redução do tempo de inatividade não planejado com ações preventivas automáticas
+Com o monitoramento contínuo e a geração de alertas automáticos, o sistema detecta problemas potenciais antes que se tornem críticos. A partir daí, ações preventivas são recomendadas e podem ser agendadas para momentos em que o impacto sobre a operação seja mínimo. Isso resulta em uma diminuição significativa do tempo de inatividade não planejado, garantindo maior disponibilidade dos equipamentos.
+##### Products & Services(Aliviadores de Dores)
+1. Aplicação de IOT para o monitoramento de condição de equipamentos de laboratório.
+A aplicação de IoT (Internet of Things) para o monitoramento de condição de equipamentos de laboratório envolve o uso de sensores conectados a uma rede que coleta, processa e transmite dados em tempo real sobre o estado dos equipamentos. Esses sensores podem monitorar diversas condições, como temperatura, vibração, tempo de uso e outros parâmetros críticos que indicam o desempenho e a saúde das máquinas.
+Com o monitoramento contínuo, é possível prever falhas, realizar manutenções preventivas e otimizar o tempo de vida útil dos equipamentos. A IoT permite que os gestores de laboratório acompanhem remotamente as condições dos dispositivos, recebam alertas automáticos quando algum parâmetro estiver fora do padrão e gerem relatórios detalhados para melhorar o planejamento da manutenção. Isso resulta em menor tempo de inatividade, redução de custos operacionais e maior eficiência nos processos laboratoriais.
+##### Gains Creator(Criadores de ganho)
+1. Solução de baixo custo para monitoramento contínuo e independente
+A solução de IoT oferecida é projetada para ser acessível, proporcionando monitoramento contínuo das condições dos equipamentos, sem a necessidade de alocação constante de recursos humanos. Sensores de baixo custo conectados a uma plataforma central monitoram parâmetros críticos (como temperatura, vibração e horas de operação) 24 horas por dia, 7 dias por semana. Isso elimina a necessidade de inspeções manuais frequentes, permitindo um sistema autônomo que coleta e transmite dados em tempo real.
+2. Melhor organização da equipe de manutenção com planejamento proativo
+Com a integração de IoT, os dados dos equipamentos são analisados e disponibilizados para a equipe de manutenção, permitindo um planejamento mais eficiente. Ao invés de manutenções corretivas que interrompem o funcionamento inesperadamente, as intervenções são agendadas de forma proativa, quando necessário, com base no desgaste real dos componentes. Isso otimiza o uso dos técnicos, evitando sobrecarga e reduzindo o tempo ocioso causado por falhas não previstas.
+3. Planejamento preciso para substituições ou reparos com base em dados reais
+O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste de cada equipamento. Isso possibilita previsões exatas sobre a vida útil restante das máquinas, permitindo que os gestores planejem substituições ou reparos com base em informações confiáveis. Dessa forma, evita-se tanto a substituição prematura de equipamentos que ainda têm vida útil quanto a manutenção atrasada de equipamentos que estão perto do fim de sua capacidade operacional.
+#### Conclusão
+&nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, a aplicação do Value Proposition Canvas ao contexto de monitoramento de equipamentos laboratoriais por meio de IoT é fundamental para alinhar a proposta de valor às reais necessidades do cliente. Ao identificar as dores e desafios, como a falta de monitoramento contínuo e o risco de falhas inesperadas, o Canvas permite o desenvolvimento de uma solução que não só alivia esses problemas, mas também cria valor tangível para o cliente, como a redução de custos operacionais, aumento da eficiência e prolongamento da vida útil dos equipamentos. A implementação de uma solução IoT acessível e autônoma, que oferece monitoramento contínuo e facilita o planejamento proativo da manutenção, transforma a maneira como os laboratórios gerenciam seus ativos, garantindo maior produtividade e eficiência.
+    
 
 ### 3.1.5. Matriz de Riscos (sprint 1)	
 
-_A Matriz de Risco deve ser desenhada considerando o projeto que os alunos estão criando. Deve ser entregue no template disponível no drive da turma. Os alunos devem enumerar os riscos, distribuí-los na matriz e justificar suas decisões._     
+&nbsp;&nbsp;&nbsp;&nbsp;A Matriz de Risco é uma ferramenta utilizada para analisar e avaliar os potenciais riscos de um projeto. Esses riscos são organizados e classificados em uma matriz que analisa a probabilidade de ocorrência do risco e o impacto caso ele se concretize. Com isso, é possível realizar a análise de quais riscos devem ser priorizados, a partir do encontro entre a probabilidade e o impacto, permitindo assim uma melhor gestão do projeto.
 
-### 3.1.6. Política de Privacidade de acordo com a LGPD (sprint 1)	
+&nbsp;&nbsp;&nbsp;&nbsp;Agora a Matriz de Oportunidades é uma ferramenta utilizada para identificar e avaliar as potenciais oportunidades de um projeto ou iniciativa. Essas oportunidades são organizadas e classificadas em uma matriz que considera a probabilidade de sua ocorrência e o impacto positivo que podem gerar, caso sejam aproveitadas, permitindo a visualização clara de quais delas têm o maior potencial de benefício para o projeto. A matriz auxilia na priorização das oportunidades que devem ser exploradas, contribuindo para uma gestão mais proativa e estratégica do projeto.
 
-_A Política de privacidade para o projeto de acordo com a LGPD deve ser escrita considerando o projeto que os alunos estão criando. Os pontos a seguir precisam ser apresentados. O aluno pode utilizar  o Gerador de Política de Privacidade (https://www.nuvemshop.com.br/ferramentas/gerador-politica-de-privacidade), criado pela Nuvemshop e, de acordo com a empresa, já adaptado a LGPD para ter uma prévia e ajustar de acordo com o seu projeto._
+#### Matriz de Riscos
+
+<div align="center">
+<sub>Figura X - Matriz de Riscos </sub><br>
+<img src="../assets/matriz_de_riscos.png" width="90%" ><br>
+<sup>Fonte: Os autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Prioridades dos Riscos:
+ - Baixa Prioridade:
+    1. Falta de comprometimento dos membros da equipe
+        - Impacto: O risco impactaria no projeto como um todo, pois diversos problemas podem ocorrer decorrentes desse risco, como deixar de fazer alguma tarefa ou até mesmo fazer de uma forma incorreta.
+        - Plano de Resposta ao Risco: Mitigar, reduzir a probabilidade e/ou o impacto da ameaça.
+    2. Má comunicação entre os membros da equipe
+        - Impacto: Quando há uma falta de comunicação, há também uma maior probabilidade de mal-entendidos e falta de alinhamento entre as tarefas, resultando em uma entrega ineficaz ou incorreta.
+        - Plano de Resposta ao Risco: Mitigar, reduzir a probabilidade e/ou o impacto da ameaça.
+    3. Falta de conhecimento técnico dos membros da equipe
+        - Impacto: O risco impactaria no projeto como um todo, pois como não há conhecimento técnico se torna impossível realizar o projeto.
+        - Plano de Resposta ao Risco: Mitigar, reduzir a probabilidade e/ou o impacto da ameaça.
+
+ - Média Prioridade:
+    1. Sistema não ser impermeável
+        - Impacto: O risco teria impacto direto no MVP do projeto, pois a impermeabilidade é uma das exigências do parceiro.
+        - Plano de Resposta ao Risco: Mitigar, reduzir a probabilidade e/ou o impacto da ameaça.
+    2. Quebra da LGPD
+        - Impacto: O risco teria impacto severo tanto na imagem do grupo quanto na do Inteli, além de resultar em possíveis sanções legais.
+        - Plano de Resposta ao Risco: Mitigar, reduzir a probabilidade e/ou o impacto da ameaça.
+ - Alta Prioridade:
+    1. Falha técnica no circuiro elétrico
+        - Impacto: O risco teria impacto no projeto como um todo, pois impediria o andamento do projeto inteiro.
+        - Plano de Resposta ao Risco: Mitigar, reduzir a probabilidade e/ou o impacto da ameaça.
+    2. Mudança de opinião do parceiro
+        - Impacto: O risco teria impacto no projeto afetando o escopo e o cronograma. Essas alterações podem exigir revisões no projeto, mudanças nas funcionalidades já desenvolvidas, ou até mesmo a redefinição completa de certas partes do projeto.
+        - Plano de Resposta ao Risco: Mitigar, reduzir a probabilidade e/ou o impacto da ameaça.
+    3. Escolha inadequada de peças para o circuito
+        - Impacto: O risco teria impacto no projeto como um todo, pois afetaria a qualidade da entrega, assim causando também uma insatisfação no parceiro.
+        - Plano de Resposta ao Risco: Mitigar, reduzir a probabilidade e/ou o impacto da ameaça.
+<br>
+<br>
+
+<div align="center">
+<sub>Figura X - Matriz de Oportunidades </sub><br>
+<img src="../assets/matriz_de_oportunidades.png" width="90%" ><br>
+<sup>Fonte: Os autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Prioridades das Oportunidades:
+ - Média Prioridade:
+    1. Documentação detalhada do projeto
+        - Impacto: Facilita a manutenção ou a implementação de *features* no futuro do projeto.
+        - Plano de Resposta à Oportunidade: Aumentar, aumentar a probabilidade e/ou o impacto da oportunidade.
+    2. Rede de Networking
+        - Impacto: Com um networking bem-sucedido pode abrir portas para futuras colaborações, proporcionar acesso a novas oportunidades de carreira, e fortalecer a reputação dos profissionais e da organização.
+        - Plano de Resposta à Oportunidade: Aumentar, aumentar a probabilidade e/ou o impacto da oportunidade.
+    3. Equipe em geral adquirir um grande conhecimento técnico
+        - Impacto: Um aumento na competência técnica permitiria à equipe enfrentar desafios complexos com maior eficiência, resultando em soluções mais inovadoras e eficazes.
+        - Plano de Resposta à Oportunidade: Aumentar, aumentar a probabilidade e/ou o impacto da oportunidade.
+    4. Melhoria na comunicação interna de equipe
+        - Impacto: Com uma comunicação interna boa e efetiva, acaba reduzindo mal-entendidos e também aumentando a eficiência da equipe.
+        - Plano de Resposta à Oportunidade: Aumentar, aumentar a probabilidade e/ou o impacto da oportunidade.
+    5. Rápido entrosamento da equipe
+        - Impacto: Com uma equipe bem entrosada, a comunicação flui melhor, as tarefas são realizadas de forma mais coordenada, o que contribui para a produção de resultados de maior qualidade no projeto.
+        - Plano de Resposta à Oportunidade: Aumentar, aumentar a probabilidade e/ou o impacto da oportunidade.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Por fim, a análise completa dos possíveis riscos que podem influenciar o desenvolvimento da solução IoT é facilitada pela Matriz de Riscos. Ao identificar os riscos com base em seu impacto e probabilidade de ocorrência, é possível estabelecer uma ordem de prioridades para as ameaças. Além disso, a Matriz de Riscos também permite identificar e explorar oportunidades que podem potencialmente beneficiar o projeto. Assim, além de prever ameaças, a matriz também serve como um guia para aproveitar ao máximo as condições favoráveis, contribuindo para o alcance dos objetivos e o sucesso do projeto.
+
+
+### 3.1.6. Política de Privacidade de acordo com a LGPD
+
+&nbsp;&nbsp;&nbsp;&nbsp;A Política de Privacidade é um documento importante no contexto de colaboração entre o IPTecos — o Grupo 03 do 4º módulo de 2024 da Turma 12 de alunos do Inteli — e o Instituto de Pesquisas Tecnológicas (IPT) dada a necessidade de coleta e análise de dados. Esse documento serve para assegurar aos usuários, colaboradores e parceiros, enquanto titulares dos dados, que seus dados pessoais estão sendo tratados com respeito e de acordo com as Lei Geral de Proteção de Dados (LGPD).
 
 #### 3.1.6.1 Informações gerais sobre a empresa / organização
 
+&nbsp;&nbsp;&nbsp;&nbsp;O Instituto de Tecnologia e Liderança (Inteli), pessoa jurídica de direito privado, está localizada na Av. Prof. Almeida Prado, 520 - Butantã, São Paulo - SP, 05508-070, e inscrita no CNPJ/MF sob o nº 28.226.170/0001-08. A equipe IPTecos valoriza a privacidade e a segurança dos dados de todos os parceiros, colaboradores e usuários relacionados ao projeto desenvolvido.
+
 #### 3.1.6.2 Informações sobre o tratamento de dados
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os dados pessoais coletados serão tratados com o objetivo de gerenciar o relacionamento com o usuário, melhorar a experiência na plataforma e garantir a segurança dessa aplicação. Além disso, os dados coletados via sensores conforme descrito no RF1 (Requisitos funcionais os quais estão descritos na seção 3.3.1).
 
 #### 3.1.6.3 Quais são os dados coletados
 
+&nbsp;&nbsp;&nbsp;&nbsp;Foram coletados dados como nome, *e-mail*, cargo no IPT, além de dados não fornecidos diretamente pelo usuário, como IP e localização. Além disso, dados de sensores, incluindo temperatura, pressão e vibração, também foram coletados.
+
 #### 3.1.6.4 Onde os dados são coletados 
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os dados são coletados através da plataforma *web* desenvolvida, bem como diretamente dos sensores conectados ao sistema produzido.
 
 #### 3.1.6.5 Para quais finalidades os dados serão utilizadas
 
+&nbsp;&nbsp;&nbsp;&nbsp;Os dados são utilizados para proteção da plataforma *web*, identificação do usuário, monitoramento e análise de condições ambientais através dos sensores.
+
 #### 3.1.6.6 Onde os dados ficam armazenados 
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os dados ficam armazenados na nuvem e em servidores locais, para processamento imediato dos dados coletados pelos sensores.
 
 #### 3.1.6.7 Qual o período de armazenamento dos dados (retenção)
 
-#### 3.1.6.8 Uso de cookies e/ou tecnologias semelhantes
+&nbsp;&nbsp;&nbsp;&nbsp;O período de armazenamento dos dados é de 3 meses, podendo variar conforme a necessidade e sempre com avisos prévios.
+
+#### 3.1.6.8 Uso de *cookies* e/ou tecnologias semelhantes
+
+&nbsp;&nbsp;&nbsp;&nbsp;Não são utilizados *cookies* ou tecnologias semelhantes na plataforma *web* desenvolvida.
 
 #### 3.1.6.9 Com quem esses dados são compartilhados (parceiros, fornecedores, subcontratados)
 
+&nbsp;&nbsp;&nbsp;&nbsp;Os dados são compartilhados com o IPT, possivelmente com a empresa provedora do servidor *cloud*, e com dispositivos conectados à rede IoT, seguindo as diretrizes de segurança e privacidade.
+
 #### 3.1.6.10 Informações sobre medidas de segurança adotadas pela empresa
+
+&nbsp;&nbsp;&nbsp;&nbsp;Serão adotadas medidas técnicas e organizacionais adequadas para proteger os dados pessoais, conforme previsto na LGPD, incluindo criptografia e protocolos de segurança para a transmissão de dados entre sensores e nossa plataforma.
 
 #### 3.1.6.11 Orientações sobre como a empresa/organização atende aos direitos dos usuários
 
+&nbsp;&nbsp;&nbsp;&nbsp;Os usuários podem exercer seus direitos entrando em contato conosco através do e-mail parcerias@inteli.edu.br. O time IPTecos garante a transparência e o acesso aos dados pessoais, bem como a correção e eliminação dos mesmos quando solicitado.
+
 #### 3.1.6.12 Informações sobre como o titular de dados pode solicitar e exercer os seus direitos
+
+&nbsp;&nbsp;&nbsp;&nbsp;O titular dos dados pode solicitar acesso, correção, eliminação, entre os outros direitos previtos pela LGPD, entrando em contato através do e-mail parcerias@inteli.edu.br. É garantido pelo time IPTecos a resposta de todas as solicitações em um prazo razoável e conforme a legislação aplicável.
 
 #### 3.1.6.13 Informações de contato do Data Protection Officer (DPO) ou encarregado de proteção de dados da organização
 
+&nbsp;&nbsp;&nbsp;&nbsp;O IPTecos está comprometido com a transparência e a proteção dos dados pessoais de seus usuários, clientes, parceiros e fornecedores. Para garantir que todos os processos relacionados ao tratamento de dados pessoais estejam em conformidade com a Lei Geral de Proteção de Dados (LGPD), é possível o contato com o Encarregado de Proteção de Dados (Data Protection Officer - DPO), responsável por supervisionar todas as atividades relacionadas ao tratamento de dados pessoais, assegurando que a conformidade com as leis de proteção de dados aplicáveis, e atuando como ponto de contato entre o IPTecos, os titulares dos dados e a Autoridade Nacional de Proteção de Dados (ANPD).
 
-### 3.1.7. Bill of Material (BOM) (sprint 1)
-_BOM (Bill of Material) pode ser definido como uma lista completa de materiais, que detalha todos os itens necessários para construir, fabricar ou reparar um produto. Deve-se preencher o template fornecido.
+&nbsp;&nbsp;&nbsp;&nbsp;Para entrar em contato com o DPO, o titular dos dados pode enviar um e-mail para parcerias@inteli.edu.br, detalhando o motivo do contato e fornecendo informações suficientes para que seja possível identificar os dados nos sistemas e atender à solicitação de forma eficiente. O DPO estará à disposição para esclarecer dúvidas, receber reclamações ou sugestões, e tratar de quaisquer questões relacionadas à proteção de dados pessoais.
 
+&nbsp;&nbsp;&nbsp;&nbsp;Reforça-se, por fim, o compromisso do IPTecos com a privacidade e a segurança dos dados pessoais coletados, de forma que o time se coloca à disposição para ajudar em qualquer questão relacionada à proteção desses dados.
 
+### 3.1.7. Bill of Material (BOM)
 
+&nbsp;&nbsp;&nbsp;&nbsp;O Bill of material (_BOM_) é um processo utilizado por empresas para estimar o valor do desenvolvimento de um produto. Isso auxilia a empresa a garantir uma previsibilidade de custos de produção, os possíveis fornecedores e como gerir os gastos da produção sem que ultrapassem, de forma prejudicial, os valores estimados. A seguir, está listado o _BOM_ inicial do projeto, tendo em vista cada o valor unitário. Assim, a figura evicendia todos os materiais necessários para desenvolver o protótipo da solução IoT para o IPT.
+
+<div align="center">
+<sub>Figura X - Bill of Material (BOM) </sub><br>
+<img src="../assets/tabela_bom.png" width="80%" ><br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Por fim, a formulação da Bill of Material é uma etapa importante para projetos que envolvem a compra de produtos físicos para a montagem de um protótipo. Com uma lista específica, colaboradores e gestores têm acesso ao escopo completo e objetivo dos recursos necessários para a execução do projeto. Para esse projeto, a utilização da _BOM_, juntamente com informações extraídas de diversos sites de compra online, permitiu estimar um valor total de custos. Embora seja uma estimativa, esse valor fornece uma base confiável para o planejamento financeiro e para a tomada de decisões. Além disso, a _BOM_ traz dados importantes sobre a quantidade de componentes necessários por placa de circuito impresso (PCB). Essa informação é importante para garantir uma montagem eficiente, evitando erros ou gastos adicionais. Assim, a _Bill of Material_ facilita o planejamento e a organização, e serve como uma maneira prática para garantir a execução bem-sucedida do projeto.
 
 ## 3.2. Domínio de Fundamentos de Experiência de Usuário 
 
 ### 3.2.1. Personas (sprint 1)	
 
-_Coloque aqui suas Personas:_
-- _Representação fictícia do público-alvo._
-- _Baseada em dados reais e pesquisas._
-- _Humaniza o público, facilitando decisões centradas no usuário._
-- _Trabalhar na criação de pelo menos uma Persona_
+&nbsp;&nbsp;&nbsp;&nbsp;Personas são perfis semifictícios que representam os usuários ideais de um produto ou serviço.Ao utilizar personas, as equipes de projeto conseguem direcionar suas soluções de maneira mais eficaz, garantindo que cada funcionalidade atenda diretamente às expectativas e necessidades dos usuários. Isso não apenas facilita o design de experiências mais intuitivas e agradáveis, mas também ajuda a alinhar os esforços das diversas áreas envolvidas no projeto. Dessa forma, as personas se tornam uma ferramenta para identificar problemas, explorar oportunidades e aumentar as chances de sucesso da solução desenvolvida. </br>
+&nbsp;&nbsp;&nbsp;&nbsp;Dito isso, foram desenvolvidas duas personas para a problemática trazida pelo IPT:
+
+<div align="center">
+<sub><a name="f"></a>Figura X- Persona 1 - Alana</sub></br>
+<img src="../assets/Persona_Alana_Martisn.png" width="70%" alt="Foto Persona Alana"/></br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+<p>
+
+<div align="center">
+<sub><a name="f"></a>Figura X- Persona 2 - Pablo</sub></br>
+<img src="../assets/persona_pablo_maia.png" width="70%" alt="Foto Persona Alana"/></br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+<p>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Para um entender de forma mais profunda o comportamento, as necessidades, os pensamentos e os sentimentos da persona, foi desenvolvido um mapa de empatia. Esse mapa serve para desenvolvimento do projeto com o pensamento no lugar do usuário, permitindo que se compreenda melhor como ele enxerga o mundo, quais são suas dores, expectativas e motivações.</br>
+
+<div align="center">
+<sub><a name="f"></a>Figura X- Mapa de empatia - Alana</sub></br>
+<img src="../assets/Alana_MapEmpatia.png" width="70%" alt="Mapa Empatia Alana"/></br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+<p>
+
+<div align="center">
+<sub><a name="f"></a>Figura X- Mapa de empatia - Pablo</sub></br>
+<img src="../assets/mapa_de_empatia_pablo_maia.png" width="70%" alt="Mapa Empatia Pablo"/></br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+<p>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, as personas desenvolvidas para o projeto do IPT proporcionam uma visão clara e focada dos usuários ideais, permitindo que as soluções sejam criadas de maneira alinhada às suas necessidades. Com base nessas representações, as equipes podem trabalhar de forma mais integrada e eficiente, garantindo que o produto final seja útil, acessível e capaz de resolver os problemas propostos. Através do uso dessas personas, o processo de desenvolvimento se torna mais orientado e preciso, contribuindo para um resultado que não apenas atende, mas supera as expectativas dos usuários.
 
 ### 3.2.2. Jornada do Usuário e Storyboard (sprint 2)	
 
@@ -144,18 +416,22 @@ _Coloque aqui seu Storyboard:_
 
 ## 3.3. Solução Técnica	
 
-_Nesta seção, detalhe a especificação da solução, de acordo com o disposto nas subseções._
+&nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, são apresentados os principais aspectos técnicos do desenvolvimento da solução proposta, abrangendo desde os requisitos funcionais e não funcionais até a definição das arquiteturas em diferentes níveis de detalhamento.
 
-### 3.3.1. Requisitos Funcionais (sprint 1)	
 
-_Descreva quais são os requisitos funcionais e sua relação com as demandas e problemas de negócios (visão de funcionalidades). Evolua estes requisitos conforme o desenvolvimento do projeto._
+### 3.3.1. Requisitos Funcionais
 
-_Atente-se as regras de negócios. Caso necessário, as aponte nos cenários dos requisitos funcionais._
+&nbsp;&nbsp;&nbsp;&nbsp;Os requisitos funcionais são detalhados a seguir e estão diretamente relacionados às demandas de negócios e à solução proposta, assegurando que o sistema atenda às expectativas do parceiro (IPT) e cumpra suas funções operacionais.
 
 | **RF#** | **Descrição** | **Regra de negócio** | 
 |----------|----------|----------|
-|RF01|Ex. O dispositivo deve permitir acionamento por botão liga e desliga|Ex. A solução deve funcionar apenas durante seu uso por operadores|
-|RF02|Preencha aqui seus requisitos|Preencha aqui as regras de negócio relacionadas|
+| **RF01** | O sistema deve monitorar e exibir a temperatura dos equipamentos em tempo real. | A solução deve garantir que os dados de temperatura sejam atualizados a cada 10 segundos sempre que o equipamento estiver ligado. |
+| **RF02** | O sistema deve gerar alertas visuais e sonoros quando a temperatura ultrapassar o limite estabelecido. | Os alertas devem ser gerados sempre que a temperatura exceder o limite de segurança predefinido. |
+| **RF03** | O sistema deve registrar e armazenar os dados de operação dos equipamentos, como temperatura e número de ciclos, para relatórios futuros. | Os dados históricos devem ser armazenados por um período configurável de acordo com as necessidades do usuário. |
+| **RF04** | O dashboard deve apresentar os dados de operação de forma gráfica, incluindo curvas de temperatura e alertas. | A visualização gráfica deve permitir ao operador acompanhar tanto o histórico quanto o status atual dos equipamentos. |
+| **RF05** | Deve haver uma interface de login com controle de acesso baseado em permissões de usuário. | Apenas usuários com permissões adequadas podem acessar funções específicas no sistema. |
+| **RF06** | O sistema deve permitir a exportação de relatórios de desempenho dos equipamentos em formato CSV. | Relatórios devem ser gerados automaticamente e estar disponíveis para exportação pelo usuário. |
+
 
 ### 3.3.2. Requisitos Não Funcionais (sprint 2)	
 
@@ -214,18 +490,37 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 ## 3.4. Resultados	
 
-_Nesta seção, detalhe os resultados obtidos com a implementação, de acordo com o disposto nas subseções._
+&nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, iremos detalhar os resultados obtidos com a implementação, visando mostrar passo a passo como foi o desenvolvimento do projeto de acordo com as devidas subseções.
 
 ### 3.4.1.Protótipo Inicial do Projeto usando o Simulador Wokwi (sprint 1)
 
-_Preencha aqui o link para o protótipo inicial no Wokwi_
+&nbsp;&nbsp;&nbsp;&nbsp;Neste primeiro protótipo, desenvolveu-se o protótipo da solução de monitoramento baseada em IoT proposta. Essa prototipação foi realizada utilizando o ESP32, com a implementação de sensores de temperatura e de distância (ultrassom), por meio do simulador Wokwi, o que permitiu a validação inicial das funcionalidades essenciais do projeto antes da efetiva implementação física. As informações coletadas pelos sensores serão utilizadas para alertar sobre potenciais falhas ou condições adversas nas máquinas monitoradas.
 
-_Abaixo você deve registrar diversas situações de teste, indicando exemplos de leitura (entrada) e escrita (saída) apresentadas pelo seu sistema no simulador. Estes registros serão utilizados para testar seus componentes, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de possíveis falhas nas leituras de entradas e saídas. <br>
-Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do simulador e descreva os testes realizados para ilustrar o funcionamento do protótipo simulado. A tabela a seguir serve como exemplo._
+&nbsp;&nbsp;&nbsp;&nbsp;A imagem do protótipo desenvolvido no simulador Wokwi está apresentada a seguir, ilustrando a disposição dos componentes e a arquitetura do sistema. O acesso ao protótipo no simulador Wokwi também pode ser realizado por meio [desse *link*](https://wokwi.com/projects/412588137928217601).
+
+<div align="center">
+<sub>Figura X - Protótipo sprint 1 desenvolvido no Wokwi </sub>
+<a href="https://wokwi.com/projects/412588137928217601" target="_blank">
+<img src="/assets/printWokwi_sprint1.png" alt="Protótipo desenvolvido no Wokwi" />
+</a>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A tabela a seguir apresenta uma descrição detalhada dos blocos funcionais do protótipo, especificando os componentes de entrada e saída, as condições de leitura e o comportamento esperado do sistema. O protótipo utiliza um sensor de temperatura DHT22 para monitorar as condições ambientais, LEDs para indicar estados do sistema e um botão de pressão para controle de liga/desliga. A interação entre esses componentes permite tanto a leitura precisa da temperatura quanto a sinalização de falhas, como a incapacidade de leitura, e condições críticas, como temperaturas elevadas.
 
 **#** | **Bloco** | **Componente de entrada** | **Leitura da entrada** | **Componente de saída** | **Leitura da saída** | **Descrição**
 |----------|----------|----------|----------|----------|----------|----------|
-|01|ex. medidor de umidade relativa do ar|ex. “sensor de umidade XPTO”| < 100 | ex. led amarelo | piscante em intervalo de 1s | quando a umidade está baixa, o led amarelo pisca
+|01| Medidor de temperatura| Sensor de temperatura DHT22 | != NaN | Monitor serial | Temperatura atual em °C | Ao medir a temperatura, imprime no monitor serial o valor
+|02| Medidor de temperatura| Sensor de temperatura DHT22 | == NaN | Monitor serial | Mensagem de Alerta | Ao tentar não conseguir ler a temperatura, emite uma mensagem de alerta
+|03| Medidor de temperatura | Sensor de temperatura DHT22 | >= 50 | LED verde e LED vermelho | Piscantes em intervalo de 1s | Quando a temperatura atual passar de 50º C, os LEDs começam a piscar
+|04| Medidor de temperatura | Sensor de temperatura DHT22 | < 50 | LED verde | Aceso | Em condições de temperatura ideal, permanece aceso
+|05| Botão liga/desliga | Botão de Pressão | leitura == HIGH and ultimoEstado == LOW | LED verde | Aceso | Ao pressionar o botão com o sistema desligado, o LED acende, indicando que o sistema iniciou
+|06| Botão liga/desliga | Botão de Pressão | leitura == LOW and ultimoEstado == HIGH | LED vermelho e monitor serial | Aceso e mensagem de alerta | Ao pressionar o botão com o sistema ligado, o LED acende, indicando que o sistema desligou, enquanto emite uma mensagem de alerta periodicamente
+|07| Medidor de distância | Sensor ultrassônico | duration != 0 | Monitor serial | Distância em cm | Ao medir a distância, imprime no monitor serial o valor da distância medida em cm  
+|08| Medidor de distância | Sensor ultrassônico | duration == 0 | Monitor serial | Mensagem de Alerta | Se a leitura falhar ou não detectar nada, exibe uma mensagem de erro
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, o primeiro protótipo desenvolvido para o sistema de monitoramento IoT apresentou resultados promissores, validando as funcionalidades essenciais como a leitura de temperatura, o controle por botão e a sinalização de alertas por LEDs. A simulação realizada no Wokwi permitiu uma análise inicial da interação entre os componentes, facilitando a identificação de possíveis melhorias antes da implementação física. A partir disso, o próximo passo é o desenvolvimento do *hardware* físico.
 
 ### 3.4.2. Protótipo Físico do Projeto (offline) (sprint 2)	
 
@@ -256,14 +551,23 @@ Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esq
 _Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
 Também inclua figuras da versão final do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
 
-## <a name="c5"></a>5. Conclusões e Recomendações
+# <a name="c4"></a>4. Conclusões e Recomendações
 
 _Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
 
-## <a name="c6"></a>6. Referências
+# <a name="c5"></a>5. Referências
 
 _Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site: <br>
 LUCK, Heloisa. Liderança em gestão escolar. 4. ed. Petrópolis: Vozes, 2010. <br>
 SOBRENOME, Nome. Título do livro: subtítulo do livro. Edição. Cidade de publicação: Nome da editora, Ano de publicação. <br>
+
+NAPOLEÃO, B. M. (2019). Matriz de Riscos: Matriz de Probabilidade e Impacto. Disponível em: https://ferramentasdaqualidade.org/matriz-de-riscos-matriz-de-probabilidade-e-impacto/. Acesso em: 17 out. 2024.
+
 Disponível em: https://adalove.inteli.edu.br/feed. Acesso em: 1 out. 2023 <br>
 Disponível em: LINK DO SITE. Acesso em: Dia Mês Ano_
+
+INTELI - Instituto de Tecnologia e Liderança. Elétron [projeto na internet]. São Paulo; 2023 [acesso em 16 out. 2024]. Disponível em: https://github.com/InteliProjects/2023M4T9Inteli-grupo4/blob/main/document/documentacao.md
+
+1 - DOS, C. Instituto de Pesquisas Tecnológicas do Estado de São Paulo. Disponível em: <https://pt.wikipedia.org/wiki/Instituto_de_Pesquisas_Tecnol%C3%B3gicas_do_Estado_de_S%C3%A3o_Paulo>. Acesso em: 16 out. 2024.
+
+
