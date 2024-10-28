@@ -423,6 +423,9 @@ _Coloque aqui seu Storyboard:_
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os requisitos funcionais são detalhados a seguir e estão diretamente relacionados às demandas de negócios e à solução proposta, assegurando que o sistema atenda às expectativas do parceiro (IPT) e cumpra suas funções operacionais.
 
+<div align="center">
+<sub>Tabela X - Requisitos Funcionais </sub><br>
+
 | **RF#** | **Descrição** | **Regra de negócio** | 
 |----------|----------|----------|
 | **RF01** | O sistema deve monitorar e exibir a temperatura dos equipamentos em tempo real. | A solução deve garantir que os dados de temperatura sejam atualizados a cada 10 segundos sempre que o equipamento estiver ligado. |
@@ -432,15 +435,34 @@ _Coloque aqui seu Storyboard:_
 | **RF05** | Deve haver uma interface de login com controle de acesso baseado em permissões de usuário. | Apenas usuários com permissões adequadas podem acessar funções específicas no sistema. |
 | **RF06** | O sistema deve permitir a exportação de relatórios de desempenho dos equipamentos em formato CSV. | Relatórios devem ser gerados automaticamente e estar disponíveis para exportação pelo usuário. |
 
+<br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+
+
 
 ### 3.3.2. Requisitos Não Funcionais (sprint 2)	
 
 _Descreva quais são os requisitos não funcionais e sua relação com aspectos de qualidade seguindo a norma ISO25010 (visão de aspectos de qualidade). Evolua estes requisitos conforme o desenvolvimento do projeto._
 
-| **RNF#** | **Descrição** | **Aspecto de qualidade** | 
-|----------|----------|----------|
-|RNF01|Ex. O painel dashboard deve estar disponível 99% do tempo|Ex. Disponibilidade|
-|RNF02|Preencha aqui seus requisitos|Preencha aqui o aspecto de qualidade|
+
+<div align="center">
+<sub>Tabela X - Requisitos não funcionais </sub> <br>
+
+| **RNF#** | **Descrição** | **Aspecto de qualidade** | **Teste**
+|----------|----------|----------|-------------------|
+|RNF01|O manual de instrução deve fornecer imagens claras, visando a acessibilidade e maior entendimento para o parceiro de projeto| Usabilidade | Mostrar o manual para os usuários e avaliar se eles conseguem compreender a forma correta de se utilizar o equipamento.
+| RNF02| A solução deve ser intuitiva, permitindo que os usuários entendam como é feito o monitoramento das máquinas. Isso inclui a facilidade de aprendizado, acessibilidade e o *User Experience* da interface | Usabilidade |Observar como um novo usuário se comporta e o quão intuitivo é o uso do aparelho.
+| RNF03 | Os dados coletados devem ser mantidos confidenciais e protegidos contra acesso não autorizado, tendo chaves de acesso e o cuidado com as permissões necessárias para os usuários | Segurança | Realizar testes de invasão para identificar vulnerabilidades de segurança e garantir que os dados sejam mantidos confidenciais.
+| RNF04 | Código-fonte documentado e comentado | Manutenibilidade | Observar se o código rodou sem erros
+| RNF05 |  O sistema deve estar disponível para monitoramento contínuo durante 99,5% do tempo, exceto em manutenções programadas | Confiabilidade | Monitorar o sistema continuamente durante um período de tempo prolongado e registrar os tempos de inatividade
+
+<br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+
 
 ### 3.3.4. Arquitetura da Solução (sprint 3)
 
