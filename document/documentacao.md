@@ -408,6 +408,10 @@ _Coloque aqui seu Mapa de Jornada do Usuário:_
 - _Fazer pelo menos um mapa de jornada do usuário_
 
 #### Storyboard
+
+Um storyboard é uma sequência de ilustrações ou imagens organizadas em ordem cronológica que representa visualmente como uma história ou processo se desenrola. Originalmente usado na produção de filmes e animações, o storyboard agora é amplamente utilizado em design de produtos, publicidade e desenvolvimento de software para planejar a experiência do usuário e ilustrar o passo a passo de uma interação ou fluxo de uso.
+
+Cada quadro do storyboard mostra um momento específico da jornada do usuário ou da narrativa, destacando ações, emoções e mudanças de cenário. Isso ajuda equipes a visualizar o funcionamento de um projeto antes de sua execução, permitindo identificar pontos de melhoria e alinhar a visão entre todos os envolvidos no processo criativo e de desenvolvimento.
 <div align="center">
 <sub><a name="f"></a>Figura X - Storyboard - Alana Martins</sub></br>
 <img src="../assets/storyboard_alana.png" width="70%" alt="Storyboard Alana"/></br>
@@ -420,6 +424,8 @@ _Coloque aqui seu Mapa de Jornada do Usuário:_
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 <p>
+Em resumo, o storyboard é uma ferramenta essencial para planejar e comunicar de forma clara e visual a jornada do usuário ou o fluxo de um processo. Ele facilita a colaboração entre equipes, permitindo que todos compreendam e visualizem o produto final antes de sua implementação. Utilizando o storyboard, é possível identificar e resolver problemas antecipadamente, garantindo que a experiência do usuário seja mais fluida e que o resultado final esteja alinhado com os objetivos do projeto.
+
 ## 3.3. Solução Técnica	
 
 &nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, são apresentados os principais aspectos técnicos do desenvolvimento da solução proposta, abrangendo desde os requisitos funcionais e não funcionais até a definição das arquiteturas em diferentes níveis de detalhamento.
