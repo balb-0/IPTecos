@@ -407,12 +407,19 @@ _Coloque aqui seu Mapa de Jornada do Usuário:_
 - _Identifica oportunidades de melhoria na experiência._
 - _Fazer pelo menos um mapa de jornada do usuário_
 
-_Coloque aqui seu Storyboard:_
-- _Ilustração sequencial da interação do usuário com a solução._
-- _Enfatiza fluxo, interações e narrativa visual._
-- _Destaca pontos de atrito ou oportunidades na experiência._
-- _Criar ao menos um storyboard._
-
+#### Storyboard
+<div align="center">
+<sub><a name="f"></a>Figura X - Storyboard - Alana Martins</sub></br>
+<img src="../assets/storyboard_alana.png" width="70%" alt="Storyboard Alana"/></br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+<p>
+<div align="center">
+<sub><a name="f"></a>Figura X - Storyboard - Pablo Maia</sub></br>
+<img src="../assets/storyboard_pablo.png" width="70%" alt="Storyboard Pablo"/></br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+<p>
 ## 3.3. Solução Técnica	
 
 &nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, são apresentados os principais aspectos técnicos do desenvolvimento da solução proposta, abrangendo desde os requisitos funcionais e não funcionais até a definição das arquiteturas em diferentes níveis de detalhamento.
