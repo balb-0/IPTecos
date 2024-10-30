@@ -402,11 +402,13 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 ### 3.2.2. Jornada do Usuário e Storyboard (sprint 2)	
 
-_Coloque aqui seu Mapa de Jornada do Usuário:_
-- _Ferramenta visual da sequência de interações do usuário._
-- _Retrata sentimentos, obstáculos e satisfação ao longo de um processo._
-- _Identifica oportunidades de melhoria na experiência._
-- _Fazer pelo menos um mapa de jornada do usuário_
+&nbsp;&nbsp;&nbsp;&nbsp;A Jornada do Usuário é uma ferramenta utilizada para compreender detalhadamente as interações e experiências dos usuários ao utilizar o sistema. Esse recurso mapeia as etapas percorridas, desde o primeiro contato até a conclusão de suas ações, destacando pensamentos e sentimentos ao longo do processo. Seu principal objetivo é compreender as necessidades e expectativas dos usuários, facilitando a identificação de áreas de melhoria e novas oportunidades.
+
+<div align="center">
+<sub>Figura X - Jornada do usuário - Persona 1 </sub><br>
+<img src="../assets/jdu-1.jpg" width="80%" ><br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
 
 _Coloque aqui seu Storyboard:_
 - _Ilustração sequencial da interação do usuário com a solução._
