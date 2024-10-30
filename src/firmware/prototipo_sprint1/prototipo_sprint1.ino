@@ -1,6 +1,8 @@
 // importando a biblioteca do sensor de temperatura
 #include "DHT.h"
+#include "SensorTemp.h"
 
+DHT dht(21, DHT22);  // Inicializa o sensor DHT
 
 //criando a classe botão
 class Botao {
@@ -45,33 +47,6 @@ class Botao {
     }
 };
 
-// cria a classe sensor
-class Sensor {
-  private:
-    DHT& sensor;  
-  public:
-    // Construtor
-    Sensor(DHT& sensorObject) : sensor(sensorObject){
-
-    }
-    // método para medir a temperatura e imprimir ela
-    int medirTemp() {
-      delay(2000);
-      float t = sensor.readTemperature();
-      // condição para verificar se o sensor foi realmente ligado
-      if (isnan(t)) {
-        Serial.println(F("Failed to read from DHT sensor!"));
-      } else {
-        Serial.print(F("Temperature: "));
-        Serial.print(t);
-        Serial.print(F("°C \n"));
-      }
-
-      return t;
-    }
-};
-
-
 // função para medir distância
 int medirDistancia() {
   //comandos para medir a distância a partir de um sonar 
@@ -93,13 +68,13 @@ int medirDistancia() {
 
 
 
-DHT dht(21, DHT22);  // Inicializa o sensor DHT
 // instânciando as classes
 Botao botaoOnOff(14); // classe do botão
-Sensor sensorTemp(dht); // classe do sensor de temp
+SensorTemp sensorTemp(dht); // classe do sensor de temp
 
 
-void setup() {
+void setup() 
+{
   Serial.begin(9600);
   // definindo as portas dos LED's
   pinMode(25, OUTPUT);
@@ -112,29 +87,32 @@ void setup() {
   dht.begin();
 }
 
-void loop() {
+void loop() 
+{
   // analisando se o botão está ligado ou não
-  if(botaoOnOff.atualiza() == HIGH){
-    // puxando o método que mede a temperatura e guarda a temperatura em uma variável
-    int t = sensorTemp.medirTemp();
+  if(botaoOnOff.atualiza() == HIGH)
+  {
     // puxando a função que mede a distância e guarda a distância em uma variável
     int distance = medirDistancia();
     
-    // análise se a máquina está superaquecendo e emite um aviso visual (piscas os leds)
-    if(t>=50 ){
+    bool criseTemp = sensorTemp.alertarCrise();
+    if (criseTemp) 
+    {
       digitalWrite(25, HIGH);
       digitalWrite(26, HIGH);
       delay(300);
       digitalWrite(25, LOW);
       digitalWrite(26, LOW);
       Serial.println("Máquina hiperaquecendo");
-
-    } else{
+    }
+    else 
+    {
       digitalWrite(25, HIGH);
       digitalWrite(26, LOW);
     };
 
-  } else{
+  } 
+  else{
     //indica se o botão está desligado avisando no SerialMonitor
     digitalWrite(25, LOW);
     digitalWrite(26, HIGH);
