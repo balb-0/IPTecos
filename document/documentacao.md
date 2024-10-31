@@ -410,11 +410,24 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-_Coloque aqui seu Storyboard:_
-- _Ilustração sequencial da interação do usuário com a solução._
-- _Enfatiza fluxo, interações e narrativa visual._
-- _Destaca pontos de atrito ou oportunidades na experiência._
-- _Criar ao menos um storyboard._
+#### Storyboard
+
+&nbsp;&nbsp;&nbsp;&nbsp;Um storyboard é uma sequência de ilustrações ou imagens organizadas em ordem cronológica que representa visualmente como o usuário interage com nosso produto. Originalmente usado na produção de filmes e animações, o storyboard agora é amplamente adotado no design de produtos, publicidade e desenvolvimento de software para planejar a experiência do usuário e ilustrar, quadro a quadro, o uso e a navegação pelo produto.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Cada quadro do storyboard captura um momento específico da jornada do usuário, destacando ações, reações e etapas importantes do fluxo de uso. Isso permite que a equipe visualize de forma clara o funcionamento do produto antes de sua implementação, identificando pontos de melhoria e garantindo um alinhamento entre todos os envolvidos no processo de criação e desenvolvimento.
+<div align="center">
+<sub><a name="f"></a>Figura X - Storyboard - Alana Martins</sub></br>
+<img src="../assets/storyboard_alana.png" width="70%" alt="Storyboard Alana"/></br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+<p>
+<div align="center">
+<sub><a name="f"></a>Figura X - Storyboard - Pablo Maia</sub></br>
+<img src="../assets/storyboard_pablo.png" width="70%" alt="Storyboard Pablo"/></br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+<p>
+&nbsp;&nbsp;&nbsp;&nbsp;Em resumo, o storyboard é uma ferramenta essencial para planejar e comunicar de forma clara e visual a jornada do usuário ou o fluxo de um processo. Ele facilita a colaboração entre equipes, permitindo que todos compreendam e visualizem o produto final antes de sua implementação. Utilizando o storyboard, é possível identificar e resolver problemas antecipadamente, garantindo que a experiência do usuário seja mais fluida e que o resultado final esteja alinhado com os objetivos do projeto.
 
 ## 3.3. Solução Técnica	
 
