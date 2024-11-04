@@ -402,21 +402,15 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 ### 3.2.2. Jornada do Usuário e Storyboard (sprint 2)	
 
-_Coloque aqui seu Mapa de Jornada do Usuário:_
-- _Ferramenta visual da sequência de interações do usuário._
-- _Retrata sentimentos, obstáculos e satisfação ao longo de um processo._
-- _Identifica oportunidades de melhoria na experiência._
-- _Fazer pelo menos um mapa de jornada do usuário_
-
 <div align="center">
 <sub><a name="f"></a>Figura X- Mapa de jornada - Pablo</sub></br>
-<img src="..\assets\mapa_jornada_pablo.png" width="70%" alt="Mapa Jornada Pablo"/></br>
+<img src="..\assets\mapa_jornada_pablo.jpg" width="70%" alt="Mapa Jornada Pablo"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 <p>
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;Logo, ao utilizar os mapas de jornada acima, o projeto pode desenvolver de uma visão mais aprofundada das necessidades e expectativas dos usuários em cada fase de interação com o sistema de IoT. Esses mapas fornecem uma estrutura que orienta o design e a funcionalidade da plataforma, permitindo o desenvolvimento de interfaces intuitivas, alertas proativos e funcionalidades de fácil navegação. Além disso, os insights obtidos com a jornada possibilitam identificar e corrigir potenciais erros otimizado o projeto.
+&nbsp;&nbsp;&nbsp;&nbsp;Logo, ao utilizar os mapas de jornada acima, podemos desenvolver de uma visão mais aprofundada das necessidades e expectativas dos usuários em cada fase de interação com o sistema de IoT. Esses mapas fornecem uma estrutura que orienta o *design* e a funcionalidade da plataforma, permitindo o desenvolvimento de interfaces intuitivas, alertas proativos e uma melhor interface para fácil navegação. Além disso, os *insights* obtidos com a jornada possibilitam identificar e corrigir potenciais erros, dessa maneira otimizado e melhorando significativamente o projeto.
 
 _Coloque aqui seu Storyboard:_
 - _Ilustração sequencial da interação do usuário com a solução._
