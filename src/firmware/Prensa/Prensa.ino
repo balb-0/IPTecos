@@ -1,35 +1,40 @@
 // criando a classe botão
 class Botao{
   private:
-  int pin;
-  bool estadoAtual;
-  int ultimoEstado;
+  int _pin;
+  bool _estadoAtual;
+  int _ultimoEstado;
+
   public:
   // Construtor
   Botao(int numPin) {
-    pin = numPin;
-    pinMode(pin, INPUT);
-    estadoAtual = false;
-    ultimoEstado = LOW;
+    _pin = numPin;
+    pinMode(_pin, INPUT);
+    _estadoAtual = false;
+    _ultimoEstado = LOW;
   }
-  int atualiza(){
-    int leitura = digitalRead(pin);
+  int atualiza_on_off(){
+    int leitura = digitalRead(_pin);
     // verifica se o botão foi pressionado
-    if (leitura == HIGH && ultimoEstado == LOW) {
+    if (leitura == HIGH && _ultimoEstado == LOW) {
       alternaEstado(); // chama a função de alterar o estado do botão
     }
-    ultimoEstado = leitura; // atualiza o último estado do botão
-    return ultimoEstado;
+    _ultimoEstado = leitura; // atualiza o último estado do botão
+    return _ultimoEstado;
   }
   void alternaEstado(){
     // altera o estado do botão
-    estadoAtual = !estadoAtual;
-    if (estadoAtual) {
+    _estadoAtual = !_estadoAtual;
+    if (_estadoAtual) {
       Serial.println(F("Ligando Máquina"));
     }
     else {
       Serial.println(F("Desligando Máquina"));
     }
+  }
+  int estado_botao(){
+    int leitura_atual = digitalRead(_pin);
+    return leitura_atual;
   }
 };
 // Função de milis()
@@ -71,10 +76,12 @@ class SensorDistancia {
 class PrensaMaquina {
   private:
   // Instância do sensor de distância
-  SensorDistancia sensor;
+  SensorDistancia sensor_distancia;
+  Botao botaoOleo;
   // Definindo as variáveis da prensa
-  int _atualDist;
-  int _ultimaDist;
+  uint _tempoDaTrocaDeOleo; 
+  uint8_t  _atualDist;
+  uint8_t _ultimaDist;
   bool _contagem2SegAtiva;
   bool _contagem5MinAtiva;
   bool _maquinaDesligada;
@@ -83,9 +90,15 @@ class PrensaMaquina {
   unsigned long _inicioLigada;
   unsigned long _tempoTotalLigada;
   bool _estadoMaquina;
+  uint _tempoUsoOleo;
+  bool _trocouUmaVez;
+  int _pinLedAlerta;
+  uint _ultimaTroca;
+
+
   public:
   // Construtor
-   PrensaMaquina(int pinEcho, int pinTrig) : sensor(pinEcho, pinTrig){
+   PrensaMaquina(int pinEcho, int pinTrig, int numPin, int pinLedAlerta ) : sensor_distancia(pinEcho, pinTrig), botaoOleo(numPin){
         // Definindo o valor das variáveis internas
         _ultimaDist = 0;
         _contagem2SegAtiva = false;
@@ -93,10 +106,14 @@ class PrensaMaquina {
         _maquinaDesligada = false;
         _tempoTotalLigada = 0;
         _inicioLigada = 0;
+        _tempoDaTrocaDeOleo = 30000;
+        _trocouUmaVez = false;
+        _pinLedAlerta = pinLedAlerta;
+        pinMode(_pinLedAlerta, OUTPUT);
     }
   // Método para verificar o estado da máquina
   bool estadoMaquina() {
-    _atualDist = sensor.medirDistancia();
+    _atualDist = sensor_distancia.medirDistancia();
     if (_maquinaDesligada) {
       if (_atualDist != _ultimaDist) {
         _estadoMaquina = true;
@@ -143,10 +160,36 @@ class PrensaMaquina {
     Serial.print(_tempoTotalLigada / 1000); // Tempo em segundos
     Serial.println(" segundos");
   }
+
+  void trocaDeOleo(){
+
+    if (botaoOleo.estado_botao() == HIGH) {
+      Serial.print("botão ligou \n");
+      _trocouUmaVez = true;
+      _ultimaTroca = _tempoTotalLigada;
+    } 
+
+    if (_trocouUmaVez){
+      _tempoUsoOleo = _tempoTotalLigada - _ultimaTroca;
+    }else{
+      _tempoUsoOleo = _tempoTotalLigada;
+    }
+
+    if(_tempoUsoOleo >= _tempoDaTrocaDeOleo){
+      Serial.print(" Bateu o tempo\n");
+      Serial.print("Troque de Óleo Agora! \n");
+      digitalWrite(_pinLedAlerta, HIGH);
+    } else{
+      digitalWrite(_pinLedAlerta, LOW);
+    }
+
+  }
 };
 // instânciando as classes
-SensorDistancia sensorUltrassonico(17, 18);
-PrensaMaquina prensa(17, 18);
+SensorDistancia sensorUltrassonico(18, 17);
+PrensaMaquina prensa(18, 17, 34, 14);
+
+
 void setup() {
   Serial.begin(9600);
   // definindo as portas dos LED's
@@ -154,24 +197,30 @@ void setup() {
   pinMode(26, OUTPUT); // led vermelho
 }
 void loop() {
-  // Chamanda o método que mede a distância e guarda a distância em uma variável
-  int distance = sensorUltrassonico.medirDistancia();
-  delay(1000);
-  // condição para imprimir quando a máquina está ligada e quando ela está desligada
-  if (prensa.estadoMaquina()) {
-    Serial.print("Estado da Máquina: Ligada \n ");
-    Serial.print(distance);
-    Serial.print("cm \n");
-    digitalWrite(25, HIGH);
-    digitalWrite(26, LOW);
-    prensa.tempoLigada();
-  } else {
-    Serial.print("Estado da Máquina: desligada \n ");
-    Serial.print("A distância da prensa é: ");
-    Serial.print(distance);
-    Serial.print("cm \n");
-    digitalWrite(25, LOW);
-    digitalWrite(26, HIGH);
-    prensa.tempoLigada();
+  static unsigned long intervaloUltimaMedida = 0;
+  unsigned long intervaloMedida = 1000; 
+  prensa.trocaDeOleo();
+
+  
+
+  if (millis() - intervaloUltimaMedida >= intervaloMedida) {
+    intervaloUltimaMedida = millis();
+    int distance = sensorUltrassonico.medirDistancia();
+    if (prensa.estadoMaquina()) {
+      Serial.print("Estado da Máquina: Ligada \n ");
+      Serial.print(distance);
+      Serial.print("cm \n");
+      digitalWrite(25, HIGH);
+      digitalWrite(26, LOW);
+      prensa.tempoLigada();
+    } else {
+      Serial.print("Estado da Máquina: desligada \n ");
+      Serial.print("A distância da prensa é: ");
+      Serial.print(distance);
+      Serial.print("cm \n");
+      digitalWrite(25, LOW);
+      digitalWrite(26, HIGH);
+      prensa.tempoLigada();
+    }
   }
 }
