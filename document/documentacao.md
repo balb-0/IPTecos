@@ -524,8 +524,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 ### 3.4.2. Protótipo Físico do Projeto (offline) (sprint 2)	
 
-_Aqui você deve registrar diversas situações de teste, indicando exemplos de leitura (entrada) e escrita (saída) apresentadas pelo seu sistema físico. Estes registros serão utilizados para testar seus componentes, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de possíveis falhas nas leituras de entradas e saídas. <br>
-Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e descrições dos testes realizados para ilustrar o funcionamento do protótipo. A tabela a seguir serve como exemplo._
+A realização de testes físicos permite a melhor validação da eficácia do dispositivo IoT. Esses testes avaliam se os componentes e sensores estão funcionando conforme esperado e garantir que as interações de leitura e escrita entre o dispositivo e o ambiente aconteçam de maneira precisa e sem falhas.  Assegurar a coleta e o processamento corretos dos dados,que são críticos para tomadas de decisão, possibilitam a manutenção preventiva e aumento da vida útil do equipamento.
 
 **#** | **Descrição** | **Pré-condição** | **Procedimento de teste** | **Pós-condição/Resultado esperado** | **Observações**
 |----------|----------|----------|----------|----------|----------|
