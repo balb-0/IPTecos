@@ -116,10 +116,10 @@ class PrensaMaquina {
   // Construtor da classe
    PrensaMaquina(int pinEcho, int pinTrig, int numPin, int pinLedAlerta ) : sensor_distancia(pinEcho, pinTrig), botaoOleo(numPin){
         // Definindo o valor das variáveis internas
-        _ultimaDist = 0;
+        _ultimaDist = sensor_distancia.medirDistancia();
         _contagem2SegAtiva = false;
         _contagem5MinAtiva = false;
-        _maquinaDesligada = false;
+        _maquinaDesligada = true;
         _tempoTotalLigada = 0;
         _inicioLigada = 0;
         _tempoDaTrocaDeOleo = 30000;
