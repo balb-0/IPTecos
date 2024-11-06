@@ -232,6 +232,7 @@ void loop() {
     //condição para verificar se a máquina está ligada
     if (prensa.estadoMaquina()) {
       Serial.print("Estado da Máquina: Ligada \n ");
+      Serial.print("A distância da prensa é: ");
       Serial.print(distance);
       Serial.print("cm \n");
       digitalWrite(25, HIGH);
