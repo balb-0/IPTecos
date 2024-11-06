@@ -436,9 +436,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 ### 3.3.1. Requisitos Funcionais
 
-&nbsp;&nbsp;&nbsp;&nbsp;Os requisitos funcionais definidos para o sistema de monitoramento de equipamentos atendem diretamente às necessidades do parceiro (IPT) e garantem a segurança e eficiência operacionais. Cada requisito foi elaborado considerando não apenas a funcionalidade básica, como monitoramento em tempo real e geração de alertas, mas também protocolos de segurança que detalham ações específicas em situações críticas e controle rigoroso de acesso. 
-
-&nbsp;&nbsp;&nbsp;&nbsp;Os requisitos funcionais são detalhados a seguir e estão diretamente relacionados às demandas de negócios e à solução proposta, assegurando que o sistema atenda às expectativas do parceiro (IPT) e cumpra suas funções operacionais.
+&nbsp;&nbsp;&nbsp;&nbsp;Os requisitos funcionais definidos para o sistema de monitoramento de equipamentos atendem diretamente às necessidades do parceiro (IPT) e garantem a segurança e eficiência operacionais. Cada requisito foi elaborado considerando não apenas a funcionalidade básica, como monitoramento em tempo real e geração de alertas, mas também protocolos de segurança que detalham ações específicas em situações críticas e controle rigoroso de acesso, assim os requisitos funcionais são detalhados na tabela abaixo.
 
 <div align="center">
 <sub>Tabela X - Requisitos Funcionais </sub><br>
