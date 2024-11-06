@@ -527,9 +527,14 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 _Aqui você deve registrar diversas situações de teste, indicando exemplos de leitura (entrada) e escrita (saída) apresentadas pelo seu sistema físico. Estes registros serão utilizados para testar seus componentes, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de possíveis falhas nas leituras de entradas e saídas. <br>
 Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e descrições dos testes realizados para ilustrar o funcionamento do protótipo. A tabela a seguir serve como exemplo._
 
-**#** | **Descrição** | **Pré-condição** | **Procedimento de teste** | **Pós-condição/Resultado esperado** | **Observações** (opcional)
+**#** | **Descrição** | **Pré-condição** | **Procedimento de teste** | **Pós-condição/Resultado esperado** | **Observações**
 |----------|----------|----------|----------|----------|----------|
-|01|ex. Verificação de conexão de rede bem-sucedida. | ex. O dispositivo está desligado.| ex. Ligue o dispositivo, aguarde alguns segundos e verifique se ele estabelece uma conexão bem-sucedida com a rede Wi-Fi. | ex. O LED verde indicador de conexão acende de forma contínua, sinalizando uma conexão bem-sucedida à rede. |
+|01|Verificação para checar se o dispositivo IoT está ligado.| O dispositivo está ligado na tomada.| Ligue o dispositivo IoT na tomada, aguarde alguns segundos e verifique se algum dos LEDs está acesso.| O LED verde deve acender se a prensa estiver ligada e o LED vermelho deve acender caso a prensa esteja desligada.| 
+|02|Verificação do estado(Ligado/Desligado) corredo da prensa.|A prensa está se desligada e o dispositivo IoT está com o LED vermelho acesso.|Ligue e movimente a prensa.| Após movimentar a prensa para cima ou para baixo, em alguns segundos o LED verde deve acender indicando que a prensa está ligada.| Se a prensa permanecer imóvel por 5 minutos o LED vemelho deve acender.
+|03| Verificação para chechar se o dispositivo está registrando o tempo total que a máquina permaneceu ligada.|A prensa está ligada,o LED verde está acesso e o dispositivo IoT conectado a um computador para observar o serial print.| Movimente a prensa. |o computador deve registrar o serial print do tempo de uso total da máquina em segundos.|
+|04|Verificação para checar se o dispositivo IoT notifica a troca de óleo. | Máquina ligada por 900 horas ou mais.| Utilize a prensa pelo tempo de no mínimo 900 horas.| Após o tempo de uso específicado o LED amarelo deve ficar acesso.| Se o dispositivo estiver conectado a um computador o serial Print também irá comunicar sobre a necessidade de troca de óleo.
+|05| Verificação para checar se o dispositivo reinia o tempo de uso do óleo após o botão ser pressionado. | O LED amarelo deve estar ligado.| Verifique se o LED amarelo está ligado e pressione o Botão após trocar o óleo da máquina. | O LED amarelo deve apagar. | Após isso o tempo de 900 horas será reinicado.
+
 
 ### 3.4.3. Protótipo do Projeto com MQTT e I2C (sprint 3)	
 
