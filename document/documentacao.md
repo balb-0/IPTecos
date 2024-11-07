@@ -522,9 +522,12 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 &nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, o primeiro protótipo desenvolvido para o sistema de monitoramento IoT apresentou resultados promissores, validando as funcionalidades essenciais como a leitura de temperatura, o controle por botão e a sinalização de alertas por LEDs. A simulação realizada no Wokwi permitiu uma análise inicial da interação entre os componentes, facilitando a identificação de possíveis melhorias antes da implementação física. A partir disso, o próximo passo é o desenvolvimento do *hardware* físico.
 
-### 3.4.2. Protótipo Físico do Projeto (offline) (sprint 2)	
+### 3.4.2. Protótipo Físico do Projeto (_offline_)
 
-A realização de testes físicos permite a melhor validação da eficácia do dispositivo IoT. Esses testes avaliam se os componentes e sensores estão funcionando conforme esperado e garantir que as interações de leitura e escrita entre o dispositivo e o ambiente aconteçam de maneira precisa e sem falhas.  Assegurar a coleta e o processamento corretos dos dados,que são críticos para tomadas de decisão, possibilitam a manutenção preventiva e aumento da vida útil do equipamento.
+&nbsp;&nbsp;&nbsp;&nbsp;A realização de testes físicos permite a melhor validação da eficácia do dispositivo IoT. Esses testes avaliam se os componentes e sensores estão funcionando conforme esperado e garantir que as interações de leitura e escrita entre o dispositivo e o ambiente aconteçam de maneira precisa e sem falhas.  Assegurar a coleta e o processamento corretos dos dados,que são críticos para tomadas de decisão, possibilitam a manutenção preventiva e aumento da vida útil do equipamento.
+
+#### 3.4.2.1 Teste físico prensa
+&nbsp;&nbsp;&nbsp;&nbsp; O teste físico do dispositivo IoT da prensa tem como objetivo servir como medida de verificação do bom funcionamento da solução desenvolvida. Os testes servem para que o usuário possa ter uma melhor compreenção de como dispositivo deve se comportar em cada uma de suas funcionalidades como notificar se o dispositivo está ligado e funcionando, se ele registra o tempo de uso de forma correta e por fim comunica e reinia o tempo da troca de óleo.
 
 **#** | **Descrição** | **Pré-condição** | **Procedimento de teste** | **Pós-condição/Resultado esperado** | **Observações**
 |----------|----------|----------|----------|----------|----------|
@@ -534,6 +537,7 @@ A realização de testes físicos permite a melhor validação da eficácia do d
 |04|Verificação para checar se o dispositivo IoT notifica a troca de óleo. | Máquina ligada por 900 horas ou mais.| Utilize a prensa pelo tempo de no mínimo 900 horas.| Após o tempo de uso específicado o LED amarelo deve ficar acesso.| Se o dispositivo estiver conectado a um computador o serial Print também irá comunicar sobre a necessidade de troca de óleo.
 |05| Verificação para checar se o dispositivo reinia o tempo de uso do óleo após o botão ser pressionado. | O LED amarelo deve estar ligado.| Verifique se o LED amarelo está ligado e pressione o Botão após trocar o óleo da máquina. | O LED amarelo deve apagar. | Após isso o tempo de 900 horas será reinicado.
 
+&nbsp;&nbsp;&nbsp;&nbsp; Logo, ao utilizar esses testes que serão realizados no dispositivo IoT responsável por analisar a situação da prensa, o usuário poderá compreeder se a solução desenvolvida para prensa está em pleno funcionamento.
 
 ### 3.4.3. Protótipo do Projeto com MQTT e I2C (sprint 3)	
 
