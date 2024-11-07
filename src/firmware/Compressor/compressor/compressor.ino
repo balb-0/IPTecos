@@ -1,5 +1,5 @@
 // importando a biblioteca do sensor de temperatura
-#include <BME280.h>
+#include <BME280I2C.h>
 
 #include <Wire.h>  // Biblioteca para comunicação I2C
 
@@ -11,9 +11,12 @@
 class SensorVibr 
 {
   public:
-    SensorVibr(int sdaPin, int sclPin) : sdaPin(sdaPin), sclPin(sclPin) 
+    SensorVibr(int sdaPin, int sclPin) : sdaPin(sdaPin), sclPin(sclPin) {}
+
+    void iniciar() 
     {
-      iniciar();
+      Wire.begin(sdaPin, sclPin);  // Inicializa o I2C nos pinos especificados
+      configurarSensor(2, 0x00);   // Configuração padrão (2g e sem filtro)
     }
 
     // Configura o sensor com range de captação e filtro de ruído
@@ -96,12 +99,6 @@ class SensorVibr
     unsigned long tempoInicioLigado = 0;
     unsigned long tempoTotalLigado = 0;
 
-    void iniciar() 
-    {
-      Wire.begin(sdaPin, sclPin);  // Inicializa o I2C nos pinos especificados
-      configurarSensor(2, 0x00);   // Configuração padrão (2g e sem filtro)
-    }
-
     // Função para ler o valor dos eixos X, Y e Z
     void lerAcelerometro(float &x, float &y, float &z) 
     {
@@ -124,84 +121,17 @@ class SensorVibr
     }
 };
 
-SensorVibr sensorVibr(21, 22);
 
-//criando a classe botão
-class Botao 
-{
-  private:
-    int pin;
-    bool estadoAtual;
-    int ultimoEstado;
-  public:
-    // Construtor
-    Botao(int numPin)
-    {
-      pin = numPin;
-      pinMode(pin, INPUT);  
-      estadoAtual = false;  
-      ultimoEstado = LOW;   
-    }
-    int atualiza()
-    {
-      int leitura = digitalRead(pin);
-      // verifica se o botão foi pressionado 
-      if (leitura == HIGH && ultimoEstado == LOW)
-      {
-        alternaEstado(); //chama a função de alterar o estado do botão
-        
-      }
-      ultimoEstado = leitura;  // atualiza o último estado do botão
-      return ultimoEstado;  
-    }
-
-    void alternaEstado()
-    {
-      // altera o estado do botão
-      estadoAtual = !estadoAtual;
-      if (estadoAtual)
-      {
-        Serial.println(F("Ligando Máquina"));
-      }
-      else
-      {
-        Serial.println(F("Desligando Máquina"));
-      }
-    }
-};
-
-// função para medir distância
-int medirDistancia() {
-  //comandos para medir a distância a partir de um sonar 
-  digitalWrite(18, LOW);
-  delayMicroseconds(2);
-  digitalWrite(18, HIGH);
-  delayMicroseconds(10);
-  digitalWrite(18, LOW);
-  // coletando o tempo de duração que teve um pulso
-  int duration = pulseIn(17, HIGH);
-  //calcula a distância a partir da duração do pulso
-  float distance = duration * 0.034 / 2;
-  //imprimindo essa distância
-  Serial.print("Distância: ");
-  Serial.print(distance);
-  Serial.print(" cm \n");
-  return distance;
-}
-
-// instânciando as classes
-Botao botaoOnOff(14); // classe do botão
-
-// cria a classe sensor de temperatura
+// Cria a classe sensor de temperatura
 class SensorTemp 
 {
   private:
-    BME280* sensor;
+    BME280I2C sensor; // Declara o sensor como um objeto, não um ponteiro
 
     float medirTemp() 
     {
       delay(2000);
-      float t = sensor->temp();
+      float t = sensor.temp();
       if (isnan(t)) 
       {
         Serial.println(F("Falha ao ler sensor BME280"));
@@ -218,9 +148,11 @@ class SensorTemp
 
   public:
     // Construtor
-    SensorTemp() 
+    SensorTemp() {}
+
+    void iniciar()
     {
-      if (!sensor->begin())  // Inicia o sensor BME280
+      if (!sensor.begin())  // Inicia o sensor BME280
       {
         Serial.println("Falha ao iniciar o sensor BME280");
         while(1);  // Trava o código se a inicialização falhar
@@ -243,51 +175,23 @@ class SensorTemp
     }
 };
 
+SensorVibr sensorVibr(21, 22);
 SensorTemp sensorTemp;
 
 void setup() 
 {
   Serial.begin(115200);    // Inicializa a comunicação serial
 
-  // definindo as portas dos LED's
-  pinMode(25, OUTPUT);
-  pinMode(26, OUTPUT);
-  pinMode(18, OUTPUT);
-  //definindo a porta do botão
-  pinMode(17, INPUT);
+  sensorVibr.iniciar();
+  sensorTemp.iniciar();
 }
 
 void loop() 
-{
-  // analisando se o botão está ligado ou não
-  if(botaoOnOff.atualiza() == HIGH)
+{ 
+  bool criseTemp = sensorTemp.alertarCrise();
+  if (criseTemp) 
   {
-    // puxando a função que mede a distância e guarda a distância em uma variável
-    int distance = medirDistancia();
-    
-    bool criseTemp = sensorTemp.alertarCrise();
-    if (criseTemp) 
-    {
-      digitalWrite(25, HIGH);
-      digitalWrite(26, HIGH);
-      delay(300);
-      digitalWrite(25, LOW);
-      digitalWrite(26, LOW);
-      Serial.println("Máquina hiperaquecendo");
-    }
-    else 
-    {
-      digitalWrite(25, HIGH);
-      digitalWrite(26, LOW);
-    };
-
-  } 
-  else{
-    //indica se o botão está desligado avisando no SerialMonitor
-    digitalWrite(25, LOW);
-    digitalWrite(26, HIGH);
-    Serial.println("Máquina Desligada");
-    delay(1500);
+    Serial.println("Máquina hiperaquecendo");
   };
 
   if (sensorVibr.estaVibrando(0.7, 500)) {
