@@ -425,7 +425,13 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 &nbsp;&nbsp;&nbsp;&nbsp;No desenvolvimento do projeto, o storyboard é essencial para visualizarmos a jornada do usuário antes da implementação, facilitando a identificação de melhorias e ajustes no fluxo. Cada quadro ilustra uma interação, alinhando a visão entre a equipe e garantindo que todos compreendam o produto final. Ele permite validações rápidas e feedback antes do desenvolvimento, ajudando a resolver problemas antecipadamente e assegurando que a experiência do usuário esteja alinhada com os objetivos do projeto.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Um exemplo prático de como o storyboard ajuda neste projeto seria imaginar o processo de monitoramento de uma máquina pelo usuário. No storyboard, criamos quadros que mostram o usuário acessando o painel, visualizando o status da máquina e recebendo alertas em caso de falhas.
+&nbsp;&nbsp;&nbsp;&nbsp;Para construir os storyboards, seguimos uma metodologia colaborativa, começando com uma discussão em grupo baseada nas informações levantadas durante o kick-off. Nessa etapa inicial, todos os envolvidos — incluindo desenvolvedores, designers e stakeholders — contribuíram com suas perspectivas, assegurando uma visão ampla das necessidades do usuário e dos objetivos do projeto. Com base no material do kick-off, mapeamos as principais etapas da jornada do usuário e discutimos como cada uma deveria ser representada nos storyboards. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;Esse processo incluiu a definição dos pontos de interação, as reações esperadas do usuário e os possíveis problemas de usabilidade. A partir daí, criamos esboços de cada quadro, representando as ações e os feedbacks visuais que o sistema deve oferecer. Esses esboços foram revisados em grupo para garantir que a sequência estivesse clara e em linha com as expectativas e necessidades identificadas.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Um exemplo prático de como o storyboard ajuda no projeto seria imaginar o processo de monitoramento de uma máquina pelo usuário. No storyboard, criamos quadros que mostram o usuário acessando o painel, visualizando o status da máquina e recebendo alertas em caso de falhas.
+
+
 
 
 <div align="center">
