@@ -423,7 +423,11 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 &nbsp;&nbsp;&nbsp;&nbsp;Um storyboard é uma sequência de ilustrações ou imagens organizadas em ordem cronológica que representa visualmente como o usuário interage com nosso produto. Originalmente usado na produção de filmes e animações, o storyboard agora é amplamente adotado no design de produtos, publicidade e desenvolvimento de software para planejar a experiência do usuário e ilustrar, quadro a quadro, o uso e a navegação pelo produto.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Cada quadro do storyboard captura um momento específico da jornada do usuário, destacando ações, reações e etapas importantes do fluxo de uso. Isso permite que a equipe visualize de forma clara o funcionamento do produto antes de sua implementação, identificando pontos de melhoria e garantindo um alinhamento entre todos os envolvidos no processo de criação e desenvolvimento.
+&nbsp;&nbsp;&nbsp;&nbsp;No desenvolvimento do projeto, o storyboard é essencial para visualizarmos a jornada do usuário antes da implementação, facilitando a identificação de melhorias e ajustes no fluxo. Cada quadro ilustra uma interação, alinhando a visão entre a equipe e garantindo que todos compreendam o produto final. Ele permite validações rápidas e feedback antes do desenvolvimento, ajudando a resolver problemas antecipadamente e assegurando que a experiência do usuário esteja alinhada com os objetivos do projeto.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Um exemplo prático de como o storyboard ajuda neste projeto seria imaginar o processo de monitoramento de uma máquina pelo usuário. No storyboard, criamos quadros que mostram o usuário acessando o painel, visualizando o status da máquina e recebendo alertas em caso de falhas.
+
+
 <div align="center">
 <sub><a name="f"></a>Figura X - Storyboard - Alana Martins</sub></br>
 <img src="../assets/storyboard_alana.png" width="70%" alt="Storyboard Alana"/></br>
@@ -436,6 +440,9 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 <p>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Com esses quadros, podemos ver se as telas estão intuitivas e se as informações aparecem de forma clara no momento certo. Por exemplo, se notamos que o alerta de falha não é imediatamente visível, podemos ajustar o layout antes de começar a programar. Assim, o storyboard ajuda a prever problemas de usabilidade e garante que a experiência do usuário final seja eficiente e alinhada com os objetivos de monitoramento do projeto.
+
 &nbsp;&nbsp;&nbsp;&nbsp;Em resumo, o storyboard é uma ferramenta essencial para planejar e comunicar de forma clara e visual a jornada do usuário ou o fluxo de um processo. Ele facilita a colaboração entre equipes, permitindo que todos compreendam e visualizem o produto final antes de sua implementação. Utilizando o storyboard, é possível identificar e resolver problemas antecipadamente, garantindo que a experiência do usuário seja mais fluida e que o resultado final esteja alinhado com os objetivos do projeto.
 
 
