@@ -366,7 +366,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 ### 3.2.1. Personas (sprint 1)	
 
 &nbsp;&nbsp;&nbsp;&nbsp;Personas são perfis semifictícios que representam os usuários ideais de um produto ou serviço.Ao utilizar personas, as equipes de projeto conseguem direcionar suas soluções de maneira mais eficaz, garantindo que cada funcionalidade atenda diretamente às expectativas e necessidades dos usuários. Isso não apenas facilita o design de experiências mais intuitivas e agradáveis, mas também ajuda a alinhar os esforços das diversas áreas envolvidas no projeto. Dessa forma, as personas se tornam uma ferramenta para identificar problemas, explorar oportunidades e aumentar as chances de sucesso da solução desenvolvida. </br>
-&nbsp;&nbsp;&nbsp;&nbsp;Dito isso, foram desenvolvidas duas personas para a problemática trazida pelo IPT:
+&nbsp;&nbsp;&nbsp;&nbsp;Com isso, nós desenvolvemos duas personas para a problemática trazida pelo IPT, pautando as informações delas no TAPI, na apresentação institucional e no *kickoff*.
 
 <div align="center">
 <sub><a name="f"></a>Figura X- Persona 1 - Alana</sub></br>
@@ -375,12 +375,16 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 </div>
 <p>
 
+&nbsp;&nbsp;&nbsp;&nbsp;A imagem acima apresenta a persona Alana Martins, uma engenheira mineral brasileira de 29 anos, doutorada, casada e atuante como pesquisadora. Alana combina um perfil racional e criativo, o que a torna habilidosa na resolução de problemas técnicos e na busca por soluções inovadoras, especialmente em áreas como IoT e computação. Comunicativa e colaborativa, ela valoriza o trabalho em equipe, mas se mostra impaciente com processos que retardem os resultados, principalmente em projetos complexos. Seu principal objetivo é garantir a integridade e o funcionamento contínuo das máquinas de laboratório, com um foco específico em manutenção preventiva e monitoramento em tempo real. Fora do ambiente de trabalho, Alana busca equilíbrio entre vida pessoal e profissional, dedicando-se a hobbies como leitura de ficção científica, ioga e jogos de tabuleiro. Para facilitar seu trabalho, ela precisa de um sistema de monitoramento que forneça dados em tempo real e um dashboard intuitivo. Ela também enxerga oportunidades para integrar dados de IoT com outros setores, o que poderia ampliar seu conhecimento e contribuir com novas descobertas.
+
 <div align="center">
 <sub><a name="f"></a>Figura X- Persona 2 - Pablo</sub></br>
 <img src="../assets/persona_pablo_maia.png" width="70%" alt="Foto Persona Alana"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 <p>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A imagem acima apresenta Pablo Maia, um pesquisador de 37 anos, casado, brasileiro e com sólida formação em Engenharia Mineral. Pablo possui uma carreira consolidada no Instituto de Pesquisa e Tecnologia (IPT), onde demonstra comprometimento e experiência no setor mineral. Com um perfil mais reservado, ele mantém boas relações com os colegas, mas prefere trabalhar de forma independente. Seus objetivos incluem aprimorar a eficiência dos equipamentos do laboratório por meio de inovações tecnológicas e continuar crescendo profissionalmente, assumindo responsabilidades mais altas no IPT. Fora do trabalho, ele valoriza a tranquilidade da vida familiar e dedica seu tempo livre a caminhadas, ciclismo e leitura sobre ciência e tecnologia. Pablo busca ferramentas que facilitem e otimizem seu trabalho, além de oportunidades que sustentem seu desenvolvimento profissional. Ele também identifica o potencial de novas tecnologias para melhorar a eficiência de suas pesquisas e vê na integração com outras áreas uma chance de colaborar em projetos estratégicos.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Para um entender de forma mais profunda o comportamento, as necessidades, os pensamentos e os sentimentos da persona, foi desenvolvido um mapa de empatia. Esse mapa serve para desenvolvimento do projeto com o pensamento no lugar do usuário, permitindo que se compreenda melhor como ele enxerga o mundo, quais são suas dores, expectativas e motivações.</br>
 
@@ -398,21 +402,74 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 </div>
 <p>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, as personas desenvolvidas para o projeto do IPT proporcionam uma visão clara e focada dos usuários ideais, permitindo que as soluções sejam criadas de maneira alinhada às suas necessidades. Com base nessas representações, as equipes podem trabalhar de forma mais integrada e eficiente, garantindo que o produto final seja útil, acessível e capaz de resolver os problemas propostos. Através do uso dessas personas, o processo de desenvolvimento se torna mais orientado e preciso, contribuindo para um resultado que não apenas atende, mas supera as expectativas dos usuários.
+&nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, as personas desenvolvidas para o projeto do IPT proporcionam uma visão clara e focada dos usuários ideais, permitindo que as soluções sejam criadas de maneira alinhada às suas necessidades. Com base nessas representações, as equipes podem trabalhar de forma mais integrada e eficiente, garantindo que o produto final seja útil, acessível e capaz de resolver os problemas propostos. Através do uso dessas personas, o processo de desenvolvimento se torna mais orientado e preciso, contribuindo para um resultado que não apenas atende, mas supera as expectativas dos usuários. Podemos utilizar as personas como guias para a criação de tasks específicas que atendam diretamente às necessidades e objetivos dos usuários. Por exemplo, uma persona com pouca familiaridade em tecnologia pode orientar a criação de uma task focada na simplificação da interface, tornando o acesso às funcionalidades mais direto. Cada tarefa é associada a um objetivo da persona, facilitando a priorização das atividades. Dividir as tasks em frações menores, garantindo que o desenvolvimento seja direcionado e reflita as expectativas reais dos usuários.
 
 ### 3.2.2. Jornada do Usuário e Storyboard (sprint 2)	
 
-_Coloque aqui seu Mapa de Jornada do Usuário:_
-- _Ferramenta visual da sequência de interações do usuário._
-- _Retrata sentimentos, obstáculos e satisfação ao longo de um processo._
-- _Identifica oportunidades de melhoria na experiência._
-- _Fazer pelo menos um mapa de jornada do usuário_
+&nbsp;&nbsp;&nbsp;&nbsp;A Jornada do Usuário é uma ferramenta utilizada para compreender detalhadamente as interações e experiências dos usuários ao utilizar o sistema. Esse recurso mapeia as etapas percorridas, desde o primeiro contato até a conclusão de suas ações, destacando pensamentos e sentimentos ao longo do processo. Seu principal objetivo é compreender as necessidades e expectativas dos usuários, facilitando a identificação de áreas de melhoria e novas oportunidades. Foram utilizadas diversas ferramentas para a confecção da jornada do usuário, podemos destacar a discussão em grupo, kick-off com o parceiro e pesquisa em fontes externas.
 
-_Coloque aqui seu Storyboard:_
-- _Ilustração sequencial da interação do usuário com a solução._
-- _Enfatiza fluxo, interações e narrativa visual._
-- _Destaca pontos de atrito ou oportunidades na experiência._
-- _Criar ao menos um storyboard._
+<div align="center">
+<sub>Figura X - Jornada do usuário - Persona 1 </sub><br>
+<img src="../assets/jornada_do_usuario_alana.jpg" width="70%" alt="Mapa Jornada Alana"><br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub><a name="f"></a>Figura X - Mapa de jornada - Pablo</sub></br>
+<img src="..\assets\mapa_jornada_pablo.jpg" width="70%" alt="Mapa Jornada Pablo"/></br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+<p>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Logo, ao utilizar os mapas de jornada acima, podemos desenvolver de uma visão mais aprofundada das necessidades e expectativas dos usuários em cada fase de interação com o sistema de IoT. Esses mapas fornecem uma estrutura que orienta o *design* e a funcionalidade da plataforma, permitindo o desenvolvimento de interfaces intuitivas, alertas proativos e uma melhor interface para fácil navegação. Além disso, os *insights* obtidos com a jornada possibilitam identificar e corrigir potenciais erros, dessa maneira otimizado e melhorando significativamente o projeto. Podemos utilizar os mapas de jornada do usuário como guias para a criação de tasks que atendam diretamente às necessidades e expectativas dos usuários em cada etapa de interação com o sistema. Por exemplo, uma etapa inicial da jornada pode indicar a necessidade de simplificar o processo de cadastro, orientando a criação de uma task focada na clareza das instruções e na facilidade de uso. Cada etapa da jornada é associada a um objetivo específico, facilitando a priorização das atividades e a identificação de pontos de melhoria. Dividir as tasks em partes menores permite um desenvolvimento mais direcionado, garantindo que o sistema reflita com precisão a experiência e os objetivos dos usuários.
+
+#### Storyboard
+
+&nbsp;&nbsp;&nbsp;&nbsp;Um storyboard é uma sequência de ilustrações ou imagens organizadas em ordem cronológica que representa visualmente como o usuário interage com nosso produto. Originalmente usado na produção de filmes e animações, o storyboard agora é amplamente adotado no design de produtos, publicidade e desenvolvimento de software para planejar a experiência do usuário e ilustrar, quadro a quadro, o uso e a navegação pelo produto.
+
+&nbsp;&nbsp;&nbsp;&nbsp;No desenvolvimento do projeto, o storyboard é importante para visualizarmos a jornada do usuário antes da implementação, facilitando a identificação de melhorias e ajustes no fluxo. Cada quadro ilustra uma interação, alinhando a visão entre a equipe e garantindo que todos compreendam o produto final. Ele permite validações rápidas e feedback antes do desenvolvimento, ajudando a resolver problemas antecipadamente e assegurando que a experiência do usuário esteja alinhada com os objetivos do projeto.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Para construir os storyboards, seguimos uma metodologia colaborativa, começando com uma discussão em grupo baseada nas informações levantadas durante o kick-off. Nessa etapa inicial, todos os envolvidos — incluindo desenvolvedores, designers e stakeholders — contribuíram com suas perspectivas, assegurando uma visão ampla das necessidades do usuário e dos objetivos do projeto. Com base no material do kick-off, mapeamos as principais etapas da jornada do usuário e discutimos como cada uma deveria ser representada nos storyboards. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;Esse processo incluiu a definição dos pontos de interação, as reações esperadas do usuário e os possíveis problemas de usabilidade. A partir daí, criamos esboços de cada quadro, representando as ações e os feedbacks visuais que o sistema deve oferecer. Esses esboços foram revisados em grupo para garantir que a sequência estivesse clara e em linha com as expectativas e necessidades identificadas.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Um exemplo prático de como o storyboard ajuda no projeto seria imaginar o processo de monitoramento de uma máquina pelo usuário. No storyboard, criamos quadros que mostram o usuário acessando o painel, visualizando o status da máquina e recebendo alertas em caso de falhas.
+
+
+<div align="center">
+<sub><a name="f"></a>Figura X - Storyboard - Alana Martins</sub></br>
+<img src="../assets/storyboard_alana.png" width="70%" alt="Storyboard Alana"/></br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+<p>
+
+&nbsp;&nbsp;&nbsp;&nbsp; O storyboard 1 demonstra como a Alana interage com o sistema IoT desenvolvido para o compresor de ar do IPT.
+- **1.** &nbsp;Alana Martirns recebe um alerta sobre o compressor de ar, identificando a necessidade da troca de óleo.
+- **2.** &nbsp; Alana avisa a equipe de manutenção sobre a necessidade de trocar o óleo do compressor.
+- **3.**&nbsp; A equipe de manutenção chega até o compressor para realizar a troca.
+- **4.**&nbsp; O compressor tem o óleo trocado e volta a pleno funcionamento.
+- **5.**&nbsp; O responsável pela manutenção realiza uma atualização no sistema.
+- **6.**&nbsp; Alana volta ao seu trabalho.
+
+<div align="center">
+<sub><a name="f"></a>Figura X - Storyboard - Pablo Maia</sub></br>
+<img src="../assets/storyboard_pablo.png" width="70%" alt="Storyboard Pablo"/></br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+<p>
+
+&nbsp;&nbsp;&nbsp;&nbsp; O storyboard 2 demonstra como Pablo interage com o sistema IoT desenvolvido para a prensa do IPT.
+- **1.**&nbsp; Pablo Maia está em seu ambiente de trabalho realizando seus afazeres. 
+- **2.**&nbsp; Pablo recebe um alerta relacionado a situação da prensa.
+- **3.**&nbsp; Ele vai checar a prensa para averiguar a situação e percebe que a prensa precisa de manutenção.
+- **4.**&nbsp; Pablo liga para a equipe de manutenção e comunica sobre a situação da prensa.
+- **5.**&nbsp; A equipe de manutenção chega e realiza os reparos necessários para o funcionamento da prensa.
+- **6.**&nbsp; A prensa volta ao seu funcionamento pleno e Pablo volta ao seu trabalho.
+</p>
+&nbsp;&nbsp;&nbsp;&nbsp;Com esses quadros, podemos ver se as telas estão intuitivas e se as informações aparecem de forma clara no momento certo. Por exemplo, se notamos que o alerta de falha não é imediatamente visível, podemos ajustar o layout antes de começar a programar. Assim, o storyboard ajuda a prever problemas de usabilidade e garante que a experiência do usuário final seja eficiente e alinhada com os objetivos de monitoramento do projeto.</p>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Em resumo, o storyboard é uma ferramenta essencial para planejar e comunicar de forma visual a jornada do usuário e o fluxo de um processo. Ele possibilita um melhor entendimento do uso tanto do IoT desenvolvido para o compressor de ar quanto para o desenvolvido para a prensa, facilitando o entendimento da jornada do usuário.Logo, ao utilizar o storyboard, é possível identificar e resolver problemas antecipadamente, garantindo que a experiência do usuário seja mais fluida e que o resultado final esteja alinhado com os objetivos do projeto.
+
 
 ## 3.3. Solução Técnica	
 
@@ -421,26 +478,58 @@ _Coloque aqui seu Storyboard:_
 
 ### 3.3.1. Requisitos Funcionais
 
-&nbsp;&nbsp;&nbsp;&nbsp;Os requisitos funcionais são detalhados a seguir e estão diretamente relacionados às demandas de negócios e à solução proposta, assegurando que o sistema atenda às expectativas do parceiro (IPT) e cumpra suas funções operacionais.
+&nbsp;&nbsp;&nbsp;&nbsp;Os requisitos funcionais definidos para o sistema de monitoramento de equipamentos atendem diretamente às necessidades do parceiro (IPT) e garantem a segurança e eficiência operacionais. Cada requisito foi elaborado considerando não apenas a funcionalidade básica, como monitoramento em tempo real e geração de alertas, mas também protocolos de segurança que detalham ações específicas em situações críticas e controle rigoroso de acesso, assim os requisitos funcionais são detalhados na tabela abaixo.
 
-| **RF#** | **Descrição** | **Regra de negócio** | 
-|----------|----------|----------|
-| **RF01** | O sistema deve monitorar e exibir a temperatura dos equipamentos em tempo real. | A solução deve garantir que os dados de temperatura sejam atualizados a cada 10 segundos sempre que o equipamento estiver ligado. |
-| **RF02** | O sistema deve gerar alertas visuais e sonoros quando a temperatura ultrapassar o limite estabelecido. | Os alertas devem ser gerados sempre que a temperatura exceder o limite de segurança predefinido. |
-| **RF03** | O sistema deve registrar e armazenar os dados de operação dos equipamentos, como temperatura e número de ciclos, para relatórios futuros. | Os dados históricos devem ser armazenados por um período configurável de acordo com as necessidades do usuário. |
-| **RF04** | O dashboard deve apresentar os dados de operação de forma gráfica, incluindo curvas de temperatura e alertas. | A visualização gráfica deve permitir ao operador acompanhar tanto o histórico quanto o status atual dos equipamentos. |
-| **RF05** | Deve haver uma interface de login com controle de acesso baseado em permissões de usuário. | Apenas usuários com permissões adequadas podem acessar funções específicas no sistema. |
-| **RF06** | O sistema deve permitir a exportação de relatórios de desempenho dos equipamentos em formato CSV. | Relatórios devem ser gerados automaticamente e estar disponíveis para exportação pelo usuário. |
+<div align="center">
+<sub>Tabela X - Requisitos Funcionais </sub><br>
+
+| **RF#** | **Descrição** | **Regra de Negócio** | **Ações Previstas** |
+|----------|--------------|----------------------|----------------------|
+| **RF01** | O sistema deve monitorar e exibir a temperatura dos equipamentos em tempo real. | O dispositivo deve realizar leituras contínuas da temperatura usando o sensor DS18B20, com uma frequência de 1 segundo enquanto o equipamento estiver ligado. | Exibir temperatura em tempo real no dashboard, atualizando a cada segundo. O operador deve ser notificado caso o dispositivo perca a leitura de temperatura. |
+| **RF02** | O sistema deve gerar alertas visuais e sonoros quando a temperatura ultrapassar o limite de 70°C. | Quando a temperatura ultrapassar 70°C, o dispositivo deve acionar um alerta sonoro e/ou visual que permanecerá ativo até que a temperatura retorne a níveis seguros. | Exibir aviso visual e ativar alarme sonoro ao atingir o limite. Enviar notificação para o operador e, se a temperatura permanecer crítica por 10 minutos, iniciar protocolo de desligamento automático (opção de cancelamento disponível ao operador). |
+| **RF03** | O sistema deve registrar e armazenar os dados de operação, como temperatura e número de ciclos, para geração de relatórios. | A cada 10 segundos, o dispositivo deve registrar a temperatura e o número de ciclos. Os dados devem ser armazenados localmente e enviados ao servidor quando a rede estiver disponível. | Caso haja falha de rede, os dados serão mantidos localmente e enviados posteriormente. Logs de leitura devem ser armazenados com data e hora para auditoria. |
+| **RF04** | O dashboard deve apresentar os dados de operação de forma gráfica, incluindo curvas de temperatura e alertas críticos. | O dashboard deve oferecer gráficos que permitam ao operador acompanhar o histórico e o status atual dos equipamentos, com destaque para eventos de alerta e status de segurança. | O histórico de temperatura e alertas deve ser visualizado graficamente no dashboard. Alterações de estado, como ativação de alertas, são registradas e exibidas com destaque. |
+| **RF05** | O sistema deve permitir a exportação de relatórios de desempenho dos equipamentos em formato CSV. | Relatórios de desempenho devem ser gerados automaticamente e estar disponíveis para exportação por usuários autorizados, facilitando a análise de histórico e auditoria de uso. | Apenas técnicos e supervisores podem exportar relatórios. Cada exportação é registrada, incluindo usuário, data e hora. |
+| **RF06** | O sistema deve permitir que técnicos autorizados configurem o limite de temperatura de operação. | Técnicos com permissões adequadas devem poder ajustar o limite padrão de 70°C, conforme as especificações de segurança. Esse ajuste deve ser registrado para garantir rastreabilidade. | Apenas técnicos e supervisores podem modificar limites de temperatura. Alterações são registradas no sistema com data, hora e usuário responsável. |
+
+<br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;Essas especificações asseguram que o sistema fornecerá informações precisas e oportunas para os operadores, ao mesmo tempo em que mantém os dados protegidos e a operação dos equipamentos monitorada sob condições seguras. A implementação adequada desses requisitos contribuirá para um ambiente de trabalho mais seguro e facilitará a análise de dados e auditorias futuras, além de garantir a continuidade e integridade dos processos de monitoramento e manutenção.
 
 
 ### 3.3.2. Requisitos Não Funcionais (sprint 2)	
 
-_Descreva quais são os requisitos não funcionais e sua relação com aspectos de qualidade seguindo a norma ISO25010 (visão de aspectos de qualidade). Evolua estes requisitos conforme o desenvolvimento do projeto._
+&nbsp;&nbsp;&nbsp;&nbsp;Os requisitos não funcionais são restrições aplicadas aos requisitos funcionais, ou seja, são limitações sobre os serviços ou funções oferecidos pelo sistema, incluindo restrições de tempo e processos de desenvolvimento, geralmente impostas por normas. Nos requisitos abaixo, utilizamos a norma ISO 25010, que define a qualidade essencial para todos os sistemas. Essa norma especifica oito características necessárias para um software de qualidade:
 
-| **RNF#** | **Descrição** | **Aspecto de qualidade** | 
-|----------|----------|----------|
-|RNF01|Ex. O painel dashboard deve estar disponível 99% do tempo|Ex. Disponibilidade|
-|RNF02|Preencha aqui seus requisitos|Preencha aqui o aspecto de qualidade|
+- **Adequação Funcional**: Funcionalidades oferecidas pelo software que permitem ao usuário realizar suas tarefas.
+- **Eficiência**: Capacidade do software de fornecer recursos adequados para assegurar um desempenho apropriado.
+- **Compatibilidade**: Capacidade do produto de compartilhar informações com outros produtos, sistemas ou componentes.
+- **Usabilidade**: Refere-se à acessibilidade do software, considerando aspectos como compreensão, aprendizado e uso, de modo que o usuário atinja seus objetivos com eficiência e satisfação.
+- **Confiabilidade**: Refere-se à capacidade do software de evitar falhas e manter-se em funcionamento mesmo quando estas ocorrem, dentro de um período de tempo determinado.
+- **Segurança**: Capacidade do produto de proteger informações, garantindo um nível adequado de segurança.
+- **Manutenibilidade**: Relaciona-se à facilidade com que o produto pode ser aprimorado, adaptado ou corrigido de forma eficiente.
+- **Portabilidade**: Grau de eficiência com que o software pode ser transferido de um hardware, software ou sistema para outro.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Nesse contexto, o grupo definiu os requisitos não funcionais do dispositivo *IoT*:
+
+<div align="center">
+<sub>Tabela X - Requisitos não funcionais </sub> <br>
+
+| **RNF#** | **Descrição** | **Aspecto de qualidade** | **Teste**
+|----------|---------------|-----------------------------|----------|
+|RNF01|O manual de instrução deve fornecer imagens claras, visando a acessibilidade e maior entendimento para o parceiro de projeto| Usabilidade | Mostrar o manual para os usuários e avaliar se eles conseguem compreender a forma correta de se utilizar o equipamento.
+| RNF02| A solução deve ser intuitiva, permitindo que os usuários entendam como é feito o monitoramento das máquinas. Assim, facilitando o aprendizado, a acessibilidade e o *User Experience* da interface | Usabilidade |Observar como um novo usuário se comporta e o quão intuitivo é o uso do aparelho.
+| RNF03 | Os dados coletados devem ser mantidos confidenciais e protegidos contra acesso não autorizado e o cuidado com as permissões necessárias para os usuários | Segurança | Realizar testes de invasão para identificar vulnerabilidades de segurança e garantir que os dados sejam mantidos confidenciais.
+| RNF04 | Código-fonte documentado e comentado | Manutenibilidade | Realizar testes do código e identificar possíveis erros na hora de rodar o código
+| RNF05 | O sistema deve estar disponível para monitoramento contínuo durante 99,5% do tempo | Confiabilidade | Monitorar o sistema durante um período de tempo prolongado e registrar os tempos de inatividade
+<br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp; Dessa forma, a definição dos requisitos não funcionais é importante para garantir que nossa solução não apenas funcione, mas também cumpra os padrões de eficiência, compatibilidade, usabilidade, confiabilidade, segurança, manutenibilidade e portabilidade. Esses requisitos são importante para definir a qualidade do sistema, tornando-o mais eficiente.
 
 ### 3.3.4. Arquitetura da Solução (sprint 3)
 
@@ -499,14 +588,17 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 &nbsp;&nbsp;&nbsp;&nbsp;A imagem do protótipo desenvolvido no simulador Wokwi está apresentada a seguir, ilustrando a disposição dos componentes e a arquitetura do sistema. O acesso ao protótipo no simulador Wokwi também pode ser realizado por meio [desse *link*](https://wokwi.com/projects/412588137928217601).
 
 <div align="center">
-<sub>Figura X - Protótipo sprint 1 desenvolvido no Wokwi </sub>
+<sub>Figura X - Protótipo sprint 1 desenvolvido no Wokwi </sub><br>
 <a href="https://wokwi.com/projects/412588137928217601" target="_blank">
-<img src="/assets/printWokwi_sprint1.png" alt="Protótipo desenvolvido no Wokwi" />
-</a>
+<img src="../assets/printWokwi_sprint1.png" alt="Protótipo desenvolvido no Wokwi" />
+</a><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
 &nbsp;&nbsp;&nbsp;&nbsp;A tabela a seguir apresenta uma descrição detalhada dos blocos funcionais do protótipo, especificando os componentes de entrada e saída, as condições de leitura e o comportamento esperado do sistema. O protótipo utiliza um sensor de temperatura DHT22 para monitorar as condições ambientais, LEDs para indicar estados do sistema e um botão de pressão para controle de liga/desliga. A interação entre esses componentes permite tanto a leitura precisa da temperatura quanto a sinalização de falhas, como a incapacidade de leitura, e condições críticas, como temperaturas elevadas.
+
+<div align="center">
+<sub>Tabela X - Blocos funcionais do protótipo da Sprint 1 </sub> <br>
 
 **#** | **Bloco** | **Componente de entrada** | **Leitura da entrada** | **Componente de saída** | **Leitura da saída** | **Descrição**
 |----------|----------|----------|----------|----------|----------|----------|
@@ -518,6 +610,10 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 |06| Botão liga/desliga | Botão de Pressão | leitura == LOW and ultimoEstado == HIGH | LED vermelho e monitor serial | Aceso e mensagem de alerta | Ao pressionar o botão com o sistema ligado, o LED acende, indicando que o sistema desligou, enquanto emite uma mensagem de alerta periodicamente
 |07| Medidor de distância | Sensor ultrassônico | duration != 0 | Monitor serial | Distância em cm | Ao medir a distância, imprime no monitor serial o valor da distância medida em cm  
 |08| Medidor de distância | Sensor ultrassônico | duration == 0 | Monitor serial | Mensagem de Alerta | Se a leitura falhar ou não detectar nada, exibe uma mensagem de erro
+
+<br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, o primeiro protótipo desenvolvido para o sistema de monitoramento IoT apresentou resultados promissores, validando as funcionalidades essenciais como a leitura de temperatura, o controle por botão e a sinalização de alertas por LEDs. A simulação realizada no Wokwi permitiu uma análise inicial da interação entre os componentes, facilitando a identificação de possíveis melhorias antes da implementação física. A partir disso, o próximo passo é o desenvolvimento do *hardware* físico.
@@ -538,6 +634,24 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 |05| Verificação para checar se o dispositivo reinia o tempo de uso do óleo após o botão ser pressionado. | O LED amarelo deve estar ligado.| Verifique se o LED amarelo está ligado e pressione o Botão após trocar o óleo da máquina. | O LED amarelo deve apagar. | Após isso o tempo de 900 horas será reinicado.
 
 &nbsp;&nbsp;&nbsp;&nbsp; Logo, ao utilizar esses testes que serão realizados no dispositivo IoT responsável por analisar a situação da prensa, o usuário poderá compreeder se a solução desenvolvida para prensa está em pleno funcionamento.
+
+#### Dispositivo IoT para monitoramento do compressor
+
+&nbsp;&nbsp;&nbsp;&nbsp;O dispositivo IoT desenvolvido para monitoramento do compressor é projetado para coletar e analisar dados em tempo real sobre a operação do equipamento. Ele utiliza sensores para medir vibração e temperatura, detectando variações que possam indicar possíveis problemas de desempenho ou riscos de falha. Através desses dados, é possível verificar o status de funcionamento do compressor, monitorar o tempo total de operação e detectar condições de hiperaquecimento. Esse monitoramento contínuo facilita a manutenção preventiva, reduzindo o risco de paradas não planejadas e prolongando a vida útil do compressor. Em caso de condições anômalas, o dispositivo emite alertas para que as ações corretivas sejam tomadas com rapidez e precisão.
+
+<br>
+
+**#** | **Descrição** | **Pré-condição** | **Procedimento de teste** | **Pós-condição/Resultado esperado** | **Observações**  
+|----------|----------|----------|----------|----------|----------|  
+|01| Verificação para checar se o dispositivo IoT inicializa corretamente.| Dispositivo IoT conectado à fonte de alimentação, inicializado e sensor de vibração configurado.| Conecte o dispositivo IoT, aguarde alguns segundos e verifique a reação dele conforme o estado de funcionamento do compressor.| O LED verde deve estar aceso se o compressor estiver ligado, enquanto nenhum LED deve estar aceso se o compressor estiver desligado |  
+|02| Verificação do sensor de vibração e leitura correta dos valores dos eixos X, Y e Z.| Dispositivo inicializado, sensor de vibração configurado e compressor funcionando.| Observe as leituras dos valores de X, Y, e Z no console serial.| Os valores dos eixos devem ser atualizados e exibidos no console serial.| É possível configurar o sensor de vibração para o intervalo de valores considerados, bem como para a sensibilidade dele.  
+|03| Verificação do tempo total que o compressor ficou ligado.| Dispositivo inicializado e com o sensor de vibração ativo (LED verde aceso).| Observe o tempo pelo qual o compressor esteve funcionando.| O console serial deve mostrar o tempo total do compressor ligado em milissegundos.| Este tempo deve somar o tempo acumulado de cada ciclo de ativação do compressor.
+|04| Verificação da leitura de temperatura pelo sensor.| Sensor de temperatura conectado e dispositivo inicializado.| Observe a saída do console serial para a leitura de temperatura. Certifique-se de que o ambiente tem uma temperatura previsível.| O console serial deve exibir a leitura da temperatura em graus Celsius, com valores condizentes com a temperatura ambiente.| Se o sensor falhar, o console deve exibir "Falha ao ler sensor BME280".  
+|05| Verificação do alerta de hiperaquecimento.| Sensor de temperatura conectado e dispositivo inicializado.| Observe o aumento da temperatura da máquina ou ajuste o código para que a leitura exceda 50°C.| O console deve exibir "Máquina hiperaquecendo" quando a temperatura ultrapassar o limite de 50°C.| A mensagem deve ser exibida apenas quando a temperatura medida exceder 50°C.
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A construção e os testes do dispositivo IoT para monitoramento do compressor demonstraram sua eficácia em captar informações críticas para a manutenção preditiva do equipamento. Através da verificação dos sensores de vibração e temperatura, é possível validar se o dispositivo opera conforme o esperado, detectando tanto o tempo de funcionamento do compressor quanto as condições de hiperaquecimento que exigem atenção. Dessa forma, o dispositivo previne falhas inesperadas, mas também contribui para a longevidade do equipamento, otimizando a rotina de manutenção e aprimorando a eficiência operacional
 
 ### 3.4.3. Protótipo do Projeto com MQTT e I2C (sprint 3)	
 
