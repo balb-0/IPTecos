@@ -406,9 +406,18 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 <div align="center">
 <sub>Figura X - Jornada do usuário - Persona 1 </sub><br>
-<img src="../assets/jdu-1.jpg" width="80%" ><br>
+<img src="/assets/jornada_do_usuario_alana.jpg" width="80%" ><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
+
+<div align="center">
+<sub><a name="f"></a>Figura X - Mapa de jornada - Pablo</sub></br>
+<img src="..\assets\mapa_jornada_pablo.jpg" width="70%" alt="Mapa Jornada Pablo"/></br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+<p>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Logo, ao utilizar os mapas de jornada acima, podemos desenvolver de uma visão mais aprofundada das necessidades e expectativas dos usuários em cada fase de interação com o sistema de IoT. Esses mapas fornecem uma estrutura que orienta o *design* e a funcionalidade da plataforma, permitindo o desenvolvimento de interfaces intuitivas, alertas proativos e uma melhor interface para fácil navegação. Além disso, os *insights* obtidos com a jornada possibilitam identificar e corrigir potenciais erros, dessa maneira otimizado e melhorando significativamente o projeto.
 
 #### Storyboard
 
@@ -428,6 +437,8 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 </div>
 <p>
 &nbsp;&nbsp;&nbsp;&nbsp;Em resumo, o storyboard é uma ferramenta essencial para planejar e comunicar de forma clara e visual a jornada do usuário ou o fluxo de um processo. Ele facilita a colaboração entre equipes, permitindo que todos compreendam e visualizem o produto final antes de sua implementação. Utilizando o storyboard, é possível identificar e resolver problemas antecipadamente, garantindo que a experiência do usuário seja mais fluida e que o resultado final esteja alinhado com os objetivos do projeto.
+
+
 
 ## 3.3. Solução Técnica	
 
