@@ -620,6 +620,21 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 ### 3.4.2. Protótipo Físico do Projeto (_offline_)
 
+&nbsp;&nbsp;&nbsp;&nbsp;A realização de testes físicos permite a melhor validação da eficácia do dispositivo IoT. Esses testes avaliam se os componentes e sensores estão funcionando conforme esperado e garantir que as interações de leitura e escrita entre o dispositivo e o ambiente aconteçam de maneira precisa e sem falhas.  Assegurar a coleta e o processamento corretos dos dados,que são críticos para tomadas de decisão, possibilitam a manutenção preventiva e aumento da vida útil do equipamento.
+
+#### 3.4.2.1 Teste físico prensa
+&nbsp;&nbsp;&nbsp;&nbsp; O teste físico do dispositivo IoT da prensa tem como objetivo servir como medida de verificação do bom funcionamento da solução desenvolvida. Os testes servem para que o usuário possa ter uma melhor compreenção de como dispositivo deve se comportar em cada uma de suas funcionalidades como notificar se o dispositivo está ligado e funcionando, se ele registra o tempo de uso de forma correta e por fim comunica e reinia o tempo da troca de óleo.
+
+**#** | **Descrição** | **Pré-condição** | **Procedimento de teste** | **Pós-condição/Resultado esperado** | **Observações**
+|----------|----------|----------|----------|----------|----------|
+|01|Verificação para checar se o dispositivo IoT está ligado.| O dispositivo está ligado na tomada.| Ligue o dispositivo IoT na tomada, aguarde alguns segundos e verifique se algum dos LEDs está acesso.| O LED verde deve acender se a prensa estiver ligada e o LED vermelho deve acender caso a prensa esteja desligada.| 
+|02|Verificação do estado(Ligado/Desligado) corredo da prensa.|A prensa está se desligada e o dispositivo IoT está com o LED vermelho acesso.|Ligue e movimente a prensa.| Após movimentar a prensa para cima ou para baixo, em alguns segundos o LED verde deve acender indicando que a prensa está ligada.| Se a prensa permanecer imóvel por 5 minutos o LED vemelho deve acender.
+|03| Verificação para chechar se o dispositivo está registrando o tempo total que a máquina permaneceu ligada.|A prensa está ligada,o LED verde está acesso e o dispositivo IoT conectado a um computador para observar o serial print.| Movimente a prensa. |o computador deve registrar o serial print do tempo de uso total da máquina em segundos.|
+|04|Verificação para checar se o dispositivo IoT notifica a troca de óleo. | Máquina ligada por 900 horas ou mais.| Utilize a prensa pelo tempo de no mínimo 900 horas.| Após o tempo de uso específicado o LED amarelo deve ficar acesso.| Se o dispositivo estiver conectado a um computador o serial Print também irá comunicar sobre a necessidade de troca de óleo.
+|05| Verificação para checar se o dispositivo reinia o tempo de uso do óleo após o botão ser pressionado. | O LED amarelo deve estar ligado.| Verifique se o LED amarelo está ligado e pressione o Botão após trocar o óleo da máquina. | O LED amarelo deve apagar. | Após isso o tempo de 900 horas será reinicado.
+
+&nbsp;&nbsp;&nbsp;&nbsp; Logo, ao utilizar esses testes que serão realizados no dispositivo IoT responsável por analisar a situação da prensa, o usuário poderá compreeder se a solução desenvolvida para prensa está em pleno funcionamento.
+
 #### Dispositivo IoT para monitoramento do compressor
 
 &nbsp;&nbsp;&nbsp;&nbsp;O dispositivo IoT desenvolvido para monitoramento do compressor é projetado para coletar e analisar dados em tempo real sobre a operação do equipamento. Ele utiliza sensores para medir vibração e temperatura, detectando variações que possam indicar possíveis problemas de desempenho ou riscos de falha. Através desses dados, é possível verificar o status de funcionamento do compressor, monitorar o tempo total de operação e detectar condições de hiperaquecimento. Esse monitoramento contínuo facilita a manutenção preventiva, reduzindo o risco de paradas não planejadas e prolongando a vida útil do compressor. Em caso de condições anômalas, o dispositivo emite alertas para que as ações corretivas sejam tomadas com rapidez e precisão.
