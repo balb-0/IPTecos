@@ -375,12 +375,16 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 </div>
 <p>
 
+&nbsp;&nbsp;&nbsp;&nbsp;A imagem acima apresenta a persona Alana Martins, uma engenheira mineral brasileira de 29 anos, doutorada, casada e atuante como pesquisadora. Alana combina um perfil racional e criativo, o que a torna habilidosa na resolução de problemas técnicos e na busca por soluções inovadoras, especialmente em áreas como IoT e computação. Comunicativa e colaborativa, ela valoriza o trabalho em equipe, mas se mostra impaciente com processos que retardem os resultados, principalmente em projetos complexos. Seu principal objetivo é garantir a integridade e o funcionamento contínuo das máquinas de laboratório, com um foco específico em manutenção preventiva e monitoramento em tempo real. Fora do ambiente de trabalho, Alana busca equilíbrio entre vida pessoal e profissional, dedicando-se a hobbies como leitura de ficção científica, ioga e jogos de tabuleiro. Para facilitar seu trabalho, ela precisa de um sistema de monitoramento que forneça dados em tempo real e um dashboard intuitivo. Ela também enxerga oportunidades para integrar dados de IoT com outros setores, o que poderia ampliar seu conhecimento e contribuir com novas descobertas.
+
 <div align="center">
 <sub><a name="f"></a>Figura X- Persona 2 - Pablo</sub></br>
 <img src="../assets/persona_pablo_maia.png" width="70%" alt="Foto Persona Alana"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 <p>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A imagem acima apresenta Pablo Maia, um pesquisador de 37 anos, casado, brasileiro e com sólida formação em Engenharia Mineral. Pablo possui uma carreira consolidada no Instituto de Pesquisa e Tecnologia (IPT), onde demonstra comprometimento e experiência no setor mineral. Com um perfil mais reservado, ele mantém boas relações com os colegas, mas prefere trabalhar de forma independente. Seus objetivos incluem aprimorar a eficiência dos equipamentos do laboratório por meio de inovações tecnológicas e continuar crescendo profissionalmente, assumindo responsabilidades mais altas no IPT. Fora do trabalho, ele valoriza a tranquilidade da vida familiar e dedica seu tempo livre a caminhadas, ciclismo e leitura sobre ciência e tecnologia. Pablo busca ferramentas que facilitem e otimizem seu trabalho, além de oportunidades que sustentem seu desenvolvimento profissional. Ele também identifica o potencial de novas tecnologias para melhorar a eficiência de suas pesquisas e vê na integração com outras áreas uma chance de colaborar em projetos estratégicos.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Para um entender de forma mais profunda o comportamento, as necessidades, os pensamentos e os sentimentos da persona, foi desenvolvido um mapa de empatia. Esse mapa serve para desenvolvimento do projeto com o pensamento no lugar do usuário, permitindo que se compreenda melhor como ele enxerga o mundo, quais são suas dores, expectativas e motivações.</br>
 
@@ -402,7 +406,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 ### 3.2.2. Jornada do Usuário e Storyboard (sprint 2)	
 
-&nbsp;&nbsp;&nbsp;&nbsp;A Jornada do Usuário é uma ferramenta utilizada para compreender detalhadamente as interações e experiências dos usuários ao utilizar o sistema. Esse recurso mapeia as etapas percorridas, desde o primeiro contato até a conclusão de suas ações, destacando pensamentos e sentimentos ao longo do processo. Seu principal objetivo é compreender as necessidades e expectativas dos usuários, facilitando a identificação de áreas de melhoria e novas oportunidades.
+&nbsp;&nbsp;&nbsp;&nbsp;A Jornada do Usuário é uma ferramenta utilizada para compreender detalhadamente as interações e experiências dos usuários ao utilizar o sistema. Esse recurso mapeia as etapas percorridas, desde o primeiro contato até a conclusão de suas ações, destacando pensamentos e sentimentos ao longo do processo. Seu principal objetivo é compreender as necessidades e expectativas dos usuários, facilitando a identificação de áreas de melhoria e novas oportunidades. Foram utilizadas diversas ferramentas para a confecção da jornada do usuário, podemos destacar a discussão em grupo, kick-off com o parceiro e pesquisa em fontes externas.
 
 <div align="center">
 <sub>Figura X - Jornada do usuário - Persona 1 </sub><br>
@@ -423,17 +427,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 &nbsp;&nbsp;&nbsp;&nbsp;Um storyboard é uma sequência de ilustrações ou imagens organizadas em ordem cronológica que representa visualmente como o usuário interage com nosso produto. Originalmente usado na produção de filmes e animações, o storyboard agora é amplamente adotado no design de produtos, publicidade e desenvolvimento de software para planejar a experiência do usuário e ilustrar, quadro a quadro, o uso e a navegação pelo produto.
 
-&nbsp;&nbsp;&nbsp;&nbsp;No desenvolvimento do projeto, o storyboard é essencial para visualizarmos a jornada do usuário antes da implementação, facilitando a identificação de melhorias e ajustes no fluxo. Cada quadro ilustra uma interação, alinhando a visão entre a equipe e garantindo que todos compreendam o produto final. Ele permite validações rápidas e feedback antes do desenvolvimento, ajudando a resolver problemas antecipadamente e assegurando que a experiência do usuário esteja alinhada com os objetivos do projeto.
-
-&nbsp;&nbsp;&nbsp;&nbsp;Para construir os storyboards, seguimos uma metodologia colaborativa, começando com uma discussão em grupo baseada nas informações levantadas durante o kick-off. Nessa etapa inicial, todos os envolvidos — incluindo desenvolvedores, designers e stakeholders — contribuíram com suas perspectivas, assegurando uma visão ampla das necessidades do usuário e dos objetivos do projeto. Com base no material do kick-off, mapeamos as principais etapas da jornada do usuário e discutimos como cada uma deveria ser representada nos storyboards. 
-
-&nbsp;&nbsp;&nbsp;&nbsp;Esse processo incluiu a definição dos pontos de interação, as reações esperadas do usuário e os possíveis problemas de usabilidade. A partir daí, criamos esboços de cada quadro, representando as ações e os feedbacks visuais que o sistema deve oferecer. Esses esboços foram revisados em grupo para garantir que a sequência estivesse clara e em linha com as expectativas e necessidades identificadas.
-
-&nbsp;&nbsp;&nbsp;&nbsp;Um exemplo prático de como o storyboard ajuda no projeto seria imaginar o processo de monitoramento de uma máquina pelo usuário. No storyboard, criamos quadros que mostram o usuário acessando o painel, visualizando o status da máquina e recebendo alertas em caso de falhas.
-
-
-
-
+&nbsp;&nbsp;&nbsp;&nbsp;Cada quadro do storyboard captura um momento específico da jornada do usuário, destacando ações, reações e etapas importantes do fluxo de uso. Isso permite que a equipe visualize de forma clara o funcionamento do produto antes de sua implementação, identificando pontos de melhoria e garantindo um alinhamento entre todos os envolvidos no processo de criação e desenvolvimento.
 <div align="center">
 <sub><a name="f"></a>Figura X - Storyboard - Alana Martins</sub></br>
 <img src="../assets/storyboard_alana.png" width="70%" alt="Storyboard Alana"/></br>
@@ -446,9 +440,6 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 <p>
-
-&nbsp;&nbsp;&nbsp;&nbsp;Com esses quadros, podemos ver se as telas estão intuitivas e se as informações aparecem de forma clara no momento certo. Por exemplo, se notamos que o alerta de falha não é imediatamente visível, podemos ajustar o layout antes de começar a programar. Assim, o storyboard ajuda a prever problemas de usabilidade e garante que a experiência do usuário final seja eficiente e alinhada com os objetivos de monitoramento do projeto.
-
 &nbsp;&nbsp;&nbsp;&nbsp;Em resumo, o storyboard é uma ferramenta essencial para planejar e comunicar de forma clara e visual a jornada do usuário ou o fluxo de um processo. Ele facilita a colaboração entre equipes, permitindo que todos compreendam e visualizem o produto final antes de sua implementação. Utilizando o storyboard, é possível identificar e resolver problemas antecipadamente, garantindo que a experiência do usuário seja mais fluida e que o resultado final esteja alinhado com os objetivos do projeto.
 
 
