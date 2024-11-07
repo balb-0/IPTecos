@@ -406,7 +406,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 <div align="center">
 <sub>Figura X - Jornada do usuário - Persona 1 </sub><br>
-<img src="/assets/jornada_do_usuario_alana.jpg" width="80%" ><br>
+<img src="../assets/jornada_do_usuario_alana.jpg" width="70%" alt="Mapa Jornada Alana"><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
@@ -557,14 +557,17 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 &nbsp;&nbsp;&nbsp;&nbsp;A imagem do protótipo desenvolvido no simulador Wokwi está apresentada a seguir, ilustrando a disposição dos componentes e a arquitetura do sistema. O acesso ao protótipo no simulador Wokwi também pode ser realizado por meio [desse *link*](https://wokwi.com/projects/412588137928217601).
 
 <div align="center">
-<sub>Figura X - Protótipo sprint 1 desenvolvido no Wokwi </sub>
+<sub>Figura X - Protótipo sprint 1 desenvolvido no Wokwi </sub><br>
 <a href="https://wokwi.com/projects/412588137928217601" target="_blank">
-<img src="/assets/printWokwi_sprint1.png" alt="Protótipo desenvolvido no Wokwi" />
-</a>
+<img src="../assets/printWokwi_sprint1.png" alt="Protótipo desenvolvido no Wokwi" />
+</a><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
 &nbsp;&nbsp;&nbsp;&nbsp;A tabela a seguir apresenta uma descrição detalhada dos blocos funcionais do protótipo, especificando os componentes de entrada e saída, as condições de leitura e o comportamento esperado do sistema. O protótipo utiliza um sensor de temperatura DHT22 para monitorar as condições ambientais, LEDs para indicar estados do sistema e um botão de pressão para controle de liga/desliga. A interação entre esses componentes permite tanto a leitura precisa da temperatura quanto a sinalização de falhas, como a incapacidade de leitura, e condições críticas, como temperaturas elevadas.
+
+<div align="center">
+<sub>Tabela X - Blocos funcionais do protótipo da Sprint 1 </sub> <br>
 
 **#** | **Bloco** | **Componente de entrada** | **Leitura da entrada** | **Componente de saída** | **Leitura da saída** | **Descrição**
 |----------|----------|----------|----------|----------|----------|----------|
@@ -576,6 +579,10 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 |06| Botão liga/desliga | Botão de Pressão | leitura == LOW and ultimoEstado == HIGH | LED vermelho e monitor serial | Aceso e mensagem de alerta | Ao pressionar o botão com o sistema ligado, o LED acende, indicando que o sistema desligou, enquanto emite uma mensagem de alerta periodicamente
 |07| Medidor de distância | Sensor ultrassônico | duration != 0 | Monitor serial | Distância em cm | Ao medir a distância, imprime no monitor serial o valor da distância medida em cm  
 |08| Medidor de distância | Sensor ultrassônico | duration == 0 | Monitor serial | Mensagem de Alerta | Se a leitura falhar ou não detectar nada, exibe uma mensagem de erro
+
+<br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, o primeiro protótipo desenvolvido para o sistema de monitoramento IoT apresentou resultados promissores, validando as funcionalidades essenciais como a leitura de temperatura, o controle por botão e a sinalização de alertas por LEDs. A simulação realizada no Wokwi permitiu uma análise inicial da interação entre os componentes, facilitando a identificação de possíveis melhorias antes da implementação física. A partir disso, o próximo passo é o desenvolvimento do *hardware* físico.
