@@ -355,9 +355,25 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 <div align="center">
 <sub>Figura X - Bill of Material (BOM) </sub><br>
-<img src="../assets/tabela_bom.png" width="80%" ><br>
+<img src="../assets/bom_compressor.png" width="80%" ><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
+
+**Para o protótipo do compressor:**  
+&nbsp;&nbsp;&nbsp;&nbsp;A BOM do protótipo de compressor destaca o ESP32 como componente central, que oferece capacidade de conectividade e processamento para o projeto. O sensor térmico (DHT22) e o acelerômetro (WH-616) adicionam funcionalidades críticas para monitoramento e controle das variáveis de temperatura e aceleração, elementos importantes para o desenvolvimento de um compressor inteligente. Esses componentes formam a base para um sistema que pode monitorar em tempo real o desempenho do compressor, identificando possíveis falhas ou variações de funcionamento que necessitem de ajustes. O valor total estimado permite que a equipe tenha uma visão clara do investimento necessário para o protótipo, garantindo que o projeto permaneça dentro do orçamento.
+
+&nbsp;&nbsp;&nbsp;&nbsp;A lista de custos diversos é composta por componentes menores, como LEDs de diferentes cores e resistores, que são fundamentais para a construção de circuitos e indicadores visuais de status do dispositivo. Esses itens, mesmo que sejam de baixo custo, contribuem para a construção do protótipo, já que permitem verificar o estado de operação do compressor em diferentes condições.
+
+<div align="center">
+<sub>Figura X - Bill of Material (BOM) </sub><br>
+<img src="../assets/bom_prensa.png" width="80%" ><br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+**Para o protótipo da prensa:**  
+&nbsp;&nbsp;&nbsp;&nbsp;A BOM do protótipo de prensa também conta com o ESP32 como núcleo de controle, provendo capacidade de processamento e conectividade para a solução IoT. Além disso, o sensor ultrassônico (HC-SR04) é um elemento importante para esse tipo de protótipo, pois permite a medição precisa de distâncias, o que pode ser essencial para o monitoramento de deslocamentos ou do estado da prensa em operação. Esses componentes, juntos, formam a base para um protótipo eficiente e funcional, capaz de realizar o monitoramento automatizado da operação da prensa, contribuindo para a segurança e precisão do equipamento.
+
+&nbsp;&nbsp;&nbsp;&nbsp;A lista de custos diversos é composta por componentes menores, como LEDs de diferentes cores e resistores, que são fundamentais para a construção de circuitos e indicadores visuais de status do dispositivo. Esses itens, mesmo que sejam de baixo custo, contribuem para a construção do protótipo, já que permitem verificar o estado de operação do compressor em diferentes condições.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Por fim, a formulação da Bill of Material é uma etapa importante para projetos que envolvem a compra de produtos físicos para a montagem de um protótipo. Com uma lista específica, colaboradores e gestores têm acesso ao escopo completo e objetivo dos recursos necessários para a execução do projeto. Para esse projeto, a utilização da _BOM_, juntamente com informações extraídas de diversos sites de compra online, permitiu estimar um valor total de custos. Embora seja uma estimativa, esse valor fornece uma base confiável para o planejamento financeiro e para a tomada de decisões. Além disso, a _BOM_ traz dados importantes sobre a quantidade de componentes necessários por placa de circuito impresso (PCB). Essa informação é importante para garantir uma montagem eficiente, evitando erros ou gastos adicionais. Assim, a _Bill of Material_ facilita o planejamento e a organização, e serve como uma maneira prática para garantir a execução bem-sucedida do projeto.
 
