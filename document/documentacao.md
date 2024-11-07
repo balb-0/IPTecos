@@ -427,21 +427,48 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 &nbsp;&nbsp;&nbsp;&nbsp;Um storyboard é uma sequência de ilustrações ou imagens organizadas em ordem cronológica que representa visualmente como o usuário interage com nosso produto. Originalmente usado na produção de filmes e animações, o storyboard agora é amplamente adotado no design de produtos, publicidade e desenvolvimento de software para planejar a experiência do usuário e ilustrar, quadro a quadro, o uso e a navegação pelo produto.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Cada quadro do storyboard captura um momento específico da jornada do usuário, destacando ações, reações e etapas importantes do fluxo de uso. Isso permite que a equipe visualize de forma clara o funcionamento do produto antes de sua implementação, identificando pontos de melhoria e garantindo um alinhamento entre todos os envolvidos no processo de criação e desenvolvimento.
+&nbsp;&nbsp;&nbsp;&nbsp;No desenvolvimento do projeto, o storyboard é importante para visualizarmos a jornada do usuário antes da implementação, facilitando a identificação de melhorias e ajustes no fluxo. Cada quadro ilustra uma interação, alinhando a visão entre a equipe e garantindo que todos compreendam o produto final. Ele permite validações rápidas e feedback antes do desenvolvimento, ajudando a resolver problemas antecipadamente e assegurando que a experiência do usuário esteja alinhada com os objetivos do projeto.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Para construir os storyboards, seguimos uma metodologia colaborativa, começando com uma discussão em grupo baseada nas informações levantadas durante o kick-off. Nessa etapa inicial, todos os envolvidos — incluindo desenvolvedores, designers e stakeholders — contribuíram com suas perspectivas, assegurando uma visão ampla das necessidades do usuário e dos objetivos do projeto. Com base no material do kick-off, mapeamos as principais etapas da jornada do usuário e discutimos como cada uma deveria ser representada nos storyboards. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;Esse processo incluiu a definição dos pontos de interação, as reações esperadas do usuário e os possíveis problemas de usabilidade. A partir daí, criamos esboços de cada quadro, representando as ações e os feedbacks visuais que o sistema deve oferecer. Esses esboços foram revisados em grupo para garantir que a sequência estivesse clara e em linha com as expectativas e necessidades identificadas.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Um exemplo prático de como o storyboard ajuda no projeto seria imaginar o processo de monitoramento de uma máquina pelo usuário. No storyboard, criamos quadros que mostram o usuário acessando o painel, visualizando o status da máquina e recebendo alertas em caso de falhas.
+
+
 <div align="center">
 <sub><a name="f"></a>Figura X - Storyboard - Alana Martins</sub></br>
 <img src="../assets/storyboard_alana.png" width="70%" alt="Storyboard Alana"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 <p>
+
+&nbsp;&nbsp;&nbsp;&nbsp; O storyboard 1 demonstra como a Alana interage com o sistema IoT desenvolvido para o compresor de ar do IPT.
+- **1.** &nbsp;Alana Martirns recebe um alerta sobre o compressor de ar, identificando a necessidade da troca de óleo.
+- **2.** &nbsp; Alana avisa a equipe de manutenção sobre a necessidade de trocar o óleo do compressor.
+- **3.**&nbsp; A equipe de manutenção chega até o compressor para realizar a troca.
+- **4.**&nbsp; O compressor tem o óleo trocado e volta a pleno funcionamento.
+- **5.**&nbsp; O responsável pela manutenção realiza uma atualização no sistema.
+- **6.**&nbsp; Alana volta ao seu trabalho.
+
 <div align="center">
 <sub><a name="f"></a>Figura X - Storyboard - Pablo Maia</sub></br>
 <img src="../assets/storyboard_pablo.png" width="70%" alt="Storyboard Pablo"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 <p>
-&nbsp;&nbsp;&nbsp;&nbsp;Em resumo, o storyboard é uma ferramenta essencial para planejar e comunicar de forma clara e visual a jornada do usuário ou o fluxo de um processo. Ele facilita a colaboração entre equipes, permitindo que todos compreendam e visualizem o produto final antes de sua implementação. Utilizando o storyboard, é possível identificar e resolver problemas antecipadamente, garantindo que a experiência do usuário seja mais fluida e que o resultado final esteja alinhado com os objetivos do projeto.
 
+&nbsp;&nbsp;&nbsp;&nbsp; O storyboard 2 demonstra como Pablo interage com o sistema IoT desenvolvido para a prensa do IPT.
+- **1.**&nbsp; Pablo Maia está em seu ambiente de trabalho realizando seus afazeres. 
+- **2.**&nbsp; Pablo recebe um alerta relacionado a situação da prensa.
+- **3.**&nbsp; Ele vai checar a prensa para averiguar a situação e percebe que a prensa precisa de manutenção.
+- **4.**&nbsp; Pablo liga para a equipe de manutenção e comunica sobre a situação da prensa.
+- **5.**&nbsp; A equipe de manutenção chega e realiza os reparos necessários para o funcionamento da prensa.
+- **6.**&nbsp; A prensa volta ao seu funcionamento pleno e Pablo volta ao seu trabalho.
+</p>
+&nbsp;&nbsp;&nbsp;&nbsp;Com esses quadros, podemos ver se as telas estão intuitivas e se as informações aparecem de forma clara no momento certo. Por exemplo, se notamos que o alerta de falha não é imediatamente visível, podemos ajustar o layout antes de começar a programar. Assim, o storyboard ajuda a prever problemas de usabilidade e garante que a experiência do usuário final seja eficiente e alinhada com os objetivos de monitoramento do projeto.</p>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Em resumo, o storyboard é uma ferramenta essencial para planejar e comunicar de forma visual a jornada do usuário e o fluxo de um processo. Ele possibilita um melhor entendimento do uso tanto do IoT desenvolvido para o compressor de ar quanto para o desenvolvido para a prensa, facilitando o entendimento da jornada do usuário.Logo, ao utilizar o storyboard, é possível identificar e resolver problemas antecipadamente, garantindo que a experiência do usuário seja mais fluida e que o resultado final esteja alinhado com os objetivos do projeto.
 
 
 ## 3.3. Solução Técnica	
