@@ -354,7 +354,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 &nbsp;&nbsp;&nbsp;&nbsp;O Bill of material (_BOM_) é um processo utilizado por empresas para estimar o valor do desenvolvimento de um produto. Isso auxilia a empresa a garantir uma previsibilidade de custos de produção, os possíveis fornecedores e como gerir os gastos da produção sem que ultrapassem, de forma prejudicial, os valores estimados. A seguir, está listado o _BOM_ inicial do projeto, tendo em vista cada o valor unitário. Assim, a figura evicendia todos os materiais necessários para desenvolver o protótipo da solução IoT para o IPT.
 
 <div align="center">
-<sub>Figura X - Bill of Material (BOM) </sub><br>
+<sub>Figura X - Bill of Material - Compressor (BOM) </sub><br>
 <img src="../assets/bom_compressor.png" width="80%" ><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -365,7 +365,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 &nbsp;&nbsp;&nbsp;&nbsp;A lista de custos diversos é composta por componentes menores, como LEDs de diferentes cores e resistores, que são fundamentais para a construção de circuitos e indicadores visuais de status do dispositivo. Esses itens, mesmo que sejam de baixo custo, contribuem para a construção do protótipo, já que permitem verificar o estado de operação do compressor em diferentes condições.
 
 <div align="center">
-<sub>Figura X - Bill of Material (BOM) </sub><br>
+<sub>Figura X - Bill of Material - Prensa (BOM) </sub><br>
 <img src="../assets/bom_prensa.png" width="80%" ><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
