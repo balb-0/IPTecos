@@ -404,11 +404,35 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 &nbsp;&nbsp;&nbsp;&nbsp;A Jornada do Usuário é uma ferramenta utilizada para compreender detalhadamente as interações e experiências dos usuários ao utilizar o sistema. Esse recurso mapeia as etapas percorridas, desde o primeiro contato até a conclusão de suas ações, destacando pensamentos e sentimentos ao longo do processo. Seu principal objetivo é compreender as necessidades e expectativas dos usuários, facilitando a identificação de áreas de melhoria e novas oportunidades. Foram utilizadas diversas ferramentas para a confecção da jornada do usuário, podemos destacar a discussão em grupo, kick-off com o parceiro e pesquisa em fontes externas.
 
+&nbsp;&nbsp;&nbsp;&nbsp;Alana Martins é uma pesquisadora do IPT, responsável por monitorar o funcionamento de um compressor, garantindo que ele opere de maneira contínua e sem falhas. Ela precisa verificar regularmente o desempenho do equipamento e quando necessário, agendar revisões preventivas. Alana espera contar com um sistema que permita o monitoramento constante do compressor, tornando o processo mais ágil e confiável, e reduzindo as chances de falhas inesperadas. Seu objetivo é ter uma solução eficiente que ofereça informações em tempo real, permita ajustes rápidos e facilite a manutenção preventiva.
+
 <div align="center">
 <sub>Figura X - Jornada do usuário - Persona 1 </sub><br>
 <img src="../assets/jornada_do_usuario_alana.jpg" width="70%" alt="Mapa Jornada Alana"><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Fases da Jornada e Linha de Sentimentos:
+**Fase 1 - Checagem do Monitoramento:**
+&nbsp;&nbsp;&nbsp;&nbsp;Alana começa a jornada em um estado positivo, sentindo-se confiante ao verificar se o sistema está enviando dados em tempo real, com sensores ativos e alertas ajustados. Neste momento, sua satisfação está elevada, pois ela sente que o sistema está funcionando corretamente.
+
+**Fase 2 - Acesso ao Dashboard:**
+&nbsp;&nbsp;&nbsp;&nbsp;Ao acessar o sistema de monitoramento para checar o desempenho do compressor e verificar alertas, Alana permanece em um estado emocional estável e positivo. Ela tem controle sobre o processo e encontra-se tranquila, o que representa um leve pico de confiança na linha de sentimentos.
+
+**Fase 3 - Reconhecimento de Mau Funcionamento:**
+&nbsp;&nbsp;&nbsp;&nbsp;Neste ponto, Alana identifica uma anomalia e precisa investigar a causa. Esse momento gera um vale na linha de sentimentos, indicando uma queda em sua satisfação. Ela sente preocupação, pois o possível problema exige atenção imediata para evitar falhas maiores, o que causa um pico de frustração.
+
+**Fase 4 - Verificar a Necessidade de Serviço:**
+&nbsp;&nbsp;&nbsp;&nbsp;Alana toma medidas para avaliar a necessidade de manutenção e ajustar o sistema. Esse processo a deixa um pouco mais aliviada, e a linha de sentimentos começa a subir novamente, refletindo uma redução na frustração, embora ainda permaneça cautelosa. Ela percebe que o problema está sob controle e pode ser resolvido com uma manutenção adequada.
+
+**Fase 5 - Agendamento da Revisão do Compressor:**
+&nbsp;&nbsp;&nbsp;&nbsp;Alana conclui o processo com a cotação da revisão, assegurando a preparação do equipamento para o próximo ciclo de operação. Aqui, a linha de sentimentos atinge um pico positivo, pois Alana se sente satisfeita e realizada, tendo cumprido sua responsabilidade de garantir o bom funcionamento do compressor.
+
+**Oportunidades:**
+&nbsp;&nbsp;&nbsp;&nbsp;Implementar um sistema de predição de falhas baseado em IA para alertar sobre possíveis problemas antes que ocorram e melhorar a interface do usuário, facilitando o acompanhamento de Alana.
+
+**Responsabilidades:**
+&nbsp;&nbsp;&nbsp;&nbsp;Alana precisa garantir que o IPT e seus equipamentos estejam em pleno funcionamento. O compressor da área de pesquisa precisa de manutenções regulares para evitar que a falta de revisões afete as operações e cause problemas técnicos.
 
 <div align="center">
 <sub><a name="f"></a>Figura X - Mapa de jornada - Pablo</sub></br>
