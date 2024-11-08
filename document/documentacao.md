@@ -434,12 +434,37 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 **Responsabilidades:**
 &nbsp;&nbsp;&nbsp;&nbsp;Alana precisa garantir que o IPT e seus equipamentos estejam em pleno funcionamento. O compressor da área de pesquisa precisa de manutenções regulares para evitar que a falta de revisões afete as operações e cause problemas técnicos.
 
+&nbsp;&nbsp;&nbsp;&nbsp;Pablo Maia é um profissional que precisa monitorar o estado das máquinas no laboratório para garantir que estejam operando corretamente. Ele deseja um sistema que permita acessar rapidamente informações sobre o funcionamento das máquinas, identificando indicadores e recebendo alertas de manutenção. Pablo espera que o sistema seja fácil de usar e intuitivo, permitindo que ele compreenda o estado de cada máquina com agilidade e receba notificações sempre que houver necessidade de manutenção. Sua prioridade é uma solução eficiente que o ajude a agir rapidamente para evitar problemas maiores e garanta a operação contínua das máquinas.
+
 <div align="center">
 <sub><a name="f"></a>Figura X - Mapa de jornada - Pablo</sub></br>
 <img src="..\assets\mapa_jornada_pablo.jpg" width="70%" alt="Mapa Jornada Pablo"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 <p>
+
+Fases da Jornada e Linha de Sentimentos:
+**Fase 1 - Exploração do Sistema:**
+&nbsp;&nbsp;&nbsp;&nbsp;Pablo acessa o sistema pela primeira vez, registra-se, faz login e explora a interface para entender as funcionalidades básicas. Neste momento, ele espera que o sistema seja fácil de usar e que não tome muito de seu tempo. Sentimento: A linha de sentimentos começa em um estado neutro e levemente positivo, pois ele está confiante, mas curioso sobre o funcionamento do sistema.
+
+**Fase 2 - Visualização dos Status das Máquinas:**
+&nbsp;&nbsp;&nbsp;&nbsp;Pablo acessa o painel de status, identificando os indicadores de funcionamento das máquinas. Ele explora informações específicas, como temperatura e tempo de uso. Sua expectativa é que esses indicadores o alertem sobre possíveis problemas. Sentimento: A linha de sentimentos mostra um leve pico positivo, já que Pablo sente segurança ao visualizar dados detalhados e sente que o sistema atende sua necessidade de monitoramento.
+
+**Fase 3 - Identificação de Problemas:**
+&nbsp;&nbsp;&nbsp;&nbsp;Pablo nota alguns alertas indicando a necessidade de manutenção em certas máquinas. Ele verifica os detalhes sobre as condições e o tipo de manutenção necessário. Esse momento é crítico, pois ele precisa confiar que os alertas são precisos. Sentimento: A linha de sentimentos apresenta um vale de preocupação, refletindo uma leve frustração e cautela, mas ao mesmo tempo um alívio ao perceber que o sistema está cumprindo sua função de alertá-lo para evitar problemas maiores.
+
+**Fase 4 - Planejamento e Ação:**
+&nbsp;&nbsp;&nbsp;&nbsp;Pablo comunica-se com a equipe de manutenção e desliga a máquina para que a manutenção possa ser realizada. Ele sente que está agindo de forma proativa com o suporte do sistema. Sentimento: A linha de sentimentos volta a subir, pois ele sente uma combinação de alívio e realização ao solucionar o problema antes que ele se agrave.
+
+**Fase 5 - Revisão Contínua:**
+Pablo revisa o sistema periodicamente para verificar a situação das máquinas, e também fornece feedback sobre a facilidade de uso do sistema, sugerindo melhorias. Ele se sente cada vez mais familiarizado com o sistema. Sentimento: A linha de sentimentos atinge um pico de satisfação, pois ele sente que o sistema se tornou uma ferramenta confiável e que ele agora está totalmente adaptado a ela.
+
+**Oportunidades:**
+&nbsp;&nbsp;&nbsp;&nbsp;Uma oportunidade identificada é levar a aplicação para dispositivos móveis, permitindo que os usuários recebam notificações sobre o estado das máquinas diretamente no celular, facilitando a mobilidade e o acompanhamento remoto.
+
+**Responsabilidades:**
+- Equipe de Desenvolvimento: Criar uma interface intuitiva com indicadores visuais claros do estado das máquinas.
+- Equipe de Manutenção: Atualizar regularmente os dados das máquinas e reagir aos alertas programados para garantir o bom funcionamento.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Logo, ao utilizar os mapas de jornada acima, podemos desenvolver de uma visão mais aprofundada das necessidades e expectativas dos usuários em cada fase de interação com o sistema de IoT. Esses mapas fornecem uma estrutura que orienta o *design* e a funcionalidade da plataforma, permitindo o desenvolvimento de interfaces intuitivas, alertas proativos e uma melhor interface para fácil navegação. Além disso, os *insights* obtidos com a jornada possibilitam identificar e corrigir potenciais erros, dessa maneira otimizado e melhorando significativamente o projeto. Podemos utilizar os mapas de jornada do usuário como guias para a criação de tasks que atendam diretamente às necessidades e expectativas dos usuários em cada etapa de interação com o sistema. Por exemplo, uma etapa inicial da jornada pode indicar a necessidade de simplificar o processo de cadastro, orientando a criação de uma task focada na clareza das instruções e na facilidade de uso. Cada etapa da jornada é associada a um objetivo específico, facilitando a priorização das atividades e a identificação de pontos de melhoria. Dividir as tasks em partes menores permite um desenvolvimento mais direcionado, garantindo que o sistema reflita com precisão a experiência e os objetivos dos usuários.
 
