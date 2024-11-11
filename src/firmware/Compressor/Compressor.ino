@@ -14,7 +14,7 @@ private:
   bool _trocouUmaVez = false;
   uint _tempoDaTrocaDeOleo = 10000;
   uint _tempoUsoOleo;
-  int sdaPin, sclPin;
+  uint8_t sdaPin, sclPin;
   unsigned long _lastVibrationTime = 0;
   float lastX = 0, lastY = 0, lastZ = 0;
   bool _compressorLigado = false;
@@ -40,7 +40,7 @@ private:
     }
   }
 public:
-  SensorVibr(int sdaPin, int sclPin)
+  SensorVibr(uint8_t sdaPin, uint8_t sclPin)
     : sdaPin(sdaPin), sclPin(sclPin) {
 
     pinMode(34, INPUT);   //BOTAO OLEO
@@ -53,7 +53,7 @@ public:
   }
 
   // Configura o sensor com range de captação e filtro de ruído
-  void configurarSensor(int rangeG, uint8_t filtro) {
+  void configurarSensor(uint8_t rangeG, uint8_t filtro) {
     Wire.beginTransmission(MMA8452_ADDRESS);
     Wire.write(REG_CTRL_REG1);
     Wire.write(0x01);  // Ativa o sensor em modo normal
