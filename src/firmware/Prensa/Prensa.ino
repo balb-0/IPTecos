@@ -93,9 +93,9 @@ class PrensaMaquina {
 private:
   // Instância do sensor de distância
   SensorDistancia sensor_distancia;
-  Botao botaoOleo;
+  Botao botaoLubrificante;
   // Definindo as variáveis da prensa
-  uint _tempoDaTrocaDeOleo;
+  uint _tempoDaTrocaDeLubrificante;
   uint8_t _atualDist;
   uint8_t _ultimaDist;
   bool _contagem2SegAtiva;
@@ -114,7 +114,7 @@ private:
 public:
   // Construtor da classe
   PrensaMaquina(int pinEcho, int pinTrig, int numPin, int pinLedAlerta)
-    : sensor_distancia(pinEcho, pinTrig), botaoOleo(numPin) {
+    : sensor_distancia(pinEcho, pinTrig), botaoLubrificante(numPin) {
     // Definindo o valor das variáveis internas
     _ultimaDist = sensor_distancia.medirDistancia();
     _contagem2SegAtiva = false;
@@ -122,7 +122,7 @@ public:
     _maquinaDesligada = true;
     _tempoTotalLigada = 0;
     _inicioLigada = 0;
-    _tempoDaTrocaDeOleo = 30000;
+    _tempoDaTrocaDeLubrificante = 30000;
     _lubrificouUmaVez = false;
     _pinLedAlerta = pinLedAlerta;
     pinMode(_pinLedAlerta, OUTPUT);
@@ -194,7 +194,7 @@ public:
     }
 
     // condição que verifica se o lubrificante bateu o tempo de uso
-    if (_tempoUsoLubrificante >= _tempoDaTrocaDeOleo) {
+    if (_tempoUsoLubrificante >= _tempoDaTrocaDeLubrificante) {
       Serial.print("O tempo de Uso do Lubrificante acabou.");
       Serial.print("Lubrifique a prensa agora! \n");
       digitalWrite(_pinLedAlerta, HIGH);
@@ -225,8 +225,8 @@ void loop() {
   static unsigned long intervaloUltimaMedida = 0;
   unsigned long intervaloMedida = 1000;
 
-  // chama o método para verificar a troca de oleo
-  prensa.trocaDeOleo();
+  // chama o método para verificar a troca de lubrificante
+  prensa.lubrificaPrensa();
 
   // condição para contagem
   if (millis() - intervaloUltimaMedida >= intervaloMedida) {
