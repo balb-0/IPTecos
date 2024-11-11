@@ -9,11 +9,41 @@
 #define REG_OUT_X_MSB 0x01
 
 class SensorVibr {
+private:
+  uint _ultimaTroca;
+  bool _trocouUmaVez = false;
+  uint _tempoDaTrocaDeOleo = 10000;
+  uint _tempoUsoOleo;
+  int sdaPin, sclPin;
+  unsigned long _lastVibrationTime = 0;
+  float lastX = 0, lastY = 0, lastZ = 0;
+  bool _compressorLigado = false;
+  unsigned long _tempoInicioLigado = 0;
+  unsigned long _tempoTotalLigado = 0;
+
+  // Função para ler o valor dos eixos X, Y e Z
+  void lerAcelerometro(float &x, float &y, float &z) {
+    Wire.beginTransmission(MMA8452_ADDRESS);
+    Wire.write(REG_OUT_X_MSB);  // Registrador inicial para leitura dos dados XYZ
+    Wire.endTransmission(false);
+    Wire.requestFrom(MMA8452_ADDRESS, 6);  // Lê 6 bytes (X, Y, Z)
+
+    if (Wire.available() == 6) {
+      int16_t xRaw = (Wire.read() << 8) | Wire.read();
+      int16_t yRaw = (Wire.read() << 8) | Wire.read();
+      int16_t zRaw = (Wire.read() << 8) | Wire.read();
+
+      // Conversão para valores em 'g'
+      x = (float)xRaw / 4096;
+      y = (float)yRaw / 4096;
+      z = (float)zRaw / 4096;
+    }
+  }
 public:
   SensorVibr(int sdaPin, int sclPin)
     : sdaPin(sdaPin), sclPin(sclPin) {
 
-    pinMode(34, INPUT);   //LED AMARELO OLEO
+    pinMode(34, INPUT);   //BOTAO OLEO
     pinMode(14, OUTPUT);  //LED AMARELO OLEO
   }
 
@@ -55,11 +85,11 @@ public:
     lastZ = (lastZ * 0.9) + (z * 0.1);
 
     // Se a diferença ultrapassar o threshold, considera vibração
-    if ((diffX > threshold || diffY > threshold || diffZ > threshold) && (millis() - lastVibrationTime > debounceTime)) {
-      lastVibrationTime = millis();
-      if (!compressorLigado) {
-        compressorLigado = true;
-        tempoInicioLigado = millis();
+    if ((diffX > threshold || diffY > threshold || diffZ > threshold) && (millis() - _lastVibrationTime > debounceTime)) {
+      _lastVibrationTime = millis();
+      if (!_compressorLigado) {
+        _compressorLigado = true;
+        _tempoInicioLigado = millis();
       }
       Serial.println("Compressor Ligado");
       Serial.print("X: ");
@@ -69,13 +99,13 @@ public:
       Serial.print(y, 4);
       Serial.print(" g, ");
       Serial.print("Z: ");
-      Serial.println(z, 4);
+      Serial.print(z, 4);
       Serial.print(" g");
       return true;
-    } else if (compressorLigado && (millis() - lastVibrationTime > debounceTime)) {
+    } else if (_compressorLigado && (millis() - _lastVibrationTime > debounceTime)) {
       // Considera que o compressor desligou
-      compressorLigado = false;
-      tempoTotalLigado += millis() - tempoInicioLigado;
+      _compressorLigado = false;
+      _tempoTotalLigado += millis() - _tempoInicioLigado;
       Serial.println("Compressor Desligado");
     }
     return false;
@@ -83,66 +113,42 @@ public:
 
   // Método para retornar o tempo total em que o compressor ficou ligado
   unsigned long tempoLigado() {
-    if (compressorLigado) {
+    if (_compressorLigado) {
       // Inclui o tempo desde o último início
-      return tempoTotalLigado + (millis() - tempoInicioLigado);
+      return _tempoTotalLigado + (millis() - _tempoInicioLigado);
     } else {
-      return tempoTotalLigado;
+      return _tempoTotalLigado;
     }
   }
 
   void trocaDeOleo() {
     unsigned long tempoAtual = millis();
 
-    if (compressorLigado) {
-      tempoUsoOleo = tempoTotalLigado + (tempoAtual - tempoInicioLigado) - _ultimaTroca;
+    if (_compressorLigado) {
+      _tempoUsoOleo = _tempoTotalLigado + (tempoAtual - _tempoInicioLigado) - _ultimaTroca;
     } else {
-      tempoUsoOleo = tempoTotalLigado - _ultimaTroca;
+      _tempoUsoOleo = _tempoTotalLigado - _ultimaTroca;
     }
 
     if (digitalRead(34) == HIGH) {
-      Serial.print("Botão de troca de óleo acionado\n");
-      _trocouUmaVez = true;             // Marca que uma troca foi realizada
-      _ultimaTroca = tempoTotalLigado;  // Atualiza o tempo da última troca
+      _trocouUmaVez = true;              // Marca que uma troca foi realizada
+      _ultimaTroca = _tempoTotalLigado;  // Atualiza o tempo da última troca
     }
 
-    if (tempoUsoOleo >= _tempoDaTrocaDeOleo) {
-      Serial.println("Alerta: Tempo para troca de óleo atingido!");
+    if (_tempoUsoOleo >= _tempoDaTrocaDeOleo) {
+
+      Serial.print("Alerta: Tempo para troca de óleo atingido! \n");
+      Serial.print("Troque o óleo do compressor agora! \n");
+      erial.print("O tempo de Uso do óleo já ultrapassou em: ");
+      Serial.print((_tempoUsoOleo / 1000) - 30000);
+      Serial.print(" segundos");
+
       digitalWrite(14, HIGH);  // Liga o LED de alerta de troca de óleo
     } else {
       digitalWrite(14, LOW);  // Desliga o LED se ainda não atingiu o tempo
-    }
-  }
-
-
-private:
-  uint _ultimaTroca;
-  bool _trocouUmaVez = false;
-  uint _tempoDaTrocaDeOleo = 10000;
-  uint tempoUsoOleo;
-  int sdaPin, sclPin;
-  unsigned long lastVibrationTime = 0;
-  float lastX = 0, lastY = 0, lastZ = 0;
-  bool compressorLigado = false;
-  unsigned long tempoInicioLigado = 0;
-  unsigned long tempoTotalLigado = 0;
-
-  // Função para ler o valor dos eixos X, Y e Z
-  void lerAcelerometro(float &x, float &y, float &z) {
-    Wire.beginTransmission(MMA8452_ADDRESS);
-    Wire.write(REG_OUT_X_MSB);  // Registrador inicial para leitura dos dados XYZ
-    Wire.endTransmission(false);
-    Wire.requestFrom(MMA8452_ADDRESS, 6);  // Lê 6 bytes (X, Y, Z)
-
-    if (Wire.available() == 6) {
-      int16_t xRaw = (Wire.read() << 8) | Wire.read();
-      int16_t yRaw = (Wire.read() << 8) | Wire.read();
-      int16_t zRaw = (Wire.read() << 8) | Wire.read();
-
-      // Conversão para valores em 'g'
-      x = (float)xRaw / 4096;
-      y = (float)yRaw / 4096;
-      z = (float)zRaw / 4096;
+      Serial.print("Tempo atual de uso do óleo:");
+      Serial.print(_tempoUsoOleo / 1000);
+      Serial.print(" segundos");
     }
   }
 };
@@ -186,15 +192,14 @@ public:
   }
 
   // Método para medir a temperatura e imprimir ela
-  bool alertarCrise() {
+  void alertarCrise() {
     float t = medirTemp();
 
     if (t >= 50) {
       digitalWrite(25, HIGH);
-      return true;
+      Serial.println("Máquina hiperaquecendo");
     } else {
       digitalWrite(25, LOW);
-      return false;
     }
   }
 };
@@ -203,9 +208,9 @@ SensorVibr sensorVibr(21, 22);
 SensorTemp sensorTemp;
 
 void setup() {
-  Serial.begin(115200);  // Inicializa a comunicação serial
-  pinMode(27, OUTPUT);   //LED VERDE
-  pinMode(26, OUTPUT);   //LED VERMELHO
+  Serial.begin(9600);   // Inicializa a comunicação serial
+  pinMode(27, OUTPUT);  //LED VERDE
+  pinMode(26, OUTPUT);  //LED VERMELHO
   sensorVibr.iniciar();
   sensorTemp.iniciar();
 }
@@ -215,16 +220,10 @@ void loop() {
   const unsigned long readInterval = 1000;
   unsigned long currentMilliss = millis();
   sensorVibr.trocaDeOleo();
-
-
+  sensorTemp.alertarCrise();
 
   if (currentMilliss - lastReadTime >= readInterval) {
     lastReadTime = currentMilliss;
-
-    bool criseTemp = sensorTemp.alertarCrise();
-    if (criseTemp) {
-      Serial.println("Máquina hiperaquecendo");
-    }
 
     if (sensorVibr.estaVibrando(0.7, 500)) {
       // Compressor está ligado, dados foram exibidos
@@ -232,7 +231,7 @@ void loop() {
     } else {
       digitalWrite(27, LOW);
     }
-
+    
     Serial.print("Tempo total do compressor ligado (s): ");
     Serial.println(sensorVibr.tempoLigado() / 1000);
   }
