@@ -31,9 +31,9 @@ public:
     // altera o estado do botão
     _estadoAtual = !_estadoAtual;
     if (_estadoAtual) {
-      Serial.println(F("Ligando Máquina"));
+      Serial.println(F("Ligando Máquina\n"));
     } else {
-      Serial.println(F("Desligando Máquina"));
+      Serial.println(F("Desligando Máquina\n"));
     }
   }
 
@@ -72,7 +72,7 @@ public:
   };
 
   // método para medir distancia
-  int medirDistancia() {
+  uint8_t medirDistancia() {
     // comandos para medir a distância a partir de um sonar
     digitalWrite(_pinTrig, LOW);
     delayMicroseconds(2);
@@ -173,16 +173,16 @@ public:
       _tempoTotalLigada += millis() - _inicioLigada;
       _inicioLigada = millis();  // Atualiza o início
     }
-    Serial.print("Tempo total ligada: ");
-    Serial.print(_tempoTotalLigada / 1000);  // Tempo em segundos
-    Serial.println(" segundos");
+    // Serial.print("Tempo total ligada: ");
+    // Serial.print(_tempoTotalLigada / 1000);  // Tempo em segundos
+    // Serial.println(" segundos \n");
   }
 
   // método para reiniciar a variavel da lubrificação da prensa
   void lubrificaPrensa() {
     // verifica o estado do botão
-    if (botaoPrensa.estado_botao() == HIGH) {
-      _lubrificouUmaVez = true;              // altera a variavel auxiliar da conta
+    if (botaoLubrificante.estado_botao() == HIGH) {
+      _lubrificouUmaVez = true;          // altera a variavel auxiliar da conta
       _ultimaTroca = _tempoTotalLigada;  // configura a variavel auxiliar da conta
     }
 
@@ -195,17 +195,26 @@ public:
 
     // condição que verifica se o lubrificante bateu o tempo de uso
     if (_tempoUsoLubrificante >= _tempoDaTrocaDeLubrificante) {
-      Serial.print("O tempo de Uso do Lubrificante acabou.");
-      Serial.print("Lubrifique a prensa agora! \n");
+      static unsigned long ultimaMedida = 0;
       digitalWrite(_pinLedAlerta, HIGH);
-      Serial.print("O tempo de Uso do lubrificante já ultrapassou em: ");
-      Serial.print((_tempoUsoLubrificante / 1000) - 30000);
-      Serial.print(" segundos");
+      
+      if (millis() - ultimaMedida >= 2000) {
+        Serial.print("Lubrifique a prensa agora! \n");
+        Serial.print("O tempo de Uso do lubrificante já ultrapassou em: ");
+        Serial.print((_tempoUsoLubrificante / 1000) - 30);
+        Serial.print(" segundos \n");
+      }
+
+
     } else {
+      static unsigned long ultimaMedida = 0;
       digitalWrite(_pinLedAlerta, LOW);
-      Serial.print("Tempo atual de uso do lubrificante:");
-      Serial.print(_tempoUsoLubrificante / 1000);
-      Serial.print(" segundos");
+      if (millis() - ultimaMedida >= 2000) {
+        ultimaMedida = millis();
+        Serial.print("Tempo atual de uso do lubrificante: ");
+        Serial.print(_tempoUsoLubrificante / 1000);
+        Serial.print(" segundos \n");
+      }
     }
   }
 };
@@ -235,7 +244,7 @@ void loop() {
 
     //condição para verificar se a máquina está ligada
     if (prensa.estadoMaquina()) {
-      Serial.print("Estado da Máquina: Ligada \n ");
+      Serial.print("Estado da Máquina: Ligada\n");
       Serial.print("A distância da prensa é: ");
       Serial.print(distancia);
       Serial.print("cm \n");
@@ -243,7 +252,7 @@ void loop() {
       digitalWrite(26, LOW);
       prensa.tempoLigada();
     } else {
-      Serial.print("Estado da Máquina: desligada \n ");
+      Serial.print("Estado da Máquina: desligada\n");
       Serial.print("A distância da prensa é: ");
       Serial.print(distancia);
       Serial.print("cm \n");
