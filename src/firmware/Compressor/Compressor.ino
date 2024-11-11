@@ -100,7 +100,7 @@ public:
       Serial.print(" g, ");
       Serial.print("Z: ");
       Serial.print(z, 4);
-      Serial.print(" g");
+      Serial.print(" g\n");
       return true;
     } else if (_compressorLigado && (millis() - _lastVibrationTime > debounceTime)) {
       // Considera que o compressor desligou
@@ -139,16 +139,20 @@ public:
 
       Serial.print("Alerta: Tempo para troca de óleo atingido! \n");
       Serial.print("Troque o óleo do compressor agora! \n");
-      erial.print("O tempo de Uso do óleo já ultrapassou em: ");
-      Serial.print((_tempoUsoOleo / 1000) - 30000);
-      Serial.print(" segundos");
+      Serial.print("O tempo de Uso do óleo já ultrapassou em: ");
+      Serial.print((_tempoUsoOleo / 1000));
+      Serial.print(" segundos\n");
 
       digitalWrite(14, HIGH);  // Liga o LED de alerta de troca de óleo
     } else {
       digitalWrite(14, LOW);  // Desliga o LED se ainda não atingiu o tempo
-      Serial.print("Tempo atual de uso do óleo:");
-      Serial.print(_tempoUsoOleo / 1000);
-      Serial.print(" segundos");
+      static unsigned long ultimaMedida = 0;
+      if (millis() - ultimaMedida >= 2000) {
+        ultimaMedida = millis();
+        Serial.print("Tempo atual de uso do óleo: ");
+        Serial.print(_tempoUsoOleo / 1000);
+        Serial.print(" segundos\n");
+      }
     }
   }
 };
@@ -171,9 +175,13 @@ private:
       if (isnan(t)) {
         Serial.println(F("Falha ao ler sensor BME280"));
       } else {
-        Serial.print(F("Temperatura: "));
-        Serial.print(t);
-        Serial.print(F("°C \n"));
+        static unsigned long ultimaMedida = 0;
+        if (millis() - ultimaMedida >= 2000) {
+          ultimaMedida = millis();
+          Serial.print(F("Temperatura: "));
+          Serial.print(t);
+          Serial.print(F("°C \n"));
+        }
       }
       return t;
     }
@@ -231,8 +239,9 @@ void loop() {
     } else {
       digitalWrite(27, LOW);
     }
-    
-    Serial.print("Tempo total do compressor ligado (s): ");
-    Serial.println(sensorVibr.tempoLigado() / 1000);
+
+    // Serial.print("Tempo total do compressor ligado(s): ");
+    // Serial.print(sensorVibr.tempoLigado() / 1000);
+    // Serial.print("\n");
   }
 }
