@@ -2,13 +2,13 @@
 class Botao {
 private:
   //declarando os atributos dessa classe
-  int _pin;
+  int8_t _pin;
   bool _estadoAtual;
-  int _ultimoEstado;
+  int8_t _ultimoEstado;
 
 public:
   // Construtor da classse
-  Botao(int numPin) {
+  Botao(int8_t numPin) {
     _pin = numPin;
     pinMode(_pin, INPUT);
     _estadoAtual = false;
@@ -17,7 +17,7 @@ public:
 
   // método para botão de apertar ou ligar ou desligar, conforme o ultimo toque
   int atualiza_on_off() {
-    int leitura = digitalRead(_pin);
+    int8_t leitura = digitalRead(_pin);
     // verifica se o botão foi pressionado
     if (leitura == HIGH && _ultimoEstado == LOW) {
       alternaEstado();  // chama a função de alterar o estado do botão
@@ -39,7 +39,7 @@ public:
 
   // método para ler o estado do botão
   int estado_botao() {
-    int leitura_atual = digitalRead(_pin);
+    int8_t leitura_atual = digitalRead(_pin);
     return leitura_atual;
   }
 };
@@ -59,12 +59,12 @@ bool contadorTempo(unsigned long tempoDesejado, bool &contagemAtiva, unsigned lo
 class SensorDistancia {
 private:
   // declarando os atributos dessa classe
-  int _pinEcho;
-  int _pinTrig;
+  int8_t _pinEcho;
+  int8_t _pinTrig;
 
 public:
   // constructor da classe
-  SensorDistancia(int numPinEcho, int numPinTrig) {
+  SensorDistancia(int8_t numPinEcho, int8_t numPinTrig) {
     _pinEcho = numPinEcho;
     _pinTrig = numPinTrig;
     pinMode(_pinTrig, OUTPUT);
@@ -80,7 +80,7 @@ public:
     delayMicroseconds(10);
     digitalWrite(_pinTrig, LOW);
     // coletando o tempo de duração que teve um pulso
-    int duration = pulseIn(_pinEcho, HIGH);
+    unsigned long duration = pulseIn(_pinEcho, HIGH);
     // calcula a distância a partir da duração do pulso
     float distance = duration * 0.034 / 2;
     return distance;
@@ -106,10 +106,10 @@ private:
   unsigned long _inicioLigada;
   unsigned long _tempoTotalLigada;
   bool _estadoMaquina;
-  uint _tempoUsoOleo;
-  bool _trocouUmaVez;
+  uint _tempoUsoLubrificante;
+  bool _lubrificouUmaVez;
   uint _ultimaTroca;
-  int _pinLedAlerta;
+  int8_t _pinLedAlerta;
 
 public:
   // Construtor da classe
@@ -123,7 +123,7 @@ public:
     _tempoTotalLigada = 0;
     _inicioLigada = 0;
     _tempoDaTrocaDeOleo = 30000;
-    _trocouUmaVez = false;
+    _lubrificouUmaVez = false;
     _pinLedAlerta = pinLedAlerta;
     pinMode(_pinLedAlerta, OUTPUT);
   }
@@ -178,33 +178,33 @@ public:
     Serial.println(" segundos");
   }
 
-  // método para reiniciar a variavel da troca de oleo
-  void trocaDeOleo() {
+  // método para reiniciar a variavel da lubrificação da prensa
+  void lubrificaPrensa() {
     // verifica o estado do botão
-    if (botaoOleo.estado_botao() == HIGH) {
-      _trocouUmaVez = true;              // altera a variavel auxiliar da conta
+    if (botaoPrensa.estado_botao() == HIGH) {
+      _lubrificouUmaVez = true;              // altera a variavel auxiliar da conta
       _ultimaTroca = _tempoTotalLigada;  // configura a variavel auxiliar da conta
     }
 
-    // condição para a conta do tempo de uso do oleo
-    if (_trocouUmaVez) {
-      _tempoUsoOleo = _tempoTotalLigada - _ultimaTroca;
+    // condição para a conta do tempo de uso do lubrificante
+    if (_lubrificouUmaVez) {
+      _tempoUsoLubrificante = _tempoTotalLigada - _ultimaTroca;
     } else {
-      _tempoUsoOleo = _tempoTotalLigada;
+      _tempoUsoLubrificante = _tempoTotalLigada;
     }
 
-    // condição que verifica se o oleo bateu o tempo de uso
-    if (_tempoUsoOleo >= _tempoDaTrocaDeOleo) {
-      Serial.print("O tempo de Uso do óleo acabou.");
+    // condição que verifica se o lubrificante bateu o tempo de uso
+    if (_tempoUsoLubrificante >= _tempoDaTrocaDeOleo) {
+      Serial.print("O tempo de Uso do Lubrificante acabou.");
       Serial.print("Lubrifique a prensa agora! \n");
       digitalWrite(_pinLedAlerta, HIGH);
-      Serial.print("O tempo de Uso do óleo já ultrapassou em: ");
-      Serial.print((_tempoUsoOleo / 1000) - 30000);
+      Serial.print("O tempo de Uso do lubrificante já ultrapassou em: ");
+      Serial.print((_tempoUsoLubrificante / 1000) - 30000);
       Serial.print(" segundos");
     } else {
       digitalWrite(_pinLedAlerta, LOW);
-      Serial.print("Tempo atual de uso do óleo:");
-      Serial.print(_tempoUsoOleo / 1000);
+      Serial.print("Tempo atual de uso do lubrificante:");
+      Serial.print(_tempoUsoLubrificante / 1000);
       Serial.print(" segundos");
     }
   }
@@ -231,7 +231,7 @@ void loop() {
   // condição para contagem
   if (millis() - intervaloUltimaMedida >= intervaloMedida) {
     intervaloUltimaMedida = millis();
-    int distancia = sensorUltrassonico.medirDistancia();
+    int8_t distancia = sensorUltrassonico.medirDistancia();
 
     //condição para verificar se a máquina está ligada
     if (prensa.estadoMaquina()) {
