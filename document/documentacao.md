@@ -45,7 +45,11 @@
 
 # <a name="c2"></a>2. Metodologia (sprint 3)
 
-_Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvimento, citando o referencial teórico. Você deve apenas enunciar os métodos, sem dizer ainda como ele foi aplicado e quais resultados obtidos._
+**Visão Empresarial**: Definição dos objetivos e diretrizes estratégicas que o sistema distribuído deve atender, alinhando-se às necessidades organizacionais.
+**Visão da Informação**: Estruturação das informações e dos dados que o sistema manipulará, com foco em consistência e integridade.
+**Visão Computacional**: Decomposição funcional em objetos distribuídos e definição das interações entre eles.
+**Visão de Engenharia**: Projeto da infraestrutura de suporte para a distribuição, considerando a comunicação e sincronização entre componentes.
+**Visão Tecnológica**: Escolha de tecnologias e padrões para assegurar a interoperabilidade e segurança do sistema.
 
 # <a name="c3"></a>3. Desenvolvimento e Resultados 
 
