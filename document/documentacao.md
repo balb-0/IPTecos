@@ -193,10 +193,11 @@ A redução de paradas inesperadas significa que os processos laboratoriais pode
 
 ##### Customer Jobs(Tarefas do cliente)
 
-1. Monitoramento do estado e da vida útil para evitar falhas e minimizar paradas
-A principal função do sistema de IoT é monitorar o estado e o desempenho dos equipamentos continuamente, fornecendo alertas quando o desempenho começa a cair ou se aproxima do fim da vida útil. Isso permite que intervenções sejam realizadas antes de qualquer falha, minimizando paradas inesperadas e maximizando o tempo produtivo das máquinas.
-2. Cumprimento de requisitos de manutenção preventiva e regulatórios
-Muitos equipamentos de laboratório estão sujeitos a regulamentos rigorosos quanto à manutenção e operação, especialmente quando usados em pesquisas críticas. A solução de IoT garante que os equipamentos estejam sempre dentro dos padrões operacionais exigidos, gerando relatórios que facilitam o cumprimento das normas de manutenção preventiva e regulatória.
+1. Realizar monitoramentos manuais para avaliar o estado e a vida útil dos equipamentos, com o objetivo de evitar falhas e minimizar paradas. Sem a tecnologia de IoT, a equipe de manutenção precisa fazer inspeções manuais periódicas e depender de ciclos predefinidos para programar intervenções. Esse processo é mais lento e muitas vezes resulta em paradas inesperadas devido a falhas não detectadas a tempo.
+
+2. Cumprir os requisitos de manutenção preventiva e regulatórios com processos manuais. Muitos laboratórios têm obrigações de manter registros atualizados de manutenção para atender a normas regulatórias. Sem uma solução automatizada, esses registros e o cumprimento de normas dependem de relatórios manuais e inspeções, o que consome tempo e pode deixar lacunas nas manutenções programadas.
+
+
 #### 2. Value Map (Mapa de Valor):
 ##### Pain relievers(Aliviadores de Dores)
 1.  Planejamento preciso para substituições ou reparos com base em dados reais
