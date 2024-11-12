@@ -130,9 +130,14 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 #### Ameaças (Threats)
 
-1. **Alterações de Regulação no Campo Industrial**
+1. **Alterações de Regulação no Campo Industrial**  
    - Mudanças em regulamentações governamentais e normativas industriais podem acontecer, e afetam a maneira como o IPT opera e financia seus projetos. A necessidade de se adequar constantemente às novas regras pode gerar custos adicionais e não previstos no orçamento inicial de investimento financeiro e de tempo.
 
+2. **Dependência de Fornecedores Externos**  
+   - A necessidade de contar com fornecedores externos para insumos e componentes essenciais pode comprometer a continuidade dos projetos, especialmente em períodos de crise nas cadeias de suprimentos globais. A dependência de parceiros externos torna o IPT vulnerável a oscilações de mercado e limita sua capacidade de resposta rápida a demandas emergentes.
+
+3. **Escassez de Mão de Obra Qualificada**  
+   - Com o avanço das tecnologias e o aumento da complexidade dos projetos, a disponibilidade de profissionais qualificados se torna cada vez mais limitada. A dificuldade em atrair e reter talentos pode impactar negativamente o desempenho dos projetos, colocando o IPT em uma posição de vulnerabilidade frente à alta demanda por especialistas no mercado.
 
 
 ### 3.1.3. Descrição da Solução a ser Desenvolvida (sprint 1)	
