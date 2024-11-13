@@ -3,10 +3,78 @@
 
 #include <Wire.h>  // Biblioteca para comunicação I2C
 
+#include <WiFi.h>
+#include "UbidotsEsp32Mqtt.h"
+
 #define MMA8452_ADDRESS 0x1C  // Endereço I2C do MMA8452
 #define REG_CTRL_REG1 0x2A
 #define REG_XYZ_DATA_CFG 0x0E
 #define REG_OUT_X_MSB 0x01
+
+class UbidotsConnector {
+  private:
+    const char *UBIDOTS_TOKEN = "BBUS-8BejMhII1GlD8t674oErTtbaaIvcdV";  // Ubidots token
+    const char *WIFI_SSID = "Boa Noite";      // Wi-Fi SSID
+    const char *WIFI_PASS = "imseeingyou";    // Wi-Fi password
+    const char *DEVICE_LABEL = "sensor_prensa_g03";   // Device label on Ubidots
+    const char *VARIABLE_LABEL1 = "distancia"; // Variable label on Ubidots
+
+    Ubidots ubidots = Ubidots(UBIDOTS_TOKEN);
+
+    long delayTime = 1000;   // Initial delay time (1 second)
+
+    // Static callback function
+    static void callback(char *topic, byte *payload, unsigned int length) {
+      Serial.print("Mensagem recebida [");
+      Serial.print(topic);
+      Serial.print("] ");
+      
+      String message;
+      for (int i = 0; i < length; i++) {
+        message += (char)payload[i];
+      }
+      
+      // Convert the received message to an integer for delay
+      int newDelay = message.toInt();
+      if (newDelay > 0) { // Check if the value is valid
+        Serial.print("Novo tempo de delay: ");
+        Serial.print(newDelay);
+        Serial.println(" ms");
+      } else {
+        Serial.println("Erro: Valor recebido não é um número válido");
+      }
+    }
+
+  public:
+    UbidotsConnector() {}
+
+    void iniciar() {
+      // ubidots.setDebug(true);          // Enable debug messages
+      ubidots.connectToWifi(WIFI_SSID, WIFI_PASS); // Connect to Wi-Fi
+      ubidots.setCallback(callback);    // Set the static callback function
+      ubidots.setup();
+      ubidots.reconnect();
+      
+      // Subscribe to the last value of the variable on Ubidots
+      ubidots.subscribeLastValue(DEVICE_LABEL, VARIABLE_LABEL1);
+    }
+
+    void conectar() 
+    {
+      // Reconnect if the connection drops
+      if (!ubidots.connected()) 
+      {
+        ubidots.reconnect();
+      }
+      ubidots.loop();
+    }
+
+    void publicarVariavel(uint8_t variavel)
+    {
+      ubidots.add(VARIABLE_LABEL1, variavel);  // Insert your variable Labels and the value to be sent
+      ubidots.publish(DEVICE_LABEL);
+    }
+};
 
 class SensorVibr {
 private:
@@ -214,9 +282,11 @@ public:
 
 SensorVibr sensorVibr(21, 22);
 SensorTemp sensorTemp;
+UbidotsConnector ubidots;
 
 void setup() {
-  Serial.begin(9600);   // Inicializa a comunicação serial
+  Serial.begin(115200);   // Inicializa a comunicação serial
+
   pinMode(27, OUTPUT);  //LED VERDE
   pinMode(26, OUTPUT);  //LED VERMELHO
   sensorVibr.iniciar();
@@ -224,6 +294,7 @@ void setup() {
 }
 
 void loop() {
+
   static unsigned long lastReadTime = 0;
   const unsigned long readInterval = 1000;
   unsigned long currentMilliss = millis();

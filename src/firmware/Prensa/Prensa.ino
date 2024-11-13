@@ -49,15 +49,20 @@ class UbidotsConnector {
       ubidots.subscribeLastValue(DEVICE_LABEL, VARIABLE_LABEL1);
     }
 
-    void conectar(uint8_t variavel) {
+    void conectar() 
+    {
       // Reconnect if the connection drops
-      if (!ubidots.connected()) {
+      if (!ubidots.connected()) 
+      {
         ubidots.reconnect();
-        ubidots.subscribeLastValue(DEVICE_LABEL, VARIABLE_LABEL1);
-        ubidots.add(VARIABLE_LABEL1, variavel);  // Insert your variable Labels and the value to be sent
-        ubidots.publish(DEVICE_LABEL);
       }
       ubidots.loop();
+    }
+
+    void publicarVariavel(uint8_t variavel)
+    {
+      ubidots.add(VARIABLE_LABEL1, variavel);  // Insert your variable Labels and the value to be sent
+      ubidots.publish(DEVICE_LABEL);
     }
 };
 
@@ -263,7 +268,8 @@ void setup() {
 void loop() {
   uint8_t distancia = sensorUltrassonico.medirDistancia();
 
-  ubidots.conectar(distancia);
+  ubidots.conectar();
+  ubidots.publicarVariavel(distancia);
   Serial.print("Distancia: ");
   Serial.print(distancia);
   Serial.print(" cm\n");
