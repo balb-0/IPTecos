@@ -1,13 +1,74 @@
-// criando a classe botão
+#include <WiFi.h>
+#include "UbidotsEsp32Mqtt.h"
+
+class UbidotsConnector {
+  private:
+    const char *UBIDOTS_TOKEN = "BBUS-8BejMhII1GlD8t674oErTtbaaIvcdV";  // Ubidots token
+    const char *WIFI_SSID = "Boa Noite";      // Wi-Fi SSID
+    const char *WIFI_PASS = "imseeingyou";    // Wi-Fi password
+    const char *DEVICE_LABEL = "sensor_prensa_g03";   // Device label on Ubidots
+    const char *VARIABLE_LABEL1 = "distancia"; // Variable label on Ubidots
+
+    Ubidots ubidots = Ubidots(UBIDOTS_TOKEN);
+
+    long delayTime = 1000;   // Initial delay time (1 second)
+
+    // Static callback function
+    static void callback(char *topic, byte *payload, unsigned int length) {
+      Serial.print("Mensagem recebida [");
+      Serial.print(topic);
+      Serial.print("] ");
+      
+      String message;
+      for (int i = 0; i < length; i++) {
+        message += (char)payload[i];
+      }
+      
+      // Convert the received message to an integer for delay
+      int newDelay = message.toInt();
+      if (newDelay > 0) { // Check if the value is valid
+        Serial.print("Novo tempo de delay: ");
+        Serial.print(newDelay);
+        Serial.println(" ms");
+      } else {
+        Serial.println("Erro: Valor recebido não é um número válido");
+      }
+    }
+
+  public:
+    UbidotsConnector() {}
+
+    void iniciar() {
+      // ubidots.setDebug(true);          // Enable debug messages
+      ubidots.connectToWifi(WIFI_SSID, WIFI_PASS); // Connect to Wi-Fi
+      ubidots.setCallback(callback);    // Set the static callback function
+      ubidots.setup();
+      ubidots.reconnect();
+      
+      // Subscribe to the last value of the variable on Ubidots
+      ubidots.subscribeLastValue(DEVICE_LABEL, VARIABLE_LABEL1);
+    }
+
+    void conectar(uint8_t variavel) {
+      // Reconnect if the connection drops
+      if (!ubidots.connected()) {
+        ubidots.reconnect();
+        ubidots.subscribeLastValue(DEVICE_LABEL, VARIABLE_LABEL1);
+        ubidots.add(VARIABLE_LABEL1, variavel);  // Insert your variable Labels and the value to be sent
+        ubidots.publish(DEVICE_LABEL);
+      }
+      ubidots.loop();
+    }
+};
+
+// Button class
 class Botao {
 private:
-  //declarando os atributos dessa classe
   int8_t _pin;
   bool _estadoAtual;
   int8_t _ultimoEstado;
 
 public:
-  // Construtor da classse
   Botao(int8_t numPin) {
     _pin = numPin;
     pinMode(_pin, INPUT);
@@ -15,20 +76,16 @@ public:
     _ultimoEstado = LOW;
   }
 
-  // método para botão de apertar ou ligar ou desligar, conforme o ultimo toque
   int atualiza_on_off() {
     int8_t leitura = digitalRead(_pin);
-    // verifica se o botão foi pressionado
     if (leitura == HIGH && _ultimoEstado == LOW) {
-      alternaEstado();  // chama a função de alterar o estado do botão
+      alternaEstado();
     }
-    _ultimoEstado = leitura;  // atualiza o último estado do botão
+    _ultimoEstado = leitura;
     return _ultimoEstado;
   }
 
-  // método para alterar o estado da máquina para ligada e desligada
   void alternaEstado() {
-    // altera o estado do botão
     _estadoAtual = !_estadoAtual;
     if (_estadoAtual) {
       Serial.println(F("Ligando Máquina\n"));
@@ -37,33 +94,31 @@ public:
     }
   }
 
-  // método para ler o estado do botão
   int estado_botao() {
     int8_t leitura_atual = digitalRead(_pin);
     return leitura_atual;
   }
 };
-// Função de milis()
+
+// Time counting function
 bool contadorTempo(unsigned long tempoDesejado, bool &contagemAtiva, unsigned long &inicioContagem) {
   if (!contagemAtiva) {
     inicioContagem = millis();
     contagemAtiva = true;
   }
   if (millis() - inicioContagem >= tempoDesejado) {
-    return true;  // retorna true quando o tempo é atingido
+    return true;
   }
-  return false;  // retorna false enquanto ainda está contando
+  return false;
 }
 
-// criando a classe do sensor de distancia
+// Distance sensor class
 class SensorDistancia {
 private:
-  // declarando os atributos dessa classe
   int8_t _pinEcho;
   int8_t _pinTrig;
 
 public:
-  // constructor da classe
   SensorDistancia(int8_t numPinEcho, int8_t numPinTrig) {
     _pinEcho = numPinEcho;
     _pinTrig = numPinTrig;
@@ -71,30 +126,23 @@ public:
     pinMode(_pinEcho, INPUT);
   };
 
-  // método para medir distancia
   uint8_t medirDistancia() {
-    // comandos para medir a distância a partir de um sonar
     digitalWrite(_pinTrig, LOW);
     delayMicroseconds(2);
     digitalWrite(_pinTrig, HIGH);
     delayMicroseconds(10);
     digitalWrite(_pinTrig, LOW);
-    // coletando o tempo de duração que teve um pulso
     unsigned long duration = pulseIn(_pinEcho, HIGH);
-    // calcula a distância a partir da duração do pulso
     float distance = duration * 0.034 / 2;
     return distance;
   }
 };
 
-// classe da prensa
+// Machine press class
 class PrensaMaquina {
-  // declarando os atributos da classe e instanciando as classes dentro do sensor
 private:
-  // Instância do sensor de distância
   SensorDistancia sensor_distancia;
   Botao botaoLubrificante;
-  // Definindo as variáveis da prensa
   uint _tempoDaTrocaDeLubrificante;
   uint8_t _atualDist;
   uint8_t _ultimaDist;
@@ -112,10 +160,8 @@ private:
   int8_t _pinLedAlerta;
 
 public:
-  // Construtor da classe
   PrensaMaquina(int pinEcho, int pinTrig, int numPin, int pinLedAlerta)
     : sensor_distancia(pinEcho, pinTrig), botaoLubrificante(numPin) {
-    // Definindo o valor das variáveis internas
     _ultimaDist = sensor_distancia.medirDistancia();
     _contagem2SegAtiva = false;
     _contagem5MinAtiva = false;
@@ -128,7 +174,6 @@ public:
     pinMode(_pinLedAlerta, OUTPUT);
   }
 
-  // método para verificar o estado da máquina
   bool estadoMaquina() {
     _atualDist = sensor_distancia.medirDistancia();
     if (_maquinaDesligada) {
@@ -136,28 +181,25 @@ public:
         _estadoMaquina = true;
         _maquinaDesligada = false;
         _contagem5MinAtiva = false;
-        _inicioLigada = millis();  // Inicia contagem do tempo ligada
+        _inicioLigada = millis();
         return true;
       } else {
         _estadoMaquina = false;
         return false;
       }
     }
-    // contagem de 2 segundos para salvar a ultima distância
     if (contadorTempo(2000, _contagem2SegAtiva, _inicioContagem2Seg)) {
       _ultimaDist = _atualDist;
     }
-    // inicio da lógica para identificar se a máquina está desligada
     if (_atualDist == _ultimaDist) {
       if (!_contagem5MinAtiva) {
         _contagem5MinAtiva = true;
         _inicioContagem5Min = millis();
       }
-      // assim que a distância se igualar começa uma contagem de 5 min para ver se a máquina fica ocisa mesmo se continuar ele coloca a máquina como desligada
       if (contadorTempo(10000, _contagem5MinAtiva, _inicioContagem5Min)) {
         _maquinaDesligada = true;
         _estadoMaquina = false;
-        _tempoTotalLigada += millis() - _inicioLigada;  // Adiciona o tempo de ligada antes de desligar
+        _tempoTotalLigada += millis() - _inicioLigada;
         return false;
       }
     } else {
@@ -166,34 +208,26 @@ public:
     _estadoMaquina = true;
     return true;
   }
-  // Método para mostrar o tempo total ligada
+
   void tempoLigada() {
     if (_estadoMaquina) {
-      // Adiciona tempo atual ao total se ainda estiver ligada
       _tempoTotalLigada += millis() - _inicioLigada;
-      _inicioLigada = millis();  // Atualiza o início
+      _inicioLigada = millis();
     }
-    // Serial.print("Tempo total ligada: ");
-    // Serial.print(_tempoTotalLigada / 1000);  // Tempo em segundos
-    // Serial.println(" segundos \n");
   }
 
-  // método para reiniciar a variavel da lubrificação da prensa
   void lubrificaPrensa() {
-    // verifica o estado do botão
     if (botaoLubrificante.estado_botao() == HIGH) {
-      _lubrificouUmaVez = true;          // altera a variavel auxiliar da conta
-      _ultimaTroca = _tempoTotalLigada;  // configura a variavel auxiliar da conta
+      _lubrificouUmaVez = true;
+      _ultimaTroca = _tempoTotalLigada;
     }
 
-    // condição para a conta do tempo de uso do lubrificante
     if (_lubrificouUmaVez) {
       _tempoUsoLubrificante = _tempoTotalLigada - _ultimaTroca;
     } else {
       _tempoUsoLubrificante = _tempoTotalLigada;
     }
 
-    // condição que verifica se o lubrificante bateu o tempo de uso
     if (_tempoUsoLubrificante >= _tempoDaTrocaDeLubrificante) {
       static unsigned long ultimaMedida = 0;
       digitalWrite(_pinLedAlerta, HIGH);
@@ -204,8 +238,6 @@ public:
         Serial.print((_tempoUsoLubrificante / 1000) - 30);
         Serial.print(" segundos \n");
       }
-
-
     } else {
       static unsigned long ultimaMedida = 0;
       digitalWrite(_pinLedAlerta, LOW);
@@ -218,47 +250,25 @@ public:
     }
   }
 };
-// instânciando as classes usadas no sistema
+
 SensorDistancia sensorUltrassonico(18, 17);
 PrensaMaquina prensa(18, 17, 34, 14);
-
+UbidotsConnector ubidots;
 
 void setup() {
-  Serial.begin(9600);
-  // definindo as portas dos LED's
-  pinMode(25, OUTPUT);  // led verde
-  pinMode(26, OUTPUT);  // led vermelho
+  Serial.begin(115200);
+  ubidots.iniciar();
 }
+
 void loop() {
-  //configura as variáveis de contagem de tempo
-  static unsigned long intervaloUltimaMedida = 0;
-  unsigned long intervaloMedida = 1000;
+  uint8_t distancia = sensorUltrassonico.medirDistancia();
 
-  // chama o método para verificar a troca de lubrificante
+  ubidots.conectar(distancia);
+  Serial.print("Distancia: ");
+  Serial.print(distancia);
+  Serial.print(" cm\n");
+  prensa.estadoMaquina();
+  prensa.tempoLigada();
   prensa.lubrificaPrensa();
-
-  // condição para contagem
-  if (millis() - intervaloUltimaMedida >= intervaloMedida) {
-    intervaloUltimaMedida = millis();
-    int8_t distancia = sensorUltrassonico.medirDistancia();
-
-    //condição para verificar se a máquina está ligada
-    if (prensa.estadoMaquina()) {
-      Serial.print("Estado da Máquina: Ligada\n");
-      Serial.print("A distância da prensa é: ");
-      Serial.print(distancia);
-      Serial.print("cm \n");
-      digitalWrite(25, HIGH);
-      digitalWrite(26, LOW);
-      prensa.tempoLigada();
-    } else {
-      Serial.print("Estado da Máquina: desligada\n");
-      Serial.print("A distância da prensa é: ");
-      Serial.print(distancia);
-      Serial.print("cm \n");
-      digitalWrite(25, LOW);
-      digitalWrite(26, HIGH);
-      prensa.tempoLigada();
-    }
-  }
+  delay(1000);
 }
