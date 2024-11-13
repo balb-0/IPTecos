@@ -302,7 +302,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 #### 3.1.6.1 Informações gerais sobre a empresa / organização
 
-&nbsp;&nbsp;&nbsp;&nbsp;O Instituto de Tecnologia e Liderança (Inteli), pessoa jurídica de direito privado, está localizada na Av. Prof. Almeida Prado, 520 - Butantã, São Paulo - SP, 05508-070, e inscrita no CNPJ/MF sob o nº 28.226.170/0001-08. A equipe IPTecos valoriza a privacidade e a segurança dos dados de todos os parceiros, colaboradores e usuários relacionados ao projeto desenvolvido.
+&nbsp;&nbsp;&nbsp;&nbsp;O Instituto de Tecnologia e Liderança (Inteli), pessoa jurídica de direito privado, está localizada na Av. Prof. Almeida Prado, 520 - Butantã, São Paulo - SP, 05508-070, e inscrita no CNPJ/MF sob o nº 28.226.170/0001-08. O INTELI, em parceria com o IPT, valoriza a privacidade e segurança dos dados no projeto desenvolvido pelo time IPTecos, garantindo que o tratamento de dados pessoais seja realizado com respeito e em conformidade com a LGPD. Esse compromisso com a segurança dos dados é um dos princípios que guiam nossas práticas de coleta, armazenamento e processamento no projeto. A equipe IPTecos valoriza a privacidade e a segurança dos dados de todos os parceiros, colaboradores e usuários relacionados ao projeto desenvolvido.
 
 #### 3.1.6.2 Informações sobre o tratamento de dados
 
@@ -350,11 +350,11 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 #### 3.1.6.13 Informações de contato do Data Protection Officer (DPO) ou encarregado de proteção de dados da organização
 
-&nbsp;&nbsp;&nbsp;&nbsp;O IPTecos está comprometido com a transparência e a proteção dos dados pessoais de seus usuários, clientes, parceiros e fornecedores. Para garantir que todos os processos relacionados ao tratamento de dados pessoais estejam em conformidade com a Lei Geral de Proteção de Dados (LGPD), é possível o contato com o Encarregado de Proteção de Dados (Data Protection Officer - DPO), responsável por supervisionar todas as atividades relacionadas ao tratamento de dados pessoais, assegurando que a conformidade com as leis de proteção de dados aplicáveis, e atuando como ponto de contato entre o IPTecos, os titulares dos dados e a Autoridade Nacional de Proteção de Dados (ANPD).
+&nbsp;&nbsp;&nbsp;&nbsp;O IPTecos está comprometido com a transparência e a proteção dos dados pessoais de seus usuários, clientes, parceiros e fornecedores. Todos os processos de tratamento de dados pessoais são realizados em conformidade com a Lei Geral de Proteção de Dados (LGPD), sendo supervisionados pelo Encarregado de Proteção de Dados (Data Protection Officer - DPO) do INTELI. O DPO é responsável por assegurar o cumprimento das normas de proteção de dados e atua como ponto de contato entre o IPTecos, os titulares dos dados e a Autoridade Nacional de Proteção de Dados (ANPD).
 
-&nbsp;&nbsp;&nbsp;&nbsp;Para entrar em contato com o DPO, o titular dos dados pode enviar um e-mail para parcerias@inteli.edu.br, detalhando o motivo do contato e fornecendo informações suficientes para que seja possível identificar os dados nos sistemas e atender à solicitação de forma eficiente. O DPO estará à disposição para esclarecer dúvidas, receber reclamações ou sugestões, e tratar de quaisquer questões relacionadas à proteção de dados pessoais.
+&nbsp;&nbsp;&nbsp;&nbsp;Para qualquer questão relacionada à proteção de dados, o titular pode entrar em contato com o DPO por meio do e-mail parcerias@inteli.edu.br, especificando o motivo da solicitação e fornecendo informações que permitam a identificação dos dados nos sistemas. As respostas serão encaminhadas em até 15 dias úteis.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Reforça-se, por fim, o compromisso do IPTecos com a privacidade e a segurança dos dados pessoais coletados, de forma que o time se coloca à disposição para ajudar em qualquer questão relacionada à proteção desses dados.
+&nbsp;&nbsp;&nbsp;&nbsp;Por fim, reforçamos nosso compromisso com a privacidade e segurança dos dados pessoais coletados. O time IPTecos permanece à disposição para esclarecer dúvidas e atender às solicitações dos titulares de dados, visando garantir a conformidade com a LGPD e a proteção dos direitos dos usuários.
 
 ### 3.1.7. Bill of Material (BOM)
 
