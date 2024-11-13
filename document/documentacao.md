@@ -687,22 +687,66 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 
 &nbsp;&nbsp;&nbsp;&nbsp; Dessa forma, a definição dos requisitos não funcionais é importante para garantir que nossa solução não apenas funcione, mas também cumpra os padrões de eficiência, compatibilidade, usabilidade, confiabilidade, segurança, manutenibilidade e portabilidade. Esses requisitos são importante para definir a qualidade do sistema, tornando-o mais eficiente.
 
-### 3.3.4. Arquitetura da Solução (sprint 3)
+### 3.3.4. Arquitetura da Solução
+
+&nbsp;&nbsp;&nbsp;&nbsp;A arquitetura de solução define a estrutura e a organização dos componentes de um sistema para atender aos requisitos de um projeto. No contexto atual, em que se desenvolveu dois dispositivo IoT para monitoramento de máquinas, a arquitetura de solução especifica os elementos essenciais para capturar, processar e transmitir dados das máquinas monitoradas até um _dashboard_ remoto. Essa estrutura permite uma comunicação eficiente entre os sensores, microcontroladores e sistemas de comunicação, garantindo que as informações das máquinas sejam coletadas em tempo real, transmitidas via protocolo MQTT e apresentadas ao usuário final em uma interface intuitiva. Dessa forma, a arquitetura visa não só monitorar as condições das máquinas, mas também facilitar intervenções rápidas e embasadas quando necessário.
+
+<div align="center">
+<sub>Figura X - Arquitetura de Solução</sub>
+<img src="/assets/Arquitetura_de_Solução_02.png">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<br>
 
 _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link do vídeo)_
 
-_Descreva a arquitetura técnica da solução de forma detalhada (visão de arquitetura).
+&nbsp;&nbsp;&nbsp;&nbsp;A arquitetura da solução consiste em uma rede de sensores conectados a dispositivos de monitoramento, configurados para observar o funcionamento de duas máquinas: um compressor e uma prensa. Cada máquina possui seu próprio condicionador de sinal, que coleta e processa dados de diferentes sensores antes de transmitir essas informações para um sistema central de monitoramento.
 
-Justifique como a arquitetura suporta os requisitos funcionais e não funcionais.
+&nbsp;&nbsp;&nbsp;&nbsp;O condicionador de sinal do compressor conta com sensores de temperatura e vibração, que detectam variações térmicas no ambiente e mudanças de vibração no equipamento, indicando possíveis problemas ou necessidade de manutenção. Similarmente, o condicionador de sinal da prensa é equipado com um sensor de distância, que mede a posição do pistão, ajudando a avaliar o ciclo de operação da máquina. Em ambos os casos, os sinais dos sensores são amplificados por uma antena, aumentando o alcance do sinal dos microcontroladores, que servem como o núcleo dos condicionadores, processando dados e gerenciando as operações de comunicação com o restante da rede.
 
-O diagrama de arquitetura deve:_
-- _Mostrar microcontroladores, incluindo descrições de sua função no sistema (por exemplo: "Irá processar o sinal dos sensores a cada X minutos")_
-- _Mostrar sensores, incluindo descrição de função e especificações técnicas do tipo de informação que será coletada_
-- _Mostrar apresentadores de informação (displays), incluindo descrição de que tipo de informação será apresentada (por exemplo, "Mostrar temperatura dos sensores")_
-- _Mostrar atuadores, caso existam na solução, incluindo descrições do que irão acionar (por exemplo, "Ligar motor de irrigação durante x minutos")_
-- _Mostrar o broker MQTT e o dashboard que é a interface do usuário_
-- _Mostrar ligações entre os elementos (com fio ou sem fio) – incluindo conexões com sensores e atuadores, conexão com WiFi, entre outros_
+&nbsp;&nbsp;&nbsp;&nbsp;Cada condicionador possui sua própria fonte de energia, composta por carregadores, conversores e baterias para garantir a autonomia do sistema. Além disso, os condicionadores também possuem dispositivos de entrada, que indicam o status de troca de óleo, e dispositivos de saída, como LEDs e displays LCD, para informar o status das operações e exibir as leituras dos sensores em tempo real.
 
+&nbsp;&nbsp;&nbsp;&nbsp;A comunicação entre os condicionadores e o sistema central ocorre via protocolo MQTT, um padrão em IoT que facilita a transmissão de dados em redes com largura de banda limitada. Os dados processados pelos microcontroladores são enviados para um servidor web utilizando o broker MQTT, a camada de comunicação que atua como intermediária, garantindo que as informações sejam entregues aos servidores de forma eficiente. O servidor, hospedado na plataforma Ubidots, recebe, armazena e processa os dados, disponibilizando-os em um banco de dados e visualizando-os em um dashboard acessível ao cliente.
+
+&nbsp;&nbsp;&nbsp;&nbsp;O banco de dados Ubidots armazena informações críticas sobre o status e a identificação dos dispositivos, permitindo ao cliente acessar relatórios e análises históricas. O dashboard é uma interface visual que permite monitorar o status das máquinas em tempo real, facilitando o gerenciamento remoto. Os dados exibidos no dashboard incluem leituras dos sensores e notificações de possíveis falhas ou necessidades de manutenção. Caso o cliente precise fazer ajustes ou enviar comandos, essas instruções podem ser transmitidas de volta ao sistema usando o protocolo MQTT, fechando o ciclo de comunicação e controle. Essa arquitetura proporciona uma solução completa de monitoramento remoto para equipamentos industriais, garantindo eficiência e manutenção preditiva.
+
+&nbsp;&nbsp;&nbsp;&nbsp;A arquitetura da solução foi projetada para atender a uma série de requisitos funcionais e não funcionais que garantem o desempenho, a usabilidade e a segurança do sistema de monitoramento. Para detalhar essa relação entre os requisitos e a estrutura técnica, foram criadas tabelas que associam cada componente arquitetural aos objetivos específicos do sistema. Essas tabelas ajudam a evidenciar como cada elemento da arquitetura contribui para alcançar os objetivos do projeto, garantindo tanto a funcionalidade esperada quanto a confiabilidade e a facilidade de uso da solução.
+
+<div align="center">
+<sub>Tabela X - Relação Arquitetura x Requisitos Funcionais</sub>
+</div>
+
+| Requisitos Funcionais | Motivação |
+|-----------------------|-----------|
+| **RF01**              | A arquitetura possui sensores de temperatura que realizam leituras em tempo real e enviam os dados para um servidor via MQTT, com exibição através do Ubidots. Isso possibilita a visualização contínua da temperatura no dashboard, atendendo ao requisito de monitoramento em tempo real. |
+| **RF02**              | A arquitetura inclui dispositivos de saída (LEDs) que podem ser ativados quando a temperatura ultrapassa um limite definido, possibilitando alertas visuais conforme necessário. |
+| **RF03**              | A arquitetura é composta por microcontroladores conectados a uma camada de comunicação MQTT e banco de dados Ubidots, permitindo que os dados coletados sejam armazenados e posteriormente enviados ao servidor, atendendo ao requisito de registro e armazenamento dos dados de operação. |
+| **RF04**              | A solução inclui um _dashboard_ que permite a visualização dos dados de operação de forma gráfica e com destaque para alertas, atendendo ao requisito de apresentar o _status_ dos equipamentos. |
+| **RF05**              | O Ubidots oferece a possibilidade de exportação de dados, que pode ser configurada para gerar relatórios de desempenho em formato CSV, satisfazendo o requisito de exportação de relatórios. |
+| **RF06**              | A arquitetura prevê o uso de um _dashboard_ para monitoramento e controle, no qual técnicos autorizados podem ajustar o limite de temperatura e registrar essas mudanças para garantir a rastreabilidade, atendendo ao requisito de configuração de limites por usuários autorizados. |
+<div align="center">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<br>
+
+<div align="center">
+<sub>Tabela X - Relação Arquitetura x Requisitos Não Funcionais</sub>
+</div>
+
+| Requisitos Não Funcionais | Motivação |
+|--------------------------|----------------------------------------|
+| **RNF01**                | A arquitetura inclui um _dashboard_ (Ubidots) que permite o acesso ao manual de instruções com imagens claras, o que auxilia parceiros do projeto a compreender o sistema e utilizar o equipamento corretamente. |
+| **RNF02**                | O _dashboard_ Ubidots, por causa da interface intuitiva que possui, facilita o monitoramento das máquinas e melhora a experiência do usuário. Testes com novos usuários podem comprovar a facilidade de uso e acessibilidade do sistema. |
+| **RNF03**                | A arquitetura contempla armazenamento em banco de dados Ubidots, o qual já possui medidas de segurança para garantir a proteção cibernética dos dados. Além disso, todo processo de coleta de dados realizado na arquitetura é pensado mediante a [política de privacidade](#316-política-de-privacidade-de-acordo-com-a-lgpd) já introduzida. |
+| **RNF04**                | A solução utiliza microcontroladores e, portanto, _firmware_ com código fonte de autoria própria, além de uma camada de comunicação que envolve protocolos e sistemas interconectados. Em relação a esses aspectos da arquitetura, o código fonte está disponibilizado e bem documentado no caminho [`src/firmware/`](/src/firmware/). |
+| **RNF05**                | A arquitetura é configurada para monitoramento contínuo tanto via dispositivo IoT, quanto via aplicação _web_ que utiliza MQTT e Ubidots, o que permite ao sistema o alcance da disponibilidade necessária. O monitoramento prolongado pode comprovar a confiabilidade da solução em atender esse requisito. |
+<div align="center">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, a arquitetura da solução foi pensada para integrar tecnologia IoT e monitoramento remoto de forma eficiente, atendendo a uma variedade de requisitos funcionais e não funcionais essenciais para o gerenciamento de equipamentos industriais. Com o uso de sensores específicos, microcontroladores, protocolo MQTT e a plataforma Ubidots, a solução possibilita o monitoramento em tempo real, armazenamento seguro de dados e geração de alertas visuais, garantindo tanto a disponibilidade das informações quanto a usabilidade da interface para o cliente. A estrutura modular e a compatibilidade com processos de análise de dados, bem como a documentação nítida e acessível, contribuem para a escalabilidade e manutenção do sistema, proporcionando uma experiência de usuário confiável e amigável. Assim, a arquitetura cumpre seu papel ao facilitar a manutenção preditiva e o controle remoto, promovendo uma melhor gestão dos equipamentos monitorados.
 
 ### 3.3.5. Arquitetura do Protótipo(sprint 4)	
 
