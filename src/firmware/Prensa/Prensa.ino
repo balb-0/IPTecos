@@ -2,68 +2,46 @@
 #include "UbidotsEsp32Mqtt.h"
 
 class UbidotsConnector {
-  private:
-    const char *UBIDOTS_TOKEN = "BBUS-8BejMhII1GlD8t674oErTtbaaIvcdV";  // Ubidots token
-    const char *WIFI_SSID = "Boa Noite";      // Wi-Fi SSID
-    const char *WIFI_PASS = "imseeingyou";    // Wi-Fi password
-    const char *DEVICE_LABEL = "sensor_prensa_g03";   // Device label on Ubidots
-    const char *VARIABLE_LABEL1 = "distancia"; // Variable label on Ubidots
+private:
+  const char *UBIDOTS_TOKEN = "BBUS-8BejMhII1GlD8t674oErTtbaaIvcdV";  // Ubidots token
+  const char *WIFI_SSID = "Inteli.Iot";                               // Wi-Fi SSID
+  const char *WIFI_PASS = "@Intelix10T#";                             // Wi-Fi password
+  const char *DEVICE_LABEL = "sensor_prensa_g03";                     // Device label on Ubidots
 
-    Ubidots ubidots = Ubidots(UBIDOTS_TOKEN);
+  Ubidots ubidots = Ubidots(UBIDOTS_TOKEN);
 
-    long delayTime = 1000;   // Initial delay time (1 second)
+  long delayTime = 1000;  // Initial delay time (1 second)
 
-    // Static callback function
-    static void callback(char *topic, byte *payload, unsigned int length) {
-      Serial.print("Mensagem recebida [");
-      Serial.print(topic);
-      Serial.print("] ");
-      
-      String message;
-      for (int i = 0; i < length; i++) {
-        message += (char)payload[i];
-      }
-      
-      // Convert the received message to an integer for delay
-      int newDelay = message.toInt();
-      if (newDelay > 0) { // Check if the value is valid
-        Serial.print("Novo tempo de delay: ");
-        Serial.print(newDelay);
-        Serial.println(" ms");
-      } else {
-        Serial.println("Erro: Valor recebido não é um número válido");
-      }
-    }
+  // Static callback function
+  static void callback(char *topic, byte *payload, unsigned int length) {
+    Serial.print("Mensagem recebida [");
+    Serial.print(topic);
+    Serial.print("] ");
+  }
 
-  public:
-    UbidotsConnector() {}
+public:
+  UbidotsConnector() {}
 
-    void iniciar() {
-      // ubidots.setDebug(true);          // Enable debug messages
-      ubidots.connectToWifi(WIFI_SSID, WIFI_PASS); // Connect to Wi-Fi
-      ubidots.setCallback(callback);    // Set the static callback function
-      ubidots.setup();
+  void iniciar() {
+    // ubidots.setDebug(true);          // Enable debug messages
+    ubidots.connectToWifi(WIFI_SSID, WIFI_PASS);  // Connect to Wi-Fi
+    ubidots.setCallback(callback);                // Set the static callback function
+    ubidots.setup();
+    ubidots.reconnect();
+  }
+
+  void conectar() {
+    // Reconnect if the connection drops
+    if (!ubidots.connected()) {
       ubidots.reconnect();
-      
-      // Subscribe to the last value of the variable on Ubidots
-      ubidots.subscribeLastValue(DEVICE_LABEL, VARIABLE_LABEL1);
     }
+    ubidots.loop();
+  }
 
-    void conectar() 
-    {
-      // Reconnect if the connection drops
-      if (!ubidots.connected()) 
-      {
-        ubidots.reconnect();
-      }
-      ubidots.loop();
-    }
-
-    void publicarVariavel(uint8_t variavel)
-    {
-      ubidots.add(VARIABLE_LABEL1, variavel);  // Insert your variable Labels and the value to be sent
-      ubidots.publish(DEVICE_LABEL);
-    }
+  void publicarVariavel(const char *LABEL, uint8_t variavel) {
+    ubidots.add(LABEL, variavel);  // Insert your variable Labels and the value to be sent
+    ubidots.publish(DEVICE_LABEL);
+  }
 };
 
 // Button class
@@ -148,6 +126,7 @@ class PrensaMaquina {
 private:
   SensorDistancia sensor_distancia;
   Botao botaoLubrificante;
+  UbidotsConnector &ubidots;  // Referência ao objeto UbidotsConnector
   uint _tempoDaTrocaDeLubrificante;
   uint8_t _atualDist;
   uint8_t _ultimaDist;
@@ -165,8 +144,8 @@ private:
   int8_t _pinLedAlerta;
 
 public:
-  PrensaMaquina(int pinEcho, int pinTrig, int numPin, int pinLedAlerta)
-    : sensor_distancia(pinEcho, pinTrig), botaoLubrificante(numPin) {
+  PrensaMaquina(int pinEcho, int pinTrig, int numPin, int pinLedAlerta, UbidotsConnector &ubidotsConnector)
+    : sensor_distancia(pinEcho, pinTrig), botaoLubrificante(numPin), ubidots(ubidotsConnector) {
     _ultimaDist = sensor_distancia.medirDistancia();
     _contagem2SegAtiva = false;
     _contagem5MinAtiva = false;
@@ -181,6 +160,7 @@ public:
 
   bool estadoMaquina() {
     _atualDist = sensor_distancia.medirDistancia();
+
     if (_maquinaDesligada) {
       if (_atualDist != _ultimaDist) {
         _estadoMaquina = true;
@@ -221,6 +201,12 @@ public:
     }
   }
 
+  void publicarVariaveis() {
+    // Publicar a distância no Ubidots sempre que houver uma leitura
+    ubidots.publicarVariavel("distancia", _atualDist);
+    Serial.println("Postou");
+  }
+
   void lubrificaPrensa() {
     if (botaoLubrificante.estado_botao() == HIGH) {
       _lubrificouUmaVez = true;
@@ -236,7 +222,7 @@ public:
     if (_tempoUsoLubrificante >= _tempoDaTrocaDeLubrificante) {
       static unsigned long ultimaMedida = 0;
       digitalWrite(_pinLedAlerta, HIGH);
-      
+
       if (millis() - ultimaMedida >= 2000) {
         Serial.print("Lubrifique a prensa agora! \n");
         Serial.print("O tempo de Uso do lubrificante já ultrapassou em: ");
@@ -256,9 +242,12 @@ public:
   }
 };
 
+
 SensorDistancia sensorUltrassonico(18, 17);
-PrensaMaquina prensa(18, 17, 34, 14);
 UbidotsConnector ubidots;
+PrensaMaquina prensa(18, 17, 34, 14, ubidots);
+unsigned long tempMsg = 0;
+unsigned long tempMsg2 = 0;
 
 void setup() {
   Serial.begin(115200);
@@ -268,13 +257,17 @@ void setup() {
 void loop() {
   uint8_t distancia = sensorUltrassonico.medirDistancia();
 
-  ubidots.conectar();
-  ubidots.publicarVariavel(distancia);
-  Serial.print("Distancia: ");
-  Serial.print(distancia);
-  Serial.print(" cm\n");
+  if (millis() - tempMsg >= 3000) {
+    tempMsg = millis();
+    Serial.print("Distancia: ");
+    Serial.print(distancia);
+    Serial.println(" cm");
+  }
+  if (millis() - tempMsg2 >= 1000) {
+    tempMsg2 = millis();
+    prensa.publicarVariaveis();
+  }
   prensa.estadoMaquina();
   prensa.tempoLigada();
   prensa.lubrificaPrensa();
-  delay(1000);
 }
