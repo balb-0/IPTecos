@@ -1,12 +1,18 @@
 #include <WiFi.h>
 #include "UbidotsEsp32Mqtt.h"
+// Configurações do Ubidots
+
+
+const char *VARIABLE_BUTTON = "botao_oleo_prensa";  // Nome do botão virtual no Ubidots
 
 class UbidotsConnector {
 private:
-  const char *UBIDOTS_TOKEN = "BBUS-8BejMhII1GlD8t674oErTtbaaIvcdV";  // Ubidots token
-  const char *WIFI_SSID = "Inteli.Iot";                               // Wi-Fi SSID
-  const char *WIFI_PASS = "@Intelix10T#";                             // Wi-Fi password
-  const char *DEVICE_LABEL = "sensor_prensa_g03";                     // Device label on Ubidots
+  const char *UBIDOTS_TOKEN = "BBUS-8BejMhII1GlD8t674oErTtbaaIvcdV";  // Token do Ubidots
+  const char *WIFI_SSID = "Inteli.Iot";                               // Nome da rede Wi-Fi
+  const char *WIFI_PASS = "@Intelix10T#";                             // Senha do Wi-Fi
+  const char *DEVICE_LABEL = "sensor_prensa_g03";                     // Label do dispositivo no Ubidots
+  // Variável de controle do botão
+  static bool botaoTrocaDeOleo;
 
   Ubidots ubidots = Ubidots(UBIDOTS_TOKEN);
 
@@ -17,7 +23,25 @@ private:
     Serial.print("Mensagem recebida [");
     Serial.print(topic);
     Serial.print("] ");
+    String message;
+    for (int i = 0; i < length; i++) {
+      message += (char)payload[i];
+    }
+    Serial.println(message);
+
+    // Converte a mensagem para um valor inteiro
+    int value = message.toInt();
+
+    // Controla o LED com base no valor recebido
+    if (value == 1) {
+      botaoTrocaDeOleo = true;
+      Serial.println("Apertou!");
+    } else {
+      botaoTrocaDeOleo = false;
+    }
   }
+
+
 
 public:
   UbidotsConnector() {}
@@ -28,6 +52,12 @@ public:
     ubidots.setCallback(callback);                // Set the static callback function
     ubidots.setup();
     ubidots.reconnect();
+    // Inscrevendo no tópico do botão
+    if (ubidots.subscribeLastValue(DEVICE_LABEL, VARIABLE_BUTTON)) {
+      Serial.println("Inscrição no tópico realizada com sucesso!");
+    } else {
+      Serial.println("Falha na inscrição no tópico do botão!");
+    }
   }
 
   void conectar() {
@@ -41,6 +71,10 @@ public:
   void publicarVariavel(const char *LABEL, uint8_t variavel) {
     ubidots.add(LABEL, variavel);  // Insert your variable Labels and the value to be sent
     ubidots.publish(DEVICE_LABEL);
+  }
+
+  bool retornarEstadoBotao() {
+    return botaoTrocaDeOleo;
   }
 };
 
@@ -204,13 +238,14 @@ public:
   void publicarVariaveis() {
     // Publicar a distância no Ubidots sempre que houver uma leitura
     ubidots.publicarVariavel("distancia", _atualDist);
-    Serial.println("Postou");
   }
 
   void lubrificaPrensa() {
-    if (botaoLubrificante.estado_botao() == HIGH) {
+    if (ubidots.retornarEstadoBotao() == true || botaoLubrificante.estado_botao() == HIGH) {
       _lubrificouUmaVez = true;
       _ultimaTroca = _tempoTotalLigada;
+      ubidots.publicarVariavel("ultimaTrocaOleo", _ultimaTroca);
+      Serial.println("Postou oleo");
     }
 
     if (_lubrificouUmaVez) {
@@ -241,6 +276,8 @@ public:
     }
   }
 };
+
+bool UbidotsConnector::botaoTrocaDeOleo = false;
 
 
 SensorDistancia sensorUltrassonico(18, 17);
