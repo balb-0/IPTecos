@@ -858,14 +858,53 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 &nbsp;&nbsp;&nbsp;&nbsp; Nesse projeto, foi utilizado o O Ubidots, uma plataforma de Internet das Coisas (IoT) baseada em nuvem que permite a coleta, análise, visualização e gerenciamento de dados provenientes de dispositivos conectados. Ele fornece ferramentas para criar dashboards, alertas e aplicativos para monitorar e interagir com dispositivos IoT. O Ubidots utiliza o protocolo MQTT para receber e enviar dados.O broker MQTT é integrado na infraestrutura do Ubidots e ao publicar ou assinar tópicos MQTT no Ubidots,o dispositivo está se conectando a um broker MQTT gerenciado pela própria plataforma.</br>
 &nbsp;&nbsp;&nbsp;&nbsp; Na interface do Ubidots foram configurados dois deashboards, um para o dispositivo IoT da prensa e outro para o dispositivo do compressor, com o objetivo de melhorar a visuação dos dados coletados para cada máquina. As imagens dos protótipos físicos desenvolvidos estão abaixo, sendo possível observar a disposição dos elementos no protoboard.
 
-#### Dispositivo IoT para monitoramento do compressor
-
 #### Dispositivo IoT para monitoramento da prensa
 
+&nbsp;&nbsp;&nbsp;&nbsp; O dispositivo abaixo permite ao usuário obeservar,por meio do display lcd,  o estado da prensa, se está ligada ou desligada, bem como o tempo de uso do óleo.
+
+<div align="center">
+<sub>Figura X - Protótipo físico IoT prensa </sub><br>
+<img src="../assets/prototipoFisicoPrensa.jpeg" alt="Protótipo físico prensa" width="70%"/>
+</a><br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+**Dashboard prensa**</br>
+&nbsp;&nbsp;&nbsp;&nbsp; O dashboard da prensa permite ao usuário compreender o estado no qual a prensa se encontra, sem precisar se deslocar até o local. Nele é possível observar se a máquina está ligada ou não, e se ele precisa realizar a troca de óleo ou não. O dashboard possibilita também registrar se o óleo foi trocado, resetando o tempo de uso. O dashboard conta também com um gráfico que registra a variação da distância da prensa ao longo do tempo.
+
+<div align="center">
+<sub>Figura X - Dashboard prensa </sub><br>
+<img src="../assets/..." alt="Dashboard prensa" width="70%"/>
+</a><br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+#### Dispositivo IoT para monitoramento do compressor
+&nbsp;&nbsp;&nbsp;&nbsp; O dispositivo IoT abaixo permite ao usuário observar, por meio do display lcd, a temperatura registrada pelo compressor, bem como o tempo de uso do óleo.
+
+<div align="center">
+<sub>Figura X - Protótipo físico IoT compressor </sub><br>
+<img src="../assets/prototipoFisicoCompressor.jpeg" alt="Protótipo físico compressor" width="70%"/>
+</a><br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+**Dashboard Compressor** </br>
+&nbsp;&nbsp;&nbsp;&nbsp; O dashboard do compressor permite ao usuário compreender o estado no qual a ele se encontra, sem precisar se deslocar até o local. Nele é possível observar se a máquina está ligada ou não e se ele precisa realizar a troca de óleo ou não. O dashboard possibilita também registrar se o óleo foi trocado, resetando o tempo de uso e possui um gráfico da variação da temperuatura ao longo do tempo.
+
+<div align="center">
+<sub>Figura X - Dashboard compressor </sub><br>
+<img src="../assets/dashboardCompressor.jpeg" alt="Dashboard compressor" width="85%"/>
+</a><br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
 
 **#** | **Configuração do ambiente** | **Ação do usuário** | **Resposta esperada do sistema** 
 |----------|----------|----------|----------|
-|01|ex. precisa de um computador conectado na interface, dois ou mais dispositivos que simulem o posicionamento de um item X no espaço físico etc. | ex. usuário logado busca a localização do item X, que está ativo e operando normalmente | ex. interface do sistema acessa os dados da última localização registrada do item X e apresenta, constando local e horário de última atualização | 
+|01|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT da prensa está ligado a corretamente a prensa|O usuário acessa a interface e procura pelo estado da prensa| O dashboard deve apresensar um indicador em cor vermelha ou verde, simbolizando se a máquina está desligada ou ligada.  
+|02|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT da prensa está ligado a corretamente a prensa|O usuário acessa a interface e checa se o há a necessidade de trocar o óleo| O dashboard deve apresensar um indicador em cor amarela se houver necessidade de troca de óleo e branco caso não houver. 
+|03|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT da prensa está ligado a corretamente a prensa|O usuário acessa a interface após a troca de óleo ser realizada para resetar o tempo e clica no botão de registro de troca| O indicador de registro de troca de óleo deve sair da cor amarela e voltar para a cor branca.
+|04|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT da prensa está ligado a corretamente a prensa|O usuário acessa a interface para checar a variação do da distância da prensa| O gráfico do dashboard deve apresentar a variação ao longo do tempo da distância da prensa na tela.
 
 ### 3.4.4. Protótipo Físico do Projeto (online) (sprint 4)	
 
