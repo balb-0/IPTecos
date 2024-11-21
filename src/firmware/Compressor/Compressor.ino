@@ -1,7 +1,10 @@
 // importando a biblioteca do sensor de temperatura
 #include <BME280I2C.h>
+#include <LiquidCrystal_I2C.h>
 
 #include <Wire.h>  // Biblioteca para comunicação I2C
+
+LiquidCrystal_I2C lcd(0x27, 16, 2); // Substitua 0x27 pelo endereço correto do seu LCD
 
 #define MMA8452_ADDRESS 0x1C  // Endereço I2C do MMA8452
 #define REG_CTRL_REG1 0x2A
@@ -155,12 +158,16 @@ public:
       }
     }
   }
+
+  int tempoUsoOleoExport(){
+    return _tempoUsoOleo;
+  }
 };
 
 
 // Cria a classe sensor de temperatura
 class SensorTemp {
-private:
+public:
   BME280I2C sensor;  // Declara o sensor como um objeto, não um ponteiro
   unsigned long lastTempUpdate = 0;
   const unsigned long tempInterval = 1000;  // 500 ms interval
@@ -221,14 +228,28 @@ void setup() {
   pinMode(26, OUTPUT);  //LED VERMELHO
   sensorVibr.iniciar();
   sensorTemp.iniciar();
+
+  lcd.begin(16, 2);
+  lcd.backlight();
+  lcd.print("Iniciando...");
+
 }
 
 void loop() {
   static unsigned long lastReadTime = 0;
-  const unsigned long readInterval = 1000;
+  static unsigned long tempoDisplay = 0;
+  static bool verTemperatura = true; // Estado alternante
+  const unsigned long readInterval = 1000; 
+  const unsigned long intervaloDisplay = 6000; 
   unsigned long currentMilliss = millis();
   sensorVibr.trocaDeOleo();
   sensorTemp.alertarCrise();
+
+   // Alterna entre temperatura e tempo de uso do óleo
+  if (currentMilliss - tempoDisplay >= intervaloDisplay) {
+    tempoDisplay = currentMilliss;
+    verTemperatura = !verTemperatura; // Alterna o estado
+  }
 
   if (currentMilliss - lastReadTime >= readInterval) {
     lastReadTime = currentMilliss;
@@ -239,9 +260,40 @@ void loop() {
     } else {
       digitalWrite(27, LOW);
     }
+     if(verTemperatura){
+     float temperatura = sensorTemp.medirTemp(); 
+        if (!isnan(temperatura)) { // Verifica se a leitura é válida
+            lcd.clear();
+            lcd.setCursor(0, 0);
+            lcd.print("Temp compressor: ");
+            lcd.setCursor(4, 1);
+            lcd.print(temperatura);
+            lcd.print(" C");
+        } else {
+            lcd.clear();
+            lcd.setCursor(0, 0);
+            lcd.print("Erro sensor!");
+          }
+     }
+     else{
 
+        uint tempoUsoOleo = sensorVibr.tempoUsoOleoExport();
+             if (!isnan(tempoUsoOleo)) { // Verifica se a leitura é válida
+            lcd.clear();
+            lcd.setCursor(0, 0);
+            lcd.print("Tempo Uso Oleo: ");
+            lcd.setCursor(4, 1);
+            lcd.print(tempoUsoOleo/1000);
+            lcd.print(" s");
+        } else {
+            lcd.clear();
+            lcd.setCursor(0, 1);
+            lcd.print("Erro sensor!");
+          }
+        }
+      } 
+    } 
+  
     // Serial.print("Tempo total do compressor ligado(s): ");
     // Serial.print(sensorVibr.tempoLigado() / 1000);
     // Serial.print("\n");
-  }
-}
