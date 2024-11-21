@@ -15,7 +15,33 @@ const char *WIFI_SSID = "Inteli.Iot"; // Nome da rede Wi-Fi
 const char *WIFI_PASS = "@Intelix10T#"; // Senha da rede Wi-Fi
 const char *DEVICE_LABEL = "sensor_compressor_g03"; // Rótulo do dispositivo no Ubidots
 const char *VARIABLE_LABEL1 = "tempo_ligado"; // Variável para tempo ligado
-const char *VARIABLE_LABEL2 = "temperatura"; // Variável para temperatura
+const char *VARIABLE_LABEL2 = "temperatura-1"; // Variável para temperatura
+const char *VARIABLE_LABEL3 = "estado_compressor"; // Variável para estado do compressor (ligado/desligado)
+const char *VARIABLE_LABEL4 = "troca_oleo_necessaria"; // Variável para alertar a necessidade de troca de óleo
+const char *BUTTON_VARIABLE = "registro_troca_oleo"; // Variável que indica quando o óleo foi trocado
+bool botaoUbidots = false;
+
+void callback(char *topic, byte *payload, unsigned int length) {
+  Serial.print("Message arrived [");
+  Serial.print(topic);
+  Serial.print("] ");
+  for (int i = 0; i < length; i++) {
+    Serial.print((char)payload[i]);
+  }
+
+  String message;
+  for (int i = 0; i < length; i++) {
+    message += (char)payload[i];
+  }
+
+  int state = message.toInt();
+  if (state == 1) {
+    botaoUbidots = true;
+  } else {
+    botaoUbidots = false;
+  }
+  Serial.println("");
+}
 
 // Classe para conexão e publicação no Ubidots
 class UbidotsConnector {
@@ -26,14 +52,17 @@ class UbidotsConnector {
     void iniciar() {
       // Conecta ao Wi-Fi e inicializa o Ubidots
       ubidots.connectToWifi(WIFI_SSID, WIFI_PASS);
+      ubidots.setCallback(callback);
       ubidots.setup();
       ubidots.reconnect();
+      ubidots.subscribeLastValue(DEVICE_LABEL, BUTTON_VARIABLE);
     }
 
     void conectar() {
       // Reconecta ao Ubidots caso a conexão caia
       if (!ubidots.connected()) {
         ubidots.reconnect();
+        ubidots.subscribeLastValue(DEVICE_LABEL, BUTTON_VARIABLE);
       }
       ubidots.loop();
     }
@@ -51,7 +80,6 @@ class SensorVibr {
     uint8_t sdaPin, sclPin; // Pinos de comunicação I2C
     float lastX = 0, lastY = 0, lastZ = 0; // Últimos valores de aceleração
     unsigned long lastVibrationTime = 0; // Momento da última vibração
-    bool compressorLigado = false; // Estado do compressor
     unsigned long tempoInicioLigado = 0; // Tempo em que o compressor foi ligado
     unsigned long tempoTotalLigado = 0; // Tempo total que o compressor esteve ligado
 
@@ -75,6 +103,8 @@ class SensorVibr {
 
   public:
     SensorVibr(uint8_t sda, uint8_t scl) : sdaPin(sda), sclPin(scl) {}
+
+    bool compressorLigado = false; // Estado do compressor
 
     void iniciar(uint8_t rangeG = 2) {
       // Inicializa o acelerômetro com o alcance configurado
@@ -141,6 +171,7 @@ class SensorTemp {
 
   public:
     void iniciar() {
+      sensor.begin();
       // Inicializa o sensor de temperatura
       if (!sensor.begin()) {
         Serial.println("Erro ao iniciar sensor de temperatura!");
@@ -172,6 +203,7 @@ class CompressorMaquina {
     unsigned long lastOilChangeTime = 0; // Tempo desde a última troca de óleo
     unsigned long oilChangeInterval = 10000; // Intervalo recomendado para troca de óleo
     uint8_t oilChangeButtonPin; // Pino do botão para troca de óleo
+    bool oilChangeNeed = false;
 
     float temperatureThreshold = 50.0; // Limite de temperatura
 
@@ -182,16 +214,20 @@ class CompressorMaquina {
       unsigned long currentTime = millis();
       unsigned long timeSinceLastChange = currentTime - lastOilChangeTime;
 
-      if (digitalRead(oilChangeButtonPin) == HIGH) {
+      if (digitalRead(oilChangeButtonPin) == HIGH || botaoUbidots == true) {
+        botaoUbidots = false;
         // Reseta o contador ao pressionar o botão de troca
         lastOilChangeTime = currentTime;
+        oilChangeNeed = false;
         digitalWrite(yellowLEDPin, LOW);
-        Serial.println("Troca de óleo realizada. Timer resetado.");
+        Serial.println("Troca de óleo realizada.");
       }
 
       if (timeSinceLastChange > oilChangeInterval) {
+        oilChangeNeed = true;
         // Acende o LED amarelo se a troca estiver atrasada
         digitalWrite(yellowLEDPin, HIGH);
+        Serial.println("Troca de óleo necessária!");
       }
     }
 
@@ -212,9 +248,17 @@ class CompressorMaquina {
 
     void iniciar() {
       // Inicializa sensores, LEDs e Wi-Fi
+      pinMode(greenLEDPin, OUTPUT);
+      pinMode(redLEDPin, OUTPUT);
+      pinMode(yellowLEDPin, OUTPUT);
+
+      pinMode(oilChangeButtonPin, INPUT);
+
       sensorVibr.iniciar();
       sensorTemp.iniciar();
       ubidots.iniciar();
+
+      lastOilChangeTime = millis();
     }
 
     void operar() {
@@ -227,6 +271,8 @@ class CompressorMaquina {
         ubidots.conectar();
         ubidots.publicar(VARIABLE_LABEL1, tempoLigado / 1000);
         ubidots.publicar(VARIABLE_LABEL2, temperatura);
+        ubidots.publicar(VARIABLE_LABEL3, sensorVibr.compressorLigado);
+        ubidots.publicar(VARIABLE_LABEL4, oilChangeNeed);
 
         checkOilChange();
         checkTemperature(temperatura);
