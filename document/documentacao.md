@@ -114,6 +114,9 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 2. **Dependência de Recursos Públicos**
    - Embora o IPT possua acesso a verbas, a dependência intrínseca de recursos públicos pode representar um problema, especialmente em momentos de instabilidade econômica e política no país, que podem acarretar em cortes de financiamento de verbas para ciência e tecnologia.
 
+3. **Equipamentos com Mau Funcionamento e Aparelhos Obsoletos**
+   - Alguns dos equipamentos utilizados no IPT podem ser obsoletos e exigem manutenções mais frequentemente. A falta de atualização constante pode prejudicar a competitividade da instituição no mercado brasileiro de pesquisas, principalmente porque labotatórios de pesquisa privados sofrem menos com equipamentos datatos e obsoletos e estão em constante atualização em seus equipamentos.
+
 #### Oportunidades (Opportunities)
 
 1. **Mercado da Indústria 4.0 em Expansão**
@@ -127,14 +130,15 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 
 #### Ameaças (Threats)
 
-1. **Alterações de Regulação no Campo Industrial**
+1. **Alterações de Regulação no Campo Industrial**  
    - Mudanças em regulamentações governamentais e normativas industriais podem acontecer, e afetam a maneira como o IPT opera e financia seus projetos. A necessidade de se adequar constantemente às novas regras pode gerar custos adicionais e não previstos no orçamento inicial de investimento financeiro e de tempo.
 
-2. **Equipamentos com Mau Funcionamento e Aparelhos Obsoletos**
-   - Alguns dos equipamentos utilizados no IPT podem ser obsoletos e exigem manutenções mais frequentemente. A falta de atualização constante pode prejudicar a competitividade da instituição no mercado brasileiro de pesquisas, principalmente porque labotatórios de pesquisa privados sofrem menos com equipamentos datatos e obsoletos e estão em constante atualização em seus equipamentos.
+2. **Dependência de Fornecedores Externos**  
+   - A necessidade de contar com fornecedores externos para insumos e componentes essenciais pode comprometer a continuidade dos projetos, especialmente em períodos de crise nas cadeias de suprimentos globais. A dependência de parceiros externos torna o IPT vulnerável a oscilações de mercado e limita sua capacidade de resposta rápida a demandas emergentes.
 
-3. **Concorrência com Outros Laboratórios de Pesquisa**
-   - O IPT enfrenta uma crescente concorrência tanto de instituições privadas quanto de laboratórios de pesquisa internacionais, que oferecer serviços com menos burocracia e maior agilidade, além de que podem estar tecnologicamente mais atualizados, com maior corpo acadêmico e acesso facilitado às inovações mais recentes do mercado.
+3. **Escassez de Mão de Obra Qualificada**  
+   - Com o avanço das tecnologias e o aumento da complexidade dos projetos, a disponibilidade de profissionais qualificados se torna cada vez mais limitada. A dificuldade em atrair e reter talentos pode impactar negativamente o desempenho dos projetos, colocando o IPT em uma posição de vulnerabilidade frente à alta demanda por especialistas no mercado.
+
 
 ### 3.1.3. Descrição da Solução a ser Desenvolvida (sprint 1)	
 
