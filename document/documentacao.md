@@ -46,6 +46,12 @@
 # <a name="c2"></a>2. Metodologia (sprint 3)
 &nbsp;&nbsp;&nbsp;&nbsp;A metodologia RM-ODP (Reference Model for Open Distributed Processing) é uma referência amplamente usada no desenvolvimento de sistemas distribuídos. Ela organiza o processo em diferentes perspectivas, ou "visões", que ajudam a tratar questões complexas de forma mais clara e estruturada. Para o projeto IoT desenvolvido no IPT, utilizamos as etapas dessa metodologia para garantir que o sistema atenda aos objetivos da organização e funcione de maneira eficiente e confiável.
 
+<div align="center">
+<sub>Figura X - Metodologia</sub><br>
+<img src="../assets/metodologia.png" width="80%" ><br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
 **Visão Empresarial**:
 Nesta etapa, foram definidos os objetivos principais do sistema e as diretrizes estratégicas que ele deve atender. Isso nos ajudou a garantir que o projeto estivesse alinhado às metas e necessidades do IPT.
 
