@@ -44,12 +44,24 @@
 &nbsp;&nbsp;&nbsp;&nbsp;Nossa solução propõe um sistema integrado de monitoramento em tempo real dos equipamentos do IPT, permitindo acompanhar variáveis como temperatura e ciclos de operação. Isso facilita a detecção rápida de falhas e a redução de inatividade, melhorando a eficiência operacional. O sistema otimiza a gestão de manutenção, reduzindo custos e evitando paradas prolongadas, garantindo maior estabilidade e continuidade na produção. Um diferencial da nossa solução é o fato de estar diretamente integrada com o sistema do IPT facilitando significativamente a implementação real do projeto.
 
 # <a name="c2"></a>2. Metodologia (sprint 3)
+&nbsp;&nbsp;&nbsp;&nbsp;A metodologia RM-ODP (Reference Model for Open Distributed Processing) é uma referência amplamente usada no desenvolvimento de sistemas distribuídos. Ela organiza o processo em diferentes perspectivas, ou "visões", que ajudam a tratar questões complexas de forma mais clara e estruturada. Para o projeto IoT desenvolvido no IPT, utilizamos as etapas dessa metodologia para garantir que o sistema atenda aos objetivos da organização e funcione de maneira eficiente e confiável.
 
-**Visão Empresarial**: Definição dos objetivos e diretrizes estratégicas que o sistema distribuído deve atender, alinhando-se às necessidades organizacionais.
-**Visão da Informação**: Estruturação das informações e dos dados que o sistema manipulará, com foco em consistência e integridade.
-**Visão Computacional**: Decomposição funcional em objetos distribuídos e definição das interações entre eles.
-**Visão de Engenharia**: Projeto da infraestrutura de suporte para a distribuição, considerando a comunicação e sincronização entre componentes.
-**Visão Tecnológica**: Escolha de tecnologias e padrões para assegurar a interoperabilidade e segurança do sistema.
+**Visão Empresarial**:
+Nesta etapa, foram definidos os objetivos principais do sistema e as diretrizes estratégicas que ele deve atender. Isso nos ajudou a garantir que o projeto estivesse alinhado às metas e necessidades do IPT.
+
+**Visão da Informação**:
+Aqui organizamos as informações e os dados que o sistema precisa manipular. O foco foi entender como esses dados seriam utilizados e garantir que fossem bem estruturados e consistentes.
+
+**Visão Computacional**:
+Nesta etapa, dividimos o sistema em partes menores, chamadas de "objetos", e definimos como eles interagem. Essa abordagem modular facilita tanto o desenvolvimento quanto futuras expansões.
+
+**Visão de Engenharia**:
+O foco foi planejar a infraestrutura necessária para que as partes do sistema pudessem se comunicar e funcionar juntas. Consideramos, por exemplo, como os componentes trocariam informações e se manteriam sincronizados.
+
+**Visão Tecnológica**:
+Por fim, escolhemos as ferramentas e tecnologias que seriam usadas para implementar o sistema. Essa etapa foi essencial para garantir que tudo funcionasse bem e de maneira segura.
+
+&nbsp;&nbsp;&nbsp;&nbsp;O uso da metodologia foi essencial para estruturar o desenvolvimento do projeto, garantindo que cada aspecto fosse abordado de forma clara e eficiente. As visões empresariais e tecnológicas permitiram alinhar o sistema aos objetivos estratégicos e escolher tecnologias adequadas, enquanto as visões da informação, computacional e de engenharia trouxeram organização, modularidade e uma infraestrutura robusta.
 
 # <a name="c3"></a>3. Desenvolvimento e Resultados 
 
