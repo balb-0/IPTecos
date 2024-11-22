@@ -33,19 +33,41 @@
 
 ## 1.1 Objetivos
 
-&nbsp;&nbsp;&nbsp;&nbsp;O objetivo geral do IPT com este projeto é criar um dispositivo de baixo custo capaz de monitorar, de forma contínua e independente da alocação de recursos, as condições dos equipamentos do Laboratório de Processos Metalúrgicos. Os objetivos específicos são: identificar os parâmetros críticos de monitoramento, como temperatura e horas de operação, desenvolver um dispositivo de baixo custo, implementar um sistema de alertas para notificar as equipes de manutenção sobre intervenções necessárias e avaliar a eficiência do dispositivo.
+&nbsp;&nbsp;&nbsp;&nbsp;O objetivo geral do IPT é criar um dispositivo de baixo custo capaz de monitorar, de forma contínua e independente da alocação de recursos, as condições dos equipamentos do Laboratório de Processos Metalúrgicos. Os objetivos específicos são: identificar os parâmetros críticos de monitoramento, como temperatura e horas de operação, desenvolver um dispositivo de baixo custo, implementar um sistema de alertas para notificar as equipes de manutenção sobre intervenções necessárias e avaliar a eficiência do dispositivo.
 
 ## 1.2 Proposta da solução
 
-&nbsp;&nbsp;&nbsp;&nbsp;Nossa proposta de solução visa o desenvolvimento de um sistema integrado para o monitoramento contínuo dos status dos equipamentos do IPT. Esse sistema será projetado para permitir o acompanhamento em tempo real de uma ampla gama de variáveis relacionadas às condições operacionais dos equipamentos, como temperatura e duração de cada ciclo de operação. Dessa forma, será possível identificar rapidamente qualquer indício de falha, além de antecipar a necessidade de intervenções de manutenção de maneira mais ágil e preventiva. A implementação desse sistema trará como principal benefício uma melhora significativa da eficiência operacional, minimizando o tempo de inatividade e reduzindo não só os custos de manutenção, mas também as interrupções na produção. Com o monitoramento em tempo real e a detecção precoce de problemas, será possível evitar que pequenos defeitos se transformem em falhas graves, que exigem reparos custosos e demorados. O resultado esperado com a adoção dessa solução é uma operação mais estável e eficiente, com menos interrupções e uma redução significativa nos custos relacionados à manutenção.
+&nbsp;&nbsp;&nbsp;&nbsp;Nossa proposta de solução visa o desenvolvimento de um sistema integrado para o monitoramento contínuo dos status dos equipamentos do IPT. Esse sistema será projetado para permitir o acompanhamento em tempo real de uma ampla gama de variáveis relacionadas às condições operacionais dos equipamentos, como temperatura, vibração e duração de cada ciclo de operação. Dessa forma, será possível identificar rapidamente qualquer indício de falha, além de antecipar a necessidade de intervenções de manutenção de maneira mais ágil e preventiva. A implementação desse sistema trará como principal benefício uma melhora significativa da eficiência operacional, minimizando o tempo de inatividade e reduzindo não só os custos de manutenção, mas também as interrupções na produção. Com o monitoramento em tempo real e a detecção precoce de problemas, será possível evitar que pequenos defeitos se transformem em falhas graves, que exigem reparos custosos e demorados. O resultado esperado com a adoção dessa solução é uma operação mais estável e eficiente, com menos interrupções e uma redução significativa nos custos relacionados à manutenção.
 
 ## 1.3 Justificativa
 
 &nbsp;&nbsp;&nbsp;&nbsp;Nossa solução propõe um sistema integrado de monitoramento em tempo real dos equipamentos do IPT, permitindo acompanhar variáveis como temperatura e ciclos de operação. Isso facilita a detecção rápida de falhas e a redução de inatividade, melhorando a eficiência operacional. O sistema otimiza a gestão de manutenção, reduzindo custos e evitando paradas prolongadas, garantindo maior estabilidade e continuidade na produção. Um diferencial da nossa solução é o fato de estar diretamente integrada com o sistema do IPT facilitando significativamente a implementação real do projeto.
 
 # <a name="c2"></a>2. Metodologia (sprint 3)
+&nbsp;&nbsp;&nbsp;&nbsp;A metodologia RM-ODP (Reference Model for Open Distributed Processing) é uma referência amplamente usada no desenvolvimento de sistemas distribuídos. Ela organiza o processo em diferentes perspectivas, ou "visões", que ajudam a tratar questões complexas de forma mais clara e estruturada. Para o projeto IoT desenvolvido no IPT, utilizamos as etapas dessa metodologia para garantir que o sistema atenda aos objetivos da organização e funcione de maneira eficiente e confiável.
 
-_Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvimento, citando o referencial teórico. Você deve apenas enunciar os métodos, sem dizer ainda como ele foi aplicado e quais resultados obtidos._
+<div align="center">
+<sub>Figura X - Metodologia</sub><br>
+<img src="../assets/metodologia.png" width="80%" ><br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+**Visão Empresarial**:
+Nesta etapa, foram definidos os objetivos principais do sistema e as diretrizes estratégicas que ele deve atender. Isso nos ajudou a garantir que o projeto estivesse alinhado às metas e necessidades do IPT.
+
+**Visão da Informação**:
+Aqui organizamos as informações e os dados que o sistema precisa manipular. O foco foi entender como esses dados seriam utilizados e garantir que fossem bem estruturados e consistentes.
+
+**Visão Computacional**:
+Nesta etapa, dividimos o sistema em partes menores, chamadas de "objetos", e definimos como eles interagem. Essa abordagem modular facilita tanto o desenvolvimento quanto futuras expansões.
+
+**Visão de Engenharia**:
+O foco foi planejar a infraestrutura necessária para que as partes do sistema pudessem se comunicar e funcionar juntas. Consideramos, por exemplo, como os componentes trocariam informações e se manteriam sincronizados.
+
+**Visão Tecnológica**:
+Por fim, escolhemos as ferramentas e tecnologias que seriam usadas para implementar o sistema. Essa etapa foi essencial para garantir que tudo funcionasse bem e de maneira segura.
+
+&nbsp;&nbsp;&nbsp;&nbsp;O uso da metodologia foi essencial para estruturar o desenvolvimento do projeto, garantindo que cada aspecto fosse abordado de forma clara e eficiente. As visões empresariais e tecnológicas permitiram alinhar o sistema aos objetivos estratégicos e escolher tecnologias adequadas, enquanto as visões da informação, computacional e de engenharia trouxeram organização, modularidade e uma infraestrutura robusta.
 
 # <a name="c3"></a>3. Desenvolvimento e Resultados 
 
@@ -58,9 +80,8 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 &nbsp;&nbsp;&nbsp;&nbsp;O IPT adota uma abordagem multidisciplinar em seus serviços tecnológicos, combinando diferentes áreas de conhecimento para oferecer consultoria e avaliações técnicas, com isenção e rigor técnico, além de realizar ensaios e análises em diferentes escalas, desde microscópica até equipamentos de grande porte, desenvolvendo métodos sob medida conforme a demanda dos clientes. Esses elementos permitem ao IPT desenvolver soluções tecnológicas completas e suporte para projetos em diferentes estágios, desde a concepção até a implementação, sempre alinhado às necessidades específicas de seus parceiros e clientes.</p>
 &nbsp;&nbsp;&nbsp;&nbsp;Quanto à concorrência, destaca-se outros institutos de pesquisa, universidades, e centros de inovação que também atuam no desenvolvimento tecnológico e prestação de serviços técnicos. Entre esses concorrentes estão instituições como o Instituto Nacional de Tecnologia (INT), a Embrapa (Empresa Brasileira de Pesquisa Agropecuária), o SENAI-CIMATEC, e universidades que possuem núcleos de pesquisa tecnológica, como USP, UNICAMP, e UFRJ.</p>
 &nbsp;&nbsp;&nbsp;&nbsp;O Instituto Nacional de Tecnologia (INT), ligado ao Ministério da Ciência, Tecnologia e Inovações, atua em várias áreas industriais, oferecendo soluções tecnológicas em setores como energia, materiais e meio ambiente. Assim como o IPT, o INT oferece serviços de inovação e desenvolvimento tecnológico, além de consultorias especializadas, o que cria uma competição direta em mercados como o de inovação aberta e transferência de tecnologia. A Embrapa, com foco na pesquisa agropecuária, é uma referência em soluções tecnológicas para o agronegócio. Embora o IPT não tenha um foco na agricultura, a Embrapa compete em áreas correlatas, como biotecnologia e desenvolvimento de materiais aplicados à agricultura, criando uma sobreposição em projetos interdisciplinares que envolvem essas áreas.</p>
+&nbsp;&nbsp;&nbsp;&nbsp;A Embrapa, com foco na pesquisa agropecuária, é uma referência em soluções tecnológicas para o agronegócio e segue um modelo de negócios híbrido, financiado principalmente pelo governo federal, mas que também estabelece parcerias estratégicas com empresas e instituições do setor agropecuário. Além de projetos de PD&I, a Embrapa atua na transferência de tecnologia para o agronegócio, oferecendo conhecimento técnico e desenvolvendo produtos e processos voltados para a sustentabilidade e aumento da produtividade. Embora o IPT não tenha um foco na agricultura, a Embrapa compete em áreas correlatas, como biotecnologia e desenvolvimento de materiais aplicados à agricultura, criando uma sobreposição em projetos interdisciplinares que envolvem essas áreas.</p>
 &nbsp;&nbsp;&nbsp;&nbsp;O SENAI-CIMATEC é uma das principais instituições de ensino e pesquisa aplicada do país, com forte atuação em tecnologia industrial, como automação, robótica, manufatura e energias renováveis. Por ter uma relação próxima com a indústria, o SENAI-CIMATEC disputa com o IPT projetos que envolvem inovação industrial e consultoria para o setor produtivo, impactando diretamente o mercado em que o IPT opera. </p>
-
-
 &nbsp;&nbsp;&nbsp;&nbsp;As universidades com núcleos de pesquisa tecnológica, como USP, UNICAMP e UFRJ, também são concorrentes relevantes, pois desenvolvem projetos de pesquisa aplicada em diversas áreas, além de terem infraestrutura de laboratórios e pesquisadores capacitados. Esses núcleos de pesquisa universitários oferecem serviços similares ao IPT, como desenvolvimento de novas tecnologias, ensaios laboratoriais e consultoria para empresas, o que pressiona a competitividade do IPT em projetos de inovação acadêmico-empresarial.</p>
 &nbsp;&nbsp;&nbsp;&nbsp;Tendo em vista isso, o mercado no qual o IPT está inserido demonstra-se extremamente concorrido e cada vez mais focado em inovação aberta, digitalização e sustentabilidade.Ao mesmo tempo, o mercado está migrando para modelos de colaboração com empresas, startups e universidades em ecossistemas de inovação cada vez mais valorizados. O IPT precisa se adaptar às novas tecnologias emergentes, como inteligência artificial, big data e internet das coisas (IoT), além de priorizar soluções voltadas para sustentabilidade e eficiência energética. Logo, investir na expansão de parcerias, no desenvolvimento de novas tecnologias e na capacitação de profissionais, para manter sua relevância e competitividade frente a instituições de peso como INT, Embrapa, SENAI-CIMATEC e as principais universidades brasileiras torna-se essencial para esse mercado.</p>
 
@@ -149,13 +170,16 @@ _Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvi
 &nbsp;&nbsp;&nbsp;&nbsp;A solução proposta envolve o desenvolvimento de um dispositivo de baixo custo, capaz de monitorar de forma automatizada as condições operacionais dos equipamentos, independentemente de estarem em uso. Este sistema visa monitorar variáveis críticas, como temperatura, vibração e tempo de uso, permitindo a detecção de falhas ou a necessidade de manutenção preventiva, antes que os problemas causem falhas maiores ou paradas inesperadas.
 
 #### 3.1.3.3 Como a solução proposta deverá ser utilizada
-&nbsp;&nbsp;&nbsp;&nbsp;A solução será implementada como um sistema de monitoramento integrado aos equipamentos, funcionando de maneira contínua e coletando dados em tempo real. As informações serão transmitidas para uma central de controle, onde alertas e relatórios de manutenção serão gerados automaticamente. O sistema deverá ser de fácil integração com os sistemas já existentes, com uma interface amigável para o acompanhamento pelos técnicos e engenheiros.
+&nbsp;&nbsp;&nbsp;&nbsp;A solução será implementada como um sistema de monitoramento integrado aos equipamentos,a partir de um dispositivo IoT, funcionando de maneira contínua e coletando dados em tempo real, como a medição do tempo de uso de cada máquina e do tempo entre as  trocas de óleo. Também serão usados sensores de monitoramento de temperatura, vibração(acelerômetro) e movimentação(sensor Ultrasônico)  para registar e enviar as informações para uma central de controle, onde alertas e relatórios de manutenção serão gerados automaticamente. O sistema deverá ser instalado pelos próprios engenheiros do IPT e  ser de fácil integração com os sistemas já existentes, com uma interface amigável para o acompanhamento pelos técnicos e engenheiros.
+
 
 #### 3.1.3.4 Quais os benefícios trazidos pela solução proposta
 &nbsp;&nbsp;&nbsp;&nbsp;Os benefícios esperados da solução proposta são diversos. Em primeiro lugar, haverá uma significativa redução dos custos operacionais, já que o monitoramento automatizado permitirá a realização de manutenções preventivas, evitando falhas inesperadas e, consequentemente, prolongando a vida útil dos equipamentos. Além disso, a eficiência operacional será aumentada, pois o monitoramento contínuo garantirá maior disponibilidade dos equipamentos, reduzindo o tempo de inatividade. Outro benefício importante é a melhoria na tomada de decisões, que será baseada em dados coletados em tempo real sobre o estado dos equipamentos, o que possibilitará uma gestão mais eficaz dos recursos. Por fim, a solução também contribuirá para aumentar a segurança no ambiente de trabalho, ao detectar falhas antecipadamente, prevenindo acidentes e garantindo a segurança dos operadores.
 
 #### 3.1.3.5 Qual será o critério de sucesso e qual medida será utilizada para o avaliar
-&nbsp;&nbsp;&nbsp;&nbsp;O sucesso do projeto será alcançado se a solução proposta for capaz de monitorar continuamente os equipamentos do laboratório de processos metalúrgicos, solucionando de maneira eficaz os problemas relacionados à manutenção e disponibilidade dos equipamentos. Para medir esse sucesso, será fundamental utilizar indicadores de satisfação dos operadores e técnicos, verificando se o sistema automatizado melhora a experiência de uso e gestão dos equipamentos. Além disso, será considerada a redução de falhas e interrupções frequentes, que anteriormente impactavam a operação devido à falta de monitoramento adequado. A implementação bem-sucedida será confirmada pela capacidade da solução em prevenir erros, aumentar a eficiência e prolongar a vida útil dos equipamentos, garantindo a disponibilidade contínua para os projetos e ensaios realizados no laboratório.
+&nbsp;&nbsp;&nbsp;&nbsp;O sucesso do projeto será alcançado se a solução proposta monitorar continuamente os equipamentos do laboratório de processos metalúrgicos, resolvendo eficazmente problemas de manutenção e disponibilidade. Para medir esse sucesso, serão utilizados indicadores como MTBF (Mean Time Between Failures - Tempo Médio Entre Falhas) e MTTR (Mean Time To Repair - Tempo Médio de Reparação). O MTBF indica o tempo médio entre duas falhas consecutivas, e seu aumento refletirá maior confiabilidade e menos interrupções dos equipamentos. Já o MTTR representa o tempo médio para reparar um equipamento após uma falha, e sua redução demonstrará maior eficiência na manutenção, minimizando o tempo de inatividade.
+
+Além desses, outros indicadores de sucesso incluem a satisfação dos operadores e técnicos, a redução de falhas e interrupções frequentes, a melhoria da eficiência operacional com maior disponibilidade dos equipamentos, o prolongamento da vida útil dos equipamentos por meio de manutenção preventiva e o aumento da segurança no ambiente de trabalho ao detectar falhas antecipadamente. A implementação bem-sucedida será confirmada pela capacidade da solução em prevenir erros, aumentar a eficiência e garantir a disponibilidade contínua dos equipamentos para os projetos e ensaios no laboratório. As métricas MTBF e MTTR serão essenciais para quantificar esses benefícios e monitorar o desempenho do sistema de monitoramento ao longo do tempo.
 
 ### 3.1.4. Value Proposition Canvas (sprint 1)	
 
@@ -193,10 +217,11 @@ A redução de paradas inesperadas significa que os processos laboratoriais pode
 
 ##### Customer Jobs(Tarefas do cliente)
 
-1. Monitoramento do estado e da vida útil para evitar falhas e minimizar paradas
-A principal função do sistema de IoT é monitorar o estado e o desempenho dos equipamentos continuamente, fornecendo alertas quando o desempenho começa a cair ou se aproxima do fim da vida útil. Isso permite que intervenções sejam realizadas antes de qualquer falha, minimizando paradas inesperadas e maximizando o tempo produtivo das máquinas.
-2. Cumprimento de requisitos de manutenção preventiva e regulatórios
-Muitos equipamentos de laboratório estão sujeitos a regulamentos rigorosos quanto à manutenção e operação, especialmente quando usados em pesquisas críticas. A solução de IoT garante que os equipamentos estejam sempre dentro dos padrões operacionais exigidos, gerando relatórios que facilitam o cumprimento das normas de manutenção preventiva e regulatória.
+1. Realizar monitoramentos manuais para avaliar o estado e a vida útil dos equipamentos, com o objetivo de evitar falhas e minimizar paradas. Sem a tecnologia de IoT, a equipe de manutenção precisa fazer inspeções manuais periódicas e depender de ciclos predefinidos para programar intervenções. Esse processo é mais lento e muitas vezes resulta em paradas inesperadas devido a falhas não detectadas a tempo.
+
+2. Cumprir os requisitos de manutenção preventiva e regulatórios com processos manuais. Muitos laboratórios têm obrigações de manter registros atualizados de manutenção para atender a normas regulatórias. Sem uma solução automatizada, esses registros e o cumprimento de normas dependem de relatórios manuais e inspeções, o que consome tempo e pode deixar lacunas nas manutenções programadas.
+
+
 #### 2. Value Map (Mapa de Valor):
 ##### Pain relievers(Aliviadores de Dores)
 1.  Planejamento preciso para substituições ou reparos com base em dados reais
@@ -299,7 +324,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 #### 3.1.6.1 Informações gerais sobre a empresa / organização
 
-&nbsp;&nbsp;&nbsp;&nbsp;O Instituto de Tecnologia e Liderança (Inteli), pessoa jurídica de direito privado, está localizada na Av. Prof. Almeida Prado, 520 - Butantã, São Paulo - SP, 05508-070, e inscrita no CNPJ/MF sob o nº 28.226.170/0001-08. A equipe IPTecos valoriza a privacidade e a segurança dos dados de todos os parceiros, colaboradores e usuários relacionados ao projeto desenvolvido.
+&nbsp;&nbsp;&nbsp;&nbsp;O Instituto de Tecnologia e Liderança (Inteli), pessoa jurídica de direito privado, está localizada na Av. Prof. Almeida Prado, 520 - Butantã, São Paulo - SP, 05508-070, e inscrita no CNPJ/MF sob o nº 28.226.170/0001-08. O INTELI, em parceria com o IPT, valoriza a privacidade e segurança dos dados no projeto desenvolvido pelo time IPTecos, garantindo que o tratamento de dados pessoais seja realizado com respeito e em conformidade com a LGPD. Esse compromisso com a segurança dos dados é um dos princípios que guiam nossas práticas de coleta, armazenamento e processamento no projeto. A equipe IPTecos valoriza a privacidade e a segurança dos dados de todos os parceiros, colaboradores e usuários relacionados ao projeto desenvolvido.
 
 #### 3.1.6.2 Informações sobre o tratamento de dados
 
@@ -347,11 +372,11 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 #### 3.1.6.13 Informações de contato do Data Protection Officer (DPO) ou encarregado de proteção de dados da organização
 
-&nbsp;&nbsp;&nbsp;&nbsp;O IPTecos está comprometido com a transparência e a proteção dos dados pessoais de seus usuários, clientes, parceiros e fornecedores. Para garantir que todos os processos relacionados ao tratamento de dados pessoais estejam em conformidade com a Lei Geral de Proteção de Dados (LGPD), é possível o contato com o Encarregado de Proteção de Dados (Data Protection Officer - DPO), responsável por supervisionar todas as atividades relacionadas ao tratamento de dados pessoais, assegurando que a conformidade com as leis de proteção de dados aplicáveis, e atuando como ponto de contato entre o IPTecos, os titulares dos dados e a Autoridade Nacional de Proteção de Dados (ANPD).
+&nbsp;&nbsp;&nbsp;&nbsp;O IPTecos está comprometido com a transparência e a proteção dos dados pessoais de seus usuários, clientes, parceiros e fornecedores. Todos os processos de tratamento de dados pessoais são realizados em conformidade com a Lei Geral de Proteção de Dados (LGPD), sendo supervisionados pelo Encarregado de Proteção de Dados (Data Protection Officer - DPO) do INTELI. O DPO é responsável por assegurar o cumprimento das normas de proteção de dados e atua como ponto de contato entre o IPTecos, os titulares dos dados e a Autoridade Nacional de Proteção de Dados (ANPD).
 
-&nbsp;&nbsp;&nbsp;&nbsp;Para entrar em contato com o DPO, o titular dos dados pode enviar um e-mail para parcerias@inteli.edu.br, detalhando o motivo do contato e fornecendo informações suficientes para que seja possível identificar os dados nos sistemas e atender à solicitação de forma eficiente. O DPO estará à disposição para esclarecer dúvidas, receber reclamações ou sugestões, e tratar de quaisquer questões relacionadas à proteção de dados pessoais.
+&nbsp;&nbsp;&nbsp;&nbsp;Para qualquer questão relacionada à proteção de dados, o titular pode entrar em contato com o DPO por meio do e-mail parcerias@inteli.edu.br, especificando o motivo da solicitação e fornecendo informações que permitam a identificação dos dados nos sistemas. As respostas serão encaminhadas em até 15 dias úteis.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Reforça-se, por fim, o compromisso do IPTecos com a privacidade e a segurança dos dados pessoais coletados, de forma que o time se coloca à disposição para ajudar em qualquer questão relacionada à proteção desses dados.
+&nbsp;&nbsp;&nbsp;&nbsp;Por fim, reforçamos nosso compromisso com a privacidade e segurança dos dados pessoais coletados. O time IPTecos permanece à disposição para esclarecer dúvidas e atender às solicitações dos titulares de dados, visando garantir a conformidade com a LGPD e a proteção dos direitos dos usuários.
 
 ### 3.1.7. Bill of Material (BOM)
 
@@ -364,9 +389,44 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 </div>
 
 **Para o protótipo do compressor:**  
+
+### 1. Circuito Integrado
+- **ESP32**  
+  - **Descrição**: Microcontrolador com conectividade Wi-Fi e Bluetooth.  
+
+### 2. Diversos
+- **Sensor térmico (DHT22)**  
+  - **Descrição**: Sensor de temperatura e umidade de alta precisão.  
+
+- **Acelerômetro (WH-616)**  
+  - **Descrição**: Sensor de aceleração em três eixos, utilizado para monitoramento de vibrações.  
+
+### 3. Custos Diversos
+- **Chave Táctil (6x6x5 mm)**  
+  - **Descrição**: Botão de pressão utilizado para acionamento de funções.  
+
+- **LED Verde 5mm**  
+  - **Descrição**: LED para indicação visual de funcionamento.  
+
+- **LED Vermelho 5mm**  
+  - **Descrição**: LED para indicação visual de desligamento.  
+
+- **LED Amarelo 5mm**  
+  - **Descrição**: LED para indicação de status de atenção.  
+
+- **Resistor 10K Ω**  
+  - **Descrição**: Resistor utilizado para controle de corrente em circuitos.  
+
+- **Resistor 330 Ω**  
+  - **Descrição**: Resistor utilizado para limitar a corrente em LEDs.  
+
+- **Chave Táctil (6x6x5 mm)**  
+  - **Descrição**: Botão de pressão adicional para funcionalidades diversas.  
+
 &nbsp;&nbsp;&nbsp;&nbsp;A BOM do protótipo de compressor destaca o ESP32 como componente central, que oferece capacidade de conectividade e processamento para o projeto. O sensor térmico (DHT22) e o acelerômetro (WH-616) adicionam funcionalidades críticas para monitoramento e controle das variáveis de temperatura e aceleração, elementos importantes para o desenvolvimento de um compressor inteligente. Esses componentes formam a base para um sistema que pode monitorar em tempo real o desempenho do compressor, identificando possíveis falhas ou variações de funcionamento que necessitem de ajustes. O valor total estimado permite que a equipe tenha uma visão clara do investimento necessário para o protótipo, garantindo que o projeto permaneça dentro do orçamento.
 
 &nbsp;&nbsp;&nbsp;&nbsp;A lista de custos diversos é composta por componentes menores, como LEDs de diferentes cores e resistores, que são fundamentais para a construção de circuitos e indicadores visuais de status do dispositivo. Esses itens, mesmo que sejam de baixo custo, contribuem para a construção do protótipo, já que permitem verificar o estado de operação do compressor em diferentes condições.
+
 
 <div align="center">
 <sub>Figura X - Bill of Material - Prensa (BOM) </sub><br>
@@ -375,6 +435,38 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 </div>
 
 **Para o protótipo da prensa:**  
+
+
+### 1. Circuito Integrado
+- **ESP32**  
+  - **Descrição**: Microcontrolador com conectividade Wi-Fi e Bluetooth.  
+
+### 2. Diversos
+- **Sensor Ultrassônico (HC-SR04)**  
+  - **Descrição**: Sensor de distância, utilizado para monitoramento de movimentação da prensa.  
+
+### 3. Custos Diversos
+- **Chave Táctil (6x6x5 mm)**  
+  - **Descrição**: Botão de pressão utilizado para acionamento de funções.  
+
+- **LED Verde 5mm**  
+  - **Descrição**: LED para indicação visual de funcionamento.  
+
+- **LED Vermelho 5mm**  
+  - **Descrição**: LED para indicação visual de desligamento.  
+
+- **LED Amarelo 5mm**  
+  - **Descrição**: LED para indicação de status de atenção.  
+
+- **Resistor 10K Ω**  
+  - **Descrição**: Resistor utilizado para controle de corrente em circuitos.  
+
+- **Resistor 330 Ω**  
+  - **Descrição**: Resistor utilizado para limitar a corrente em LEDs.  
+
+- **Chave Táctil (6x6x5 mm)**  
+  - **Descrição**: Botão de pressão adicional para funcionalidades diversas.  
+
 &nbsp;&nbsp;&nbsp;&nbsp;A BOM do protótipo de prensa também conta com o ESP32 como núcleo de controle, provendo capacidade de processamento e conectividade para a solução IoT. Além disso, o sensor ultrassônico (HC-SR04) é um elemento importante para esse tipo de protótipo, pois permite a medição precisa de distâncias, o que pode ser essencial para o monitoramento de deslocamentos ou do estado da prensa em operação. Esses componentes, juntos, formam a base para um protótipo eficiente e funcional, capaz de realizar o monitoramento automatizado da operação da prensa, contribuindo para a segurança e precisão do equipamento.
 
 &nbsp;&nbsp;&nbsp;&nbsp;A lista de custos diversos é composta por componentes menores, como LEDs de diferentes cores e resistores, que são fundamentais para a construção de circuitos e indicadores visuais de status do dispositivo. Esses itens, mesmo que sejam de baixo custo, contribuem para a construção do protótipo, já que permitem verificar o estado de operação do compressor em diferentes condições.
@@ -617,22 +709,66 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 
 &nbsp;&nbsp;&nbsp;&nbsp; Dessa forma, a definição dos requisitos não funcionais é importante para garantir que nossa solução não apenas funcione, mas também cumpra os padrões de eficiência, compatibilidade, usabilidade, confiabilidade, segurança, manutenibilidade e portabilidade. Esses requisitos são importante para definir a qualidade do sistema, tornando-o mais eficiente.
 
-### 3.3.4. Arquitetura da Solução (sprint 3)
+### 3.3.4. Arquitetura da Solução
+
+&nbsp;&nbsp;&nbsp;&nbsp;A arquitetura de solução define a estrutura e a organização dos componentes de um sistema para atender aos requisitos de um projeto. No contexto atual, em que se desenvolveu dois dispositivo IoT para monitoramento de máquinas, a arquitetura de solução especifica os elementos essenciais para capturar, processar e transmitir dados das máquinas monitoradas até um _dashboard_ remoto. Essa estrutura permite uma comunicação eficiente entre os sensores, microcontroladores e sistemas de comunicação, garantindo que as informações das máquinas sejam coletadas em tempo real, transmitidas via protocolo MQTT e apresentadas ao usuário final em uma interface intuitiva. Dessa forma, a arquitetura visa não só monitorar as condições das máquinas, mas também facilitar intervenções rápidas e embasadas quando necessário.
+
+<div align="center">
+<sub>Figura X - Arquitetura de Solução</sub>
+<img src="/assets/Arquitetura_de_Solução_02.png">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<br>
 
 _Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link do vídeo)_
 
-_Descreva a arquitetura técnica da solução de forma detalhada (visão de arquitetura).
+&nbsp;&nbsp;&nbsp;&nbsp;A arquitetura da solução consiste em uma rede de sensores conectados a dispositivos de monitoramento, configurados para observar o funcionamento de duas máquinas: um compressor e uma prensa. Cada máquina possui seu próprio condicionador de sinal, que coleta e processa dados de diferentes sensores antes de transmitir essas informações para um sistema central de monitoramento.
 
-Justifique como a arquitetura suporta os requisitos funcionais e não funcionais.
+&nbsp;&nbsp;&nbsp;&nbsp;O condicionador de sinal do compressor conta com sensores de temperatura e vibração, que detectam variações térmicas no ambiente e mudanças de vibração no equipamento, indicando possíveis problemas ou necessidade de manutenção. Similarmente, o condicionador de sinal da prensa é equipado com um sensor de distância, que mede a posição do pistão, ajudando a avaliar o ciclo de operação da máquina. Em ambos os casos, os sinais dos sensores são amplificados por uma antena, aumentando o alcance do sinal dos microcontroladores, que servem como o núcleo dos condicionadores, processando dados e gerenciando as operações de comunicação com o restante da rede.
 
-O diagrama de arquitetura deve:_
-- _Mostrar microcontroladores, incluindo descrições de sua função no sistema (por exemplo: "Irá processar o sinal dos sensores a cada X minutos")_
-- _Mostrar sensores, incluindo descrição de função e especificações técnicas do tipo de informação que será coletada_
-- _Mostrar apresentadores de informação (displays), incluindo descrição de que tipo de informação será apresentada (por exemplo, "Mostrar temperatura dos sensores")_
-- _Mostrar atuadores, caso existam na solução, incluindo descrições do que irão acionar (por exemplo, "Ligar motor de irrigação durante x minutos")_
-- _Mostrar o broker MQTT e o dashboard que é a interface do usuário_
-- _Mostrar ligações entre os elementos (com fio ou sem fio) – incluindo conexões com sensores e atuadores, conexão com WiFi, entre outros_
+&nbsp;&nbsp;&nbsp;&nbsp;Cada condicionador possui sua própria fonte de energia, composta por carregadores, conversores e baterias para garantir a autonomia do sistema. Além disso, os condicionadores também possuem dispositivos de entrada, que indicam o status de troca de óleo, e dispositivos de saída, como LEDs e displays LCD, para informar o status das operações e exibir as leituras dos sensores em tempo real.
 
+&nbsp;&nbsp;&nbsp;&nbsp;A comunicação entre os condicionadores e o sistema central ocorre via protocolo MQTT, um padrão em IoT que facilita a transmissão de dados em redes com largura de banda limitada. Os dados processados pelos microcontroladores são enviados para um servidor web utilizando o broker MQTT, a camada de comunicação que atua como intermediária, garantindo que as informações sejam entregues aos servidores de forma eficiente. O servidor, hospedado na plataforma Ubidots, recebe, armazena e processa os dados, disponibilizando-os em um banco de dados e visualizando-os em um dashboard acessível ao cliente.
+
+&nbsp;&nbsp;&nbsp;&nbsp;O banco de dados Ubidots armazena informações críticas sobre o status e a identificação dos dispositivos, permitindo ao cliente acessar relatórios e análises históricas. O dashboard é uma interface visual que permite monitorar o status das máquinas em tempo real, facilitando o gerenciamento remoto. Os dados exibidos no dashboard incluem leituras dos sensores e notificações de possíveis falhas ou necessidades de manutenção. Caso o cliente precise fazer ajustes ou enviar comandos, essas instruções podem ser transmitidas de volta ao sistema usando o protocolo MQTT, fechando o ciclo de comunicação e controle. Essa arquitetura proporciona uma solução completa de monitoramento remoto para equipamentos industriais, garantindo eficiência e manutenção preditiva.
+
+&nbsp;&nbsp;&nbsp;&nbsp;A arquitetura da solução foi projetada para atender a uma série de requisitos funcionais e não funcionais que garantem o desempenho, a usabilidade e a segurança do sistema de monitoramento. Para detalhar essa relação entre os requisitos e a estrutura técnica, foram criadas tabelas que associam cada componente arquitetural aos objetivos específicos do sistema. Essas tabelas ajudam a evidenciar como cada elemento da arquitetura contribui para alcançar os objetivos do projeto, garantindo tanto a funcionalidade esperada quanto a confiabilidade e a facilidade de uso da solução.
+
+<div align="center">
+<sub>Tabela X - Relação Arquitetura x Requisitos Funcionais</sub>
+</div>
+
+| Requisitos Funcionais | Motivação |
+|-----------------------|-----------|
+| **RF01**              | A arquitetura possui sensores de temperatura que realizam leituras em tempo real e enviam os dados para um servidor via MQTT, com exibição através do Ubidots. Isso possibilita a visualização contínua da temperatura no dashboard, atendendo ao requisito de monitoramento em tempo real. |
+| **RF02**              | A arquitetura inclui dispositivos de saída (LEDs) que podem ser ativados quando a temperatura ultrapassa um limite definido, possibilitando alertas visuais conforme necessário. |
+| **RF03**              | A arquitetura é composta por microcontroladores conectados a uma camada de comunicação MQTT e banco de dados Ubidots, permitindo que os dados coletados sejam armazenados e posteriormente enviados ao servidor, atendendo ao requisito de registro e armazenamento dos dados de operação. |
+| **RF04**              | A solução inclui um _dashboard_ que permite a visualização dos dados de operação de forma gráfica e com destaque para alertas, atendendo ao requisito de apresentar o _status_ dos equipamentos. |
+| **RF05**              | O Ubidots oferece a possibilidade de exportação de dados, que pode ser configurada para gerar relatórios de desempenho em formato CSV, satisfazendo o requisito de exportação de relatórios. |
+| **RF06**              | A arquitetura prevê o uso de um _dashboard_ para monitoramento e controle, no qual técnicos autorizados podem ajustar o limite de temperatura e registrar essas mudanças para garantir a rastreabilidade, atendendo ao requisito de configuração de limites por usuários autorizados. |
+<div align="center">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<br>
+
+<div align="center">
+<sub>Tabela X - Relação Arquitetura x Requisitos Não Funcionais</sub>
+</div>
+
+| Requisitos Não Funcionais | Motivação |
+|--------------------------|----------------------------------------|
+| **RNF01**                | A arquitetura inclui um _dashboard_ (Ubidots) que permite o acesso ao manual de instruções com imagens claras, o que auxilia parceiros do projeto a compreender o sistema e utilizar o equipamento corretamente. |
+| **RNF02**                | O _dashboard_ Ubidots, por causa da interface intuitiva que possui, facilita o monitoramento das máquinas e melhora a experiência do usuário. Testes com novos usuários podem comprovar a facilidade de uso e acessibilidade do sistema. |
+| **RNF03**                | A arquitetura contempla armazenamento em banco de dados Ubidots, o qual já possui medidas de segurança para garantir a proteção cibernética dos dados. Além disso, todo processo de coleta de dados realizado na arquitetura é pensado mediante a [política de privacidade](#316-política-de-privacidade-de-acordo-com-a-lgpd) já introduzida. |
+| **RNF04**                | A solução utiliza microcontroladores e, portanto, _firmware_ com código fonte de autoria própria, além de uma camada de comunicação que envolve protocolos e sistemas interconectados. Em relação a esses aspectos da arquitetura, o código fonte está disponibilizado e bem documentado no caminho [`src/firmware/`](/src/firmware/). |
+| **RNF05**                | A arquitetura é configurada para monitoramento contínuo tanto via dispositivo IoT, quanto via aplicação _web_ que utiliza MQTT e Ubidots, o que permite ao sistema o alcance da disponibilidade necessária. O monitoramento prolongado pode comprovar a confiabilidade da solução em atender esse requisito. |
+<div align="center">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, a arquitetura da solução foi pensada para integrar tecnologia IoT e monitoramento remoto de forma eficiente, atendendo a uma variedade de requisitos funcionais e não funcionais essenciais para o gerenciamento de equipamentos industriais. Com o uso de sensores específicos, microcontroladores, protocolo MQTT e a plataforma Ubidots, a solução possibilita o monitoramento em tempo real, armazenamento seguro de dados e geração de alertas visuais, garantindo tanto a disponibilidade das informações quanto a usabilidade da interface para o cliente. A estrutura modular e a compatibilidade com processos de análise de dados, bem como a documentação nítida e acessível, contribuem para a escalabilidade e manutenção do sistema, proporcionando uma experiência de usuário confiável e amigável. Assim, a arquitetura cumpre seu papel ao facilitar a manutenção preditiva e o controle remoto, promovendo uma melhor gestão dos equipamentos monitorados.
 
 ### 3.3.5. Arquitetura do Protótipo(sprint 4)	
 
@@ -740,14 +876,67 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 &nbsp;&nbsp;&nbsp;&nbsp;A construção e os testes do dispositivo IoT para monitoramento do compressor demonstraram sua eficácia em captar informações críticas para a manutenção preditiva do equipamento. Através da verificação dos sensores de vibração e temperatura, é possível validar se o dispositivo opera conforme o esperado, detectando tanto o tempo de funcionamento do compressor quanto as condições de hiperaquecimento que exigem atenção. Dessa forma, o dispositivo previne falhas inesperadas, mas também contribui para a longevidade do equipamento, otimizando a rotina de manutenção e aprimorando a eficiência operacional
 
 ### 3.4.3. Protótipo do Projeto com MQTT e I2C (sprint 3)	
+&nbsp;&nbsp;&nbsp;&nbsp; Nessa fase do projeto, o objetivo foi a finalização do protótipo físico e a conexão com uma interfe por meio do protocolo MQTT (Message Queuing Telemetry Transport),um protocolo leve de comunicação projetado para dispositivos de baixo consumo e redes com largura de banda limitada que é amplamente utilizado para troca eficiente de mensagens entre dispositivos conectados. Isso tudo conectado a um broker MQTT que é o componente central de um sistema MQTT. Ele atua como um intermediário responsável por receber todas as mensagens de publicadores e encaminhá-las para os assinantes apropriados, ou seja, o broker o "núcleo" que conecta os dispositivos em uma rede IoT.<br>
+&nbsp;&nbsp;&nbsp;&nbsp; Nesse projeto, foi utilizado o O Ubidots, uma plataforma de Internet das Coisas (IoT) baseada em nuvem que permite a coleta, análise, visualização e gerenciamento de dados provenientes de dispositivos conectados. Ele fornece ferramentas para criar dashboards, alertas e aplicativos para monitorar e interagir com dispositivos IoT. O Ubidots utiliza o protocolo MQTT para receber e enviar dados.O broker MQTT é integrado na infraestrutura do Ubidots e ao publicar ou assinar tópicos MQTT no Ubidots,o dispositivo está se conectando a um broker MQTT gerenciado pela própria plataforma.</br>
+&nbsp;&nbsp;&nbsp;&nbsp; Na interface do Ubidots foram configurados dois deashboards, um para o dispositivo IoT da prensa e outro para o dispositivo do compressor, com o objetivo de melhorar a visuação dos dados coletados para cada máquina. As imagens dos protótipos físicos desenvolvidos estão abaixo, sendo possível observar a disposição dos elementos no protoboard.
 
-_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema. <br>
-Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo. A tabela a seguir serve como exemplo._
+#### Dispositivo IoT para monitoramento da prensa
+
+&nbsp;&nbsp;&nbsp;&nbsp; O dispositivo abaixo permite ao usuário obeservar,por meio do display lcd,  o estado da prensa, se está ligada ou desligada, bem como o tempo de uso do óleo.
+
+<div align="center">
+<sub>Figura X - Protótipo físico IoT prensa </sub><br>
+<img src="../assets/prototipoFisicoPrensa.jpeg" alt="Protótipo físico prensa" width="70%"/>
+</a><br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+**Dashboard prensa**</br>
+&nbsp;&nbsp;&nbsp;&nbsp; O dashboard da prensa permite ao usuário compreender o estado no qual a prensa se encontra, sem precisar se deslocar até o local. Nele é possível observar se a máquina está ligada ou não, e se ele precisa realizar a troca de óleo ou não. O dashboard possibilita também registrar se o óleo foi trocado, resetando o tempo de uso. O dashboard conta também com um gráfico que registra a variação da distância da prensa ao longo do tempo.
+
+<div align="center">
+<sub>Figura X - Dashboard prensa </sub><br>
+<img src="../assets/dashboardPrensa.jpg" alt="Dashboard prensa" width="70%"/>
+</a><br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
 
 **#** | **Configuração do ambiente** | **Ação do usuário** | **Resposta esperada do sistema** 
 |----------|----------|----------|----------|
-|01|ex. precisa de um computador conectado na interface, dois ou mais dispositivos que simulem o posicionamento de um item X no espaço físico etc. | ex. usuário logado busca a localização do item X, que está ativo e operando normalmente | ex. interface do sistema acessa os dados da última localização registrada do item X e apresenta, constando local e horário de última atualização | 
+|01|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT da prensa está ligado a corretamente a prensa|O usuário acessa a interface e procura pelo estado da prensa| O dashboard deve apresensar um indicador em cor vermelha ou verde, simbolizando se a máquina está desligada ou ligada.  
+|02|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT da prensa está ligado a corretamente a prensa|O usuário acessa a interface e checa se o há a necessidade de trocar o óleo| O dashboard deve apresensar um indicador em cor amarela se houver necessidade de troca de óleo e branco caso não houver. 
+|03|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT da prensa está ligado a corretamente a prensa|O usuário acessa a interface após a troca de óleo ser realizada para resetar o tempo e clica no botão de registro de troca| O indicador de registro de troca de óleo deve sair da cor amarela e voltar para a cor branca.
+|04|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT da prensa está ligado a corretamente a prensa|O usuário acessa a interface para checar a variação do da distância da prensa| O gráfico do dashboard deve apresentar a variação ao longo do tempo da distância da prensa na tela.****
 
+#### Dispositivo IoT para monitoramento do compressor
+&nbsp;&nbsp;&nbsp;&nbsp; O dispositivo IoT abaixo permite ao usuário observar, por meio do display lcd, a temperatura registrada pelo compressor, bem como o tempo de uso do óleo.
+
+<div align="center">
+<sub>Figura X - Protótipo físico IoT compressor </sub><br>
+<img src="../assets/prototipoFisicoCompressor.jpeg" alt="Protótipo físico compressor" width="70%"/>
+</a><br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+**Dashboard Compressor** </br>
+&nbsp;&nbsp;&nbsp;&nbsp; O dashboard do compressor permite ao usuário compreender o estado no qual a ele se encontra, sem precisar se deslocar até o local. Nele é possível observar se a máquina está ligada ou não e se ele precisa realizar a troca de óleo ou não. O dashboard possibilita também registrar se o óleo foi trocado, resetando o tempo de uso e possui um gráfico da variação da temperuatura ao longo do tempo.
+
+<div align="center">
+<sub>Figura X - Dashboard compressor </sub><br>
+<img src="../assets/dashboardCompressor.jpeg" alt="Dashboard compressor" width="85%"/>
+</a><br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+**#** | **Configuração do ambiente** | **Ação do usuário** | **Resposta esperada do sistema** 
+|----------|----------|----------|----------|
+|01|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT do compressor está ligado a corretamente ao compressor |O usuário acessa a interface e procura pelo estado do compressor| O dashboard deve apresensar um indicador em cor vermelha ou verde, simbolizando se a máquina está desligada ou ligada.  
+|02|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT do compressor está ligado a corretamente ao compressor|O usuário acessa a interface e checa se o há a necessidade de trocar o óleo| O dashboard deve apresensar um indicador em cor amarela se houver necessidade de troca de óleo e branco caso não houver. 
+|03|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT do compressor está ligado a corretamente ao compressor|O usuário acessa a interface após a troca de óleo ser realizada para resetar o tempo e clica no botão de registro de troca| O indicador de registro de troca de óleo deve sair da cor amarela e voltar para a cor branca.
+|04|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT do compressor está ligado a corretamente ao compressor|O usuário acessa a interface para checar a variação da temperatura do compressor| O gráfico do dashboard deve apresentar a variação da temperatura ao longo do tempo do compressor.|
+
+
+A conclusão desta etapa representa um marco significativo no desenvolvimento do projeto, consolidando a integração entre hardware e software para monitoramento eficiente das máquinas. A implementação do protocolo MQTT garantiu uma comunicação ágil e confiável entre os dispositivos IoT e a plataforma Ubidots, permitindo a visualização detalhada dos dados em dashboards intuitivos e personalizados para cada máquina. O sucesso na configuração e operação dos protótipos físicos, aliados à funcionalidade dos dashboards, demonstra a viabilidade do sistema e sua aplicabilidade em cenários reais, estabelecendo uma base sólida para futuras expansões e aprimoramentos no monitoramento industrial.
 ### 3.4.4. Protótipo Físico do Projeto (online) (sprint 4)	
 
 _Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema. <br>
@@ -778,4 +967,5 @@ INTELI - Instituto de Tecnologia e Liderança. Elétron [projeto na internet]. S
 
 1 - DOS, C. Instituto de Pesquisas Tecnológicas do Estado de São Paulo. Disponível em: <https://pt.wikipedia.org/wiki/Instituto_de_Pesquisas_Tecnol%C3%B3gicas_do_Estado_de_S%C3%A3o_Paulo>. Acesso em: 16 out. 2024.
 
-
+2 - INTELI - Instituto de Tecnologia e Liderança. Autoestudo RM-ODP Hayashi. São Paulo; 2024 [acesso em 11 nov. 2024]. Disponível em: http://w.cetesb.sp.gov.br/Solo/relatorios/ rsdomiciliares 2004.zip
+](https://drive.google.com/file/d/11aZivxH_0z-Xs-asljj7SV_4xkfmx90K/view)
