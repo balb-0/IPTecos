@@ -874,10 +874,17 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 <div align="center">
 <sub>Figura X - Dashboard prensa </sub><br>
-<img src="../assets/..." alt="Dashboard prensa" width="70%"/>
+<img src="../assets/dashboardPrensa.jpg" alt="Dashboard prensa" width="70%"/>
 </a><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
+
+**#** | **Configuração do ambiente** | **Ação do usuário** | **Resposta esperada do sistema** 
+|----------|----------|----------|----------|
+|01|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT da prensa está ligado a corretamente a prensa|O usuário acessa a interface e procura pelo estado da prensa| O dashboard deve apresensar um indicador em cor vermelha ou verde, simbolizando se a máquina está desligada ou ligada.  
+|02|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT da prensa está ligado a corretamente a prensa|O usuário acessa a interface e checa se o há a necessidade de trocar o óleo| O dashboard deve apresensar um indicador em cor amarela se houver necessidade de troca de óleo e branco caso não houver. 
+|03|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT da prensa está ligado a corretamente a prensa|O usuário acessa a interface após a troca de óleo ser realizada para resetar o tempo e clica no botão de registro de troca| O indicador de registro de troca de óleo deve sair da cor amarela e voltar para a cor branca.
+|04|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT da prensa está ligado a corretamente a prensa|O usuário acessa a interface para checar a variação do da distância da prensa| O gráfico do dashboard deve apresentar a variação ao longo do tempo da distância da prensa na tela.****
 
 #### Dispositivo IoT para monitoramento do compressor
 &nbsp;&nbsp;&nbsp;&nbsp; O dispositivo IoT abaixo permite ao usuário observar, por meio do display lcd, a temperatura registrada pelo compressor, bem como o tempo de uso do óleo.
@@ -901,10 +908,10 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 **#** | **Configuração do ambiente** | **Ação do usuário** | **Resposta esperada do sistema** 
 |----------|----------|----------|----------|
-|01|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT da prensa está ligado a corretamente a prensa|O usuário acessa a interface e procura pelo estado da prensa| O dashboard deve apresensar um indicador em cor vermelha ou verde, simbolizando se a máquina está desligada ou ligada.  
-|02|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT da prensa está ligado a corretamente a prensa|O usuário acessa a interface e checa se o há a necessidade de trocar o óleo| O dashboard deve apresensar um indicador em cor amarela se houver necessidade de troca de óleo e branco caso não houver. 
-|03|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT da prensa está ligado a corretamente a prensa|O usuário acessa a interface após a troca de óleo ser realizada para resetar o tempo e clica no botão de registro de troca| O indicador de registro de troca de óleo deve sair da cor amarela e voltar para a cor branca.
-|04|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT da prensa está ligado a corretamente a prensa|O usuário acessa a interface para checar a variação do da distância da prensa| O gráfico do dashboard deve apresentar a variação ao longo do tempo da distância da prensa na tela.
+|01|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT do compressor está ligado a corretamente ao compressor |O usuário acessa a interface e procura pelo estado do compressor| O dashboard deve apresensar um indicador em cor vermelha ou verde, simbolizando se a máquina está desligada ou ligada.  
+|02|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT do compressor está ligado a corretamente ao compressor|O usuário acessa a interface e checa se o há a necessidade de trocar o óleo| O dashboard deve apresensar um indicador em cor amarela se houver necessidade de troca de óleo e branco caso não houver. 
+|03|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT do compressor está ligado a corretamente ao compressor|O usuário acessa a interface após a troca de óleo ser realizada para resetar o tempo e clica no botão de registro de troca| O indicador de registro de troca de óleo deve sair da cor amarela e voltar para a cor branca.
+|04|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT do compressor está ligado a corretamente ao compressor|O usuário acessa a interface para checar a variação da temperatura do compressor| O gráfico do dashboard deve apresentar a variação da temperatura ao longo do tempo do compressor.|
 
 ### 3.4.4. Protótipo Físico do Projeto (online) (sprint 4)	
 
