@@ -721,7 +721,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 
 <br>
 
-_Vídeo de explicação sobre a arquitetura da solução: (coloque aqui o link do vídeo)_
+[_Link_ do vídeo de explicação da arquitetura de solução](https://drive.google.com/file/d/1P03Hk5KVNTC1OMNuHcNIHNbg4DbKOdqy/view?usp=sharing)
 
 &nbsp;&nbsp;&nbsp;&nbsp;A arquitetura da solução consiste em uma rede de sensores conectados a dispositivos de monitoramento, configurados para observar o funcionamento de duas máquinas: um compressor e uma prensa. Cada máquina possui seu próprio condicionador de sinal, que coleta e processa dados de diferentes sensores antes de transmitir essas informações para um sistema central de monitoramento.
 
