@@ -44,8 +44,30 @@
 &nbsp;&nbsp;&nbsp;&nbsp;Nossa solução propõe um sistema integrado de monitoramento em tempo real dos equipamentos do IPT, permitindo acompanhar variáveis como temperatura e ciclos de operação. Isso facilita a detecção rápida de falhas e a redução de inatividade, melhorando a eficiência operacional. O sistema otimiza a gestão de manutenção, reduzindo custos e evitando paradas prolongadas, garantindo maior estabilidade e continuidade na produção. Um diferencial da nossa solução é o fato de estar diretamente integrada com o sistema do IPT facilitando significativamente a implementação real do projeto.
 
 # <a name="c2"></a>2. Metodologia (sprint 3)
+&nbsp;&nbsp;&nbsp;&nbsp;A metodologia RM-ODP (Reference Model for Open Distributed Processing) é uma referência amplamente usada no desenvolvimento de sistemas distribuídos. Ela organiza o processo em diferentes perspectivas, ou "visões", que ajudam a tratar questões complexas de forma mais clara e estruturada. Para o projeto IoT desenvolvido no IPT, utilizamos as etapas dessa metodologia para garantir que o sistema atenda aos objetivos da organização e funcione de maneira eficiente e confiável.
 
-_Descreva as etapas da metodologia RM-ODP que foram utilizadas para o desenvolvimento, citando o referencial teórico. Você deve apenas enunciar os métodos, sem dizer ainda como ele foi aplicado e quais resultados obtidos._
+<div align="center">
+<sub>Figura X - Metodologia</sub><br>
+<img src="../assets/metodologia.png" width="80%" ><br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+**Visão Empresarial**:
+Nesta etapa, foram definidos os objetivos principais do sistema e as diretrizes estratégicas que ele deve atender. Isso nos ajudou a garantir que o projeto estivesse alinhado às metas e necessidades do IPT.
+
+**Visão da Informação**:
+Aqui organizamos as informações e os dados que o sistema precisa manipular. O foco foi entender como esses dados seriam utilizados e garantir que fossem bem estruturados e consistentes.
+
+**Visão Computacional**:
+Nesta etapa, dividimos o sistema em partes menores, chamadas de "objetos", e definimos como eles interagem. Essa abordagem modular facilita tanto o desenvolvimento quanto futuras expansões.
+
+**Visão de Engenharia**:
+O foco foi planejar a infraestrutura necessária para que as partes do sistema pudessem se comunicar e funcionar juntas. Consideramos, por exemplo, como os componentes trocariam informações e se manteriam sincronizados.
+
+**Visão Tecnológica**:
+Por fim, escolhemos as ferramentas e tecnologias que seriam usadas para implementar o sistema. Essa etapa foi essencial para garantir que tudo funcionasse bem e de maneira segura.
+
+&nbsp;&nbsp;&nbsp;&nbsp;O uso da metodologia foi essencial para estruturar o desenvolvimento do projeto, garantindo que cada aspecto fosse abordado de forma clara e eficiente. As visões empresariais e tecnológicas permitiram alinhar o sistema aos objetivos estratégicos e escolher tecnologias adequadas, enquanto as visões da informação, computacional e de engenharia trouxeram organização, modularidade e uma infraestrutura robusta.
 
 # <a name="c3"></a>3. Desenvolvimento e Resultados 
 
@@ -943,4 +965,5 @@ INTELI - Instituto de Tecnologia e Liderança. Elétron [projeto na internet]. S
 
 1 - DOS, C. Instituto de Pesquisas Tecnológicas do Estado de São Paulo. Disponível em: <https://pt.wikipedia.org/wiki/Instituto_de_Pesquisas_Tecnol%C3%B3gicas_do_Estado_de_S%C3%A3o_Paulo>. Acesso em: 16 out. 2024.
 
-
+2 - INTELI - Instituto de Tecnologia e Liderança. Autoestudo RM-ODP Hayashi. São Paulo; 2024 [acesso em 11 nov. 2024]. Disponível em: http://w.cetesb.sp.gov.br/Solo/relatorios/ rsdomiciliares 2004.zip
+](https://drive.google.com/file/d/11aZivxH_0z-Xs-asljj7SV_4xkfmx90K/view)
