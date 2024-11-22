@@ -1,90 +1,13 @@
-#include <WiFi.h>
-#include "UbidotsEsp32Mqtt.h"
-// Configurações do Ubidots
-
-
-const char *VARIABLE_BUTTON = "botao_oleo_prensa";  // Nome do botão virtual no Ubidots
-
-class UbidotsConnector {
-private:
-  const char *UBIDOTS_TOKEN = "BBUS-8BejMhII1GlD8t674oErTtbaaIvcdV";  // Token do Ubidots
-  const char *WIFI_SSID = "Inteli.Iot";                               // Nome da rede Wi-Fi
-  const char *WIFI_PASS = "@Intelix10T#";                             // Senha do Wi-Fi
-  const char *DEVICE_LABEL = "sensor_prensa_g03";                     // Label do dispositivo no Ubidots
-  // Variável de controle do botão
-  static bool botaoTrocaDeOleo;
-
-  Ubidots ubidots = Ubidots(UBIDOTS_TOKEN);
-
-  long delayTime = 1000;  // Initial delay time (1 second)
-
-  // Static callback function
-  static void callback(char *topic, byte *payload, unsigned int length) {
-    Serial.print("Mensagem recebida [");
-    Serial.print(topic);
-    Serial.print("] ");
-    String message;
-    for (int i = 0; i < length; i++) {
-      message += (char)payload[i];
-    }
-    Serial.println(message);
-
-    // Converte a mensagem para um valor inteiro
-    int value = message.toInt();
-
-    // Controla o LED com base no valor recebido
-    if (value == 1) {
-      botaoTrocaDeOleo = true;
-      Serial.println("Apertou!");
-    } else {
-      botaoTrocaDeOleo = false;
-    }
-  }
-
-
-
-public:
-  UbidotsConnector() {}
-
-  void iniciar() {
-    // ubidots.setDebug(true);          // Enable debug messages
-    ubidots.connectToWifi(WIFI_SSID, WIFI_PASS);  // Connect to Wi-Fi
-    ubidots.setCallback(callback);                // Set the static callback function
-    ubidots.setup();
-    ubidots.reconnect();
-    // Inscrevendo no tópico do botão
-    if (ubidots.subscribeLastValue(DEVICE_LABEL, VARIABLE_BUTTON)) {
-      Serial.println("Inscrição no tópico realizada com sucesso!");
-    } else {
-      Serial.println("Falha na inscrição no tópico do botão!");
-    }
-  }
-
-  void conectar() {
-    // Reconnect if the connection drops
-    if (!ubidots.connected()) {
-      ubidots.reconnect();
-    }
-    ubidots.loop();
-  }
-
-  void publicarVariavel(const char *LABEL, uint8_t variavel) {
-    ubidots.add(LABEL, variavel);  // Insert your variable Labels and the value to be sent
-    ubidots.publish(DEVICE_LABEL);
-  }
-
-  bool retornarEstadoBotao() {
-    return botaoTrocaDeOleo;
-  }
-};
-
-// Button class
+#include <LiquidCrystal_I2C.h>
+#include <Wire.h>  // Biblioteca para comunicação I2C
+// Configuração do LCD: Endereço I2C, colunas e linhas
+LiquidCrystal_I2C lcd(0x27, 16, 2); // Substitua 0x27 pelo endereço correto do seu LCD
+// criando a classe botão
 class Botao {
 private:
   int8_t _pin;
   bool _estadoAtual;
   int8_t _ultimoEstado;
-
 public:
   Botao(int8_t numPin) {
     _pin = numPin;
@@ -92,7 +15,6 @@ public:
     _estadoAtual = false;
     _ultimoEstado = LOW;
   }
-
   int atualiza_on_off() {
     int8_t leitura = digitalRead(_pin);
     if (leitura == HIGH && _ultimoEstado == LOW) {
@@ -101,7 +23,6 @@ public:
     _ultimoEstado = leitura;
     return _ultimoEstado;
   }
-
   void alternaEstado() {
     _estadoAtual = !_estadoAtual;
     if (_estadoAtual) {
@@ -110,14 +31,12 @@ public:
       Serial.println(F("Desligando Máquina\n"));
     }
   }
-
   int estado_botao() {
     int8_t leitura_atual = digitalRead(_pin);
     return leitura_atual;
   }
 };
-
-// Time counting function
+// Função de millis()
 bool contadorTempo(unsigned long tempoDesejado, bool &contagemAtiva, unsigned long &inicioContagem) {
   if (!contagemAtiva) {
     inicioContagem = millis();
@@ -128,13 +47,11 @@ bool contadorTempo(unsigned long tempoDesejado, bool &contagemAtiva, unsigned lo
   }
   return false;
 }
-
-// Distance sensor class
+// criando a classe do sensor de distancia
 class SensorDistancia {
 private:
   int8_t _pinEcho;
   int8_t _pinTrig;
-
 public:
   SensorDistancia(int8_t numPinEcho, int8_t numPinTrig) {
     _pinEcho = numPinEcho;
@@ -142,7 +59,6 @@ public:
     pinMode(_pinTrig, OUTPUT);
     pinMode(_pinEcho, INPUT);
   };
-
   uint8_t medirDistancia() {
     digitalWrite(_pinTrig, LOW);
     delayMicroseconds(2);
@@ -154,13 +70,11 @@ public:
     return distance;
   }
 };
-
-// Machine press class
+// classe da prensa
 class PrensaMaquina {
 private:
   SensorDistancia sensor_distancia;
   Botao botaoLubrificante;
-  UbidotsConnector &ubidots;  // Referência ao objeto UbidotsConnector
   uint _tempoDaTrocaDeLubrificante;
   uint8_t _atualDist;
   uint8_t _ultimaDist;
@@ -176,10 +90,9 @@ private:
   bool _lubrificouUmaVez;
   uint _ultimaTroca;
   int8_t _pinLedAlerta;
-
 public:
-  PrensaMaquina(int pinEcho, int pinTrig, int numPin, int pinLedAlerta, UbidotsConnector &ubidotsConnector)
-    : sensor_distancia(pinEcho, pinTrig), botaoLubrificante(numPin), ubidots(ubidotsConnector) {
+  PrensaMaquina(int pinEcho, int pinTrig, int numPin, int pinLedAlerta)
+    : sensor_distancia(pinEcho, pinTrig), botaoLubrificante(numPin) {
     _ultimaDist = sensor_distancia.medirDistancia();
     _contagem2SegAtiva = false;
     _contagem5MinAtiva = false;
@@ -191,10 +104,8 @@ public:
     _pinLedAlerta = pinLedAlerta;
     pinMode(_pinLedAlerta, OUTPUT);
   }
-
   bool estadoMaquina() {
     _atualDist = sensor_distancia.medirDistancia();
-
     if (_maquinaDesligada) {
       if (_atualDist != _ultimaDist) {
         _estadoMaquina = true;
@@ -227,37 +138,25 @@ public:
     _estadoMaquina = true;
     return true;
   }
-
   void tempoLigada() {
     if (_estadoMaquina) {
       _tempoTotalLigada += millis() - _inicioLigada;
       _inicioLigada = millis();
     }
   }
-
-  void publicarVariaveis() {
-    // Publicar a distância no Ubidots sempre que houver uma leitura
-    ubidots.publicarVariavel("distancia", _atualDist);
-  }
-
   void lubrificaPrensa() {
-    if (ubidots.retornarEstadoBotao() == true || botaoLubrificante.estado_botao() == HIGH) {
+    if (botaoLubrificante.estado_botao() == HIGH) {
       _lubrificouUmaVez = true;
       _ultimaTroca = _tempoTotalLigada;
-      ubidots.publicarVariavel("ultimaTrocaOleo", _ultimaTroca);
-      Serial.println("Postou oleo");
     }
-
     if (_lubrificouUmaVez) {
       _tempoUsoLubrificante = _tempoTotalLigada - _ultimaTroca;
     } else {
       _tempoUsoLubrificante = _tempoTotalLigada;
     }
-
     if (_tempoUsoLubrificante >= _tempoDaTrocaDeLubrificante) {
       static unsigned long ultimaMedida = 0;
       digitalWrite(_pinLedAlerta, HIGH);
-
       if (millis() - ultimaMedida >= 2000) {
         Serial.print("Lubrifique a prensa agora! \n");
         Serial.print("O tempo de Uso do lubrificante já ultrapassou em: ");
@@ -275,36 +174,82 @@ public:
       }
     }
   }
+  int tempoUsoLubrificante(){
+    return _tempoUsoLubrificante;
+  }
 };
-
-bool UbidotsConnector::botaoTrocaDeOleo = false;
-
-
 SensorDistancia sensorUltrassonico(18, 17);
-UbidotsConnector ubidots;
-PrensaMaquina prensa(18, 17, 34, 14, ubidots);
-unsigned long tempMsg = 0;
-unsigned long tempMsg2 = 0;
-
+PrensaMaquina prensa(18, 17, 34, 14);
 void setup() {
-  Serial.begin(115200);
-  ubidots.iniciar();
+  Wire.begin();
+  Serial.begin(9600);
+  lcd.begin(16, 2); // Ajuste os valores conforme seu LCD
+  lcd.backlight();
+  lcd.print("Iniciando...");
+  pinMode(25, OUTPUT);
+  pinMode(26, OUTPUT);
 }
-
 void loop() {
-  uint8_t distancia = sensorUltrassonico.medirDistancia();
-
-  if (millis() - tempMsg >= 3000) {
-    tempMsg = millis();
-    Serial.print("Distancia: ");
-    Serial.print(distancia);
-    Serial.println(" cm");
-  }
-  if (millis() - tempMsg2 >= 1000) {
-    tempMsg2 = millis();
-    prensa.publicarVariaveis();
-  }
-  prensa.estadoMaquina();
-  prensa.tempoLigada();
+   static unsigned long lastReadTime = 0; // Controle da leitura dos sensores
+  static unsigned long tempoDisplay = 0; // Controle da alternância do display
+  static bool verEstado = true;          // Estado alternante
+  const unsigned long readInterval = 1000;       // Intervalo de leitura
+  const unsigned long intervaloDisplay = 5000;   // Alternância de exibição a cada 5 segundos
+  unsigned long currentMillis = millis();
+  // Atualiza o estado da prensa
   prensa.lubrificaPrensa();
+  // Alterna entre exibir estado da máquina e tempo de uso do óleo
+  if (currentMillis - tempoDisplay >= intervaloDisplay) {
+    tempoDisplay = currentMillis;
+    verEstado = !verEstado; // Alterna o estado do display
+  }
+  // Lê sensores e atualiza o LCD a cada intervalo
+  if (currentMillis - lastReadTime >= readInterval) {
+    lastReadTime = currentMillis;
+    lcd.clear();
+    if (verEstado) {
+      // Exibe o estado da máquina e a distância
+      int8_t distancia = sensorUltrassonico.medirDistancia();
+      if (prensa.estadoMaquina()) {
+        lcd.setCursor(0, 0);
+        lcd.print("Estado: Ligada");
+        lcd.setCursor(0, 1);
+        lcd.print("Dist: ");
+        lcd.print(distancia);
+        lcd.print(" cm");
+        Serial.println("Estado da Máquina: Ligada");
+        Serial.print("Distância: ");
+        Serial.print(distancia);
+        Serial.println(" cm");
+         digitalWrite(25, HIGH);  // LED verde desligado
+        digitalWrite(26, LOW); // LED vermelho ligado
+      } else {
+        lcd.setCursor(0, 0);
+        lcd.print("Estado: Desl.");
+        lcd.setCursor(0, 1);
+        lcd.print("Dist: ");
+        lcd.print(distancia);
+        lcd.print(" cm");
+        Serial.println("Estado da Máquina: Desligada");
+        Serial.print("Distância: ");
+        Serial.print(distancia);
+        Serial.println(" cm");
+        digitalWrite(25, LOW);  // LED verde desligado
+        digitalWrite(26, HIGH); // LED vermelho ligado
+      }
+    } else {
+      // Exibe o tempo de uso do óleo
+      uint tempoUsoLubrificante = prensa.tempoUsoLubrificante();
+      lcd.setCursor(0, 0);
+      lcd.print("Tempo Uso Oleo:");
+      lcd.setCursor(4, 1);
+      lcd.print(tempoUsoLubrificante / 1000); // Exibe em segundos
+      lcd.print(" seg");
+      Serial.print("Tempo de uso do óleo: ");
+      Serial.print(tempoUsoLubrificante / 1000);
+      Serial.println(" segundos");
+    }
+    // Atualiza o tempo total ligada
+    prensa.tempoLigada();
+  }
 }
