@@ -1,7 +1,9 @@
 #include <BME280I2C.h>
 #include <Wire.h>
 #include <WiFi.h>
+#include <LiquidCrystal_I2C.h>
 #include "UbidotsEsp32Mqtt.h"
+
 
 // Constantes para o endereço e registros do acelerômetro MMA8452
 #define MMA8452_ADDRESS 0x1C
@@ -20,6 +22,8 @@ const char *VARIABLE_LABEL3 = "estado_compressor"; // Variável para estado do c
 const char *VARIABLE_LABEL4 = "troca_oleo_necessaria"; // Variável para alertar a necessidade de troca de óleo
 const char *BUTTON_VARIABLE = "registro_troca_oleo"; // Variável que indica quando o óleo foi trocado
 bool botaoUbidots = false;
+
+LiquidCrystal_I2C lcd(0x27, 16, 2);
 
 void callback(char *topic, byte *payload, unsigned int length) {
   Serial.print("Message arrived [");
@@ -190,12 +194,49 @@ class SensorTemp {
     }
 };
 
+// Classe para gerenciar o display LCD
+class DisplayLCD {
+
+  public:
+    void iniciar() {
+      lcd.begin(16, 2);      // Inicializa o LCD
+      lcd.backlight();  // Liga a luz de fundo
+      lcd.print("Iniciando...");
+    }
+
+    void exibirTemperatura(float temperatura) {
+        lcd.clear();
+        lcd.setCursor(0, 0);
+        lcd.print("Temp compressor: ");
+        lcd.setCursor(4, 1);
+        lcd.print(temperatura);
+        lcd.print(" C");
+    }
+
+    void exibirTempoOleo(unsigned long tempoUsoOleo) {
+      lcd.clear();
+      lcd.setCursor(0, 0);
+      lcd.print("Tempo Uso Oleo: ");
+      lcd.setCursor(4, 1);
+      lcd.print(tempoUsoOleo/1000);
+      lcd.print(" s");
+    }
+
+    void exibirErro() {
+      lcd.clear();
+      lcd.setCursor(0, 1);
+      lcd.print("Erro no sensor!");
+    }
+};
+
+
 // Classe principal que gerencia a máquina compressor
 class CompressorMaquina {
   private:
     SensorVibr sensorVibr;
     SensorTemp sensorTemp;
     UbidotsConnector ubidots;
+    DisplayLCD display;
 
     unsigned long lastReportTime = 0; // Controle de intervalo de relatórios
     unsigned long reportInterval = 1000; // Intervalo para envio de dados
@@ -210,13 +251,11 @@ class CompressorMaquina {
     uint8_t greenLEDPin, redLEDPin, yellowLEDPin; // Pinos dos LEDs de status
 
     void checkOilChange() {
-      // Verifica a necessidade de troca de óleo
       unsigned long currentTime = millis();
       unsigned long timeSinceLastChange = currentTime - lastOilChangeTime;
 
       if (digitalRead(oilChangeButtonPin) == HIGH || botaoUbidots == true) {
         botaoUbidots = false;
-        // Reseta o contador ao pressionar o botão de troca
         lastOilChangeTime = currentTime;
         oilChangeNeed = false;
         digitalWrite(yellowLEDPin, LOW);
@@ -225,14 +264,12 @@ class CompressorMaquina {
 
       if (timeSinceLastChange > oilChangeInterval) {
         oilChangeNeed = true;
-        // Acende o LED amarelo se a troca estiver atrasada
         digitalWrite(yellowLEDPin, HIGH);
         Serial.println("Troca de óleo necessária!");
       }
     }
 
     void checkTemperature(float temperature) {
-      // Verifica se a temperatura está acima do limite
       if (temperature > temperatureThreshold) {
         digitalWrite(redLEDPin, HIGH);
       } else {
@@ -247,7 +284,6 @@ class CompressorMaquina {
         greenLEDPin(greenPin), redLEDPin(redPin), yellowLEDPin(yellowPin) {}
 
     void iniciar() {
-      // Inicializa sensores, LEDs e Wi-Fi
       pinMode(greenLEDPin, OUTPUT);
       pinMode(redLEDPin, OUTPUT);
       pinMode(yellowLEDPin, OUTPUT);
@@ -257,16 +293,26 @@ class CompressorMaquina {
       sensorVibr.iniciar();
       sensorTemp.iniciar();
       ubidots.iniciar();
+      display.iniciar();
 
       lastOilChangeTime = millis();
     }
 
     void operar() {
-      // Executa a lógica principal do compressor periodicamente
-      if (millis() - lastReportTime >= reportInterval) {
+      unsigned long currentMillis = millis();
+      if (currentMillis - lastReportTime >= reportInterval) {
+        lastReportTime = currentMillis;
+
         bool vibrando = sensorVibr.estaVibrando();
         float temperatura = sensorTemp.medir();
         unsigned long tempoLigado = sensorVibr.tempoLigado();
+
+        if (!isnan(temperatura)) {
+          display.exibirTemperatura(temperatura); // Exibe a temperatura
+          display.exibirTempoOleo(tempoLigado);  // Exibe o tempo de uso do óleo
+        } else {
+          display.exibirErro(); // Exibe mensagem de erro
+        }
 
         ubidots.conectar();
         ubidots.publicar(VARIABLE_LABEL1, tempoLigado / 1000);
@@ -279,6 +325,7 @@ class CompressorMaquina {
       }
     }
 };
+
 
 // Instância do compressor
 CompressorMaquina compressor(21, 22, 34, 27, 26, 14);
