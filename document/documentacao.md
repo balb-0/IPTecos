@@ -1,4 +1,4 @@
-# Documentação IoTDoc - Módulo 4 - Inteli
+¸# Documentação IoTDoc - Módulo 4 - Inteli
 
 **_Os trechos em itálico servem apenas como guia para o preenchimento da seção. Por esse motivo, não devem fazer parte da documentação final_**
 
@@ -619,7 +619,6 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 <img src="../assets/storyboard_alana.png" width="70%" alt="Storyboard Alana"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
-<p>
 
 &nbsp;&nbsp;&nbsp;&nbsp; O storyboard 1 demonstra como a Alana interage com o sistema IoT desenvolvido para o compresor de ar do IPT.
 - **1.** &nbsp;Alana Martirns recebe um alerta sobre o compressor de ar, identificando a necessidade da troca de óleo.
@@ -856,6 +855,44 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 |03| Verificação para chechar se o dispositivo está registrando o tempo total que a máquina permaneceu ligada.|A prensa está ligada,o LED verde está acesso e o dispositivo IoT conectado a um computador para observar o serial print.| Movimente a prensa. |o computador deve registrar o serial print do tempo de uso total da máquina em segundos.|
 |04|Verificação para checar se o dispositivo IoT notifica a troca de óleo. | Máquina ligada por 900 horas ou mais.| Utilize a prensa pelo tempo de no mínimo 900 horas.| Após o tempo de uso específicado o LED amarelo deve ficar acesso.| Se o dispositivo estiver conectado a um computador o serial Print também irá comunicar sobre a necessidade de troca de óleo.
 |05| Verificação para checar se o dispositivo reinia o tempo de uso do óleo após o botão ser pressionado. | O LED amarelo deve estar ligado.| Verifique se o LED amarelo está ligado e pressione o Botão após trocar o óleo da máquina. | O LED amarelo deve apagar. | Após isso o tempo de 900 horas será reinicado.
+
+
+<div align="center">
+  <p align="center">
+    <div style="display: inline-block; text-align: center; margin-right: 10px;">
+      <h4>Teste 1</h4>
+      <a href="https://youtube.com/shorts/YFqT5zZgsZ4">
+        <img src="https://i9.ytimg.com/vi_webp/YFqT5zZgsZ4/mq2.webp?sqp=CKC8nboG-oaymwEoCMACELQB8quKqQMcGADwAQH4AY4CgALgA4oCDAgAEAEYZSBTKEIwDw==&rs=AOn4CLD5yOplZcknxkFvMdimEsNxLNH5JQ" alt="Thumbnail 1" width="200" />
+      </a>
+    </div>
+    <div style="display: inline-block; text-align: center; margin-right: 10px;">
+      <h4>Teste 2</h4>
+      <a href="https://youtube.com/shorts/Ry0grD9ZtCk">
+        <img src="https://i9.ytimg.com/vi_webp/Ry0grD9ZtCk/mq2.webp?sqp=CKC8nboG-oaymwEoCMACELQB8quKqQMcGADwAQH4AY4CgALgA4oCDAgAEAEYZSBYKEgwDw==&rs=AOn4CLB_Rsa6867VKPeqx_3G_31FOCkzbg" alt="Thumbnail 2" width="200" />
+      </a>
+    </div>
+    <div style="display: inline-block; text-align: center; margin-right: 10px;">
+      <h4>Teste 3</h4>
+      <a href="https://youtube.com/shorts/I4A5V3ld5l4">
+        <img src="https://i9.ytimg.com/vi_webp/I4A5V3ld5l4/mq2.webp?sqp=CKC8nboG-oaymwEoCMACELQB8quKqQMcGADwAQH4AY4CgALgA4oCDAgAEAEYZSBRKEEwDw==&rs=AOn4CLDHDQri_2MTpYSan_DZNriEUzOIgw" alt="Thumbnail 3" width="200" />
+      </a>
+    </div>
+    <div style="display: inline-block; text-align: center; margin-right: 10px;">
+      <h4>Teste 4</h4>
+      <a href="https://youtu.be/DoAhofVMEsQ">
+        <img src="https://i9.ytimg.com/vi_webp/DoAhofVMEsQ/mq2.webp?sqp=CPS5nboG-oaymwEmCMACELQB8quKqQMa8AEB-AH-CYACqAWKAgwIABABGEsgYyhlMA8=&rs=AOn4CLCKiPA9Z3QgKQyiHTdI9ajUFqpc4Q" alt="Thumbnail 4" width="200" />
+      </a>
+    </div>
+    <div style="display: inline-block; text-align: center;">
+      <h4>Teste 5</h4>
+      <a href="https://youtu.be/3EDGXAyfA_g">
+        <img src="https://i9.ytimg.com/vi_webp/3EDGXAyfA_g/mq2.webp?sqp=CPS5nboG-oaymwEmCMACELQB8quKqQMa8AEB-AH-CYACqAWKAgwIABABGEogYyhlMA8=&rs=AOn4CLCwOIsjTnQyCWIe0r0UuPoiipFrHQ" alt="Thumbnail 5" width="200" />
+      </a>
+    </div>
+  </p>
+</div>
+
+
 
 &nbsp;&nbsp;&nbsp;&nbsp; Logo, ao utilizar esses testes que serão realizados no dispositivo IoT responsável por analisar a situação da prensa, o usuário poderá compreeder se a solução desenvolvida para prensa está em pleno funcionamento.
 
