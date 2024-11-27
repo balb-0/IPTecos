@@ -4,10 +4,10 @@
 #include "UbidotsEsp32Mqtt.h"
 
 // Configurações do Ubidots
-const char *UBIDOTS_TOKEN = "BBUS-nQhubeoMQ6ywNUlkcqtCTRno5uqSVo";
-const char *WIFI_SSID = "Inteli.Iot";
-const char *WIFI_PASS = "@Intelix10T#";
-const char *DEVICE_LABEL = "sensor_prensa_g03";
+const char *TOKEN_UBIDOTS_G03 = "BBUS-nQhubeoMQ6ywNUlkcqtCTRno5uqSVo";
+const char *SSID_WIFI = "Inteli.Iot";
+const char *SENHA_WIFI = "@Intelix10T#";
+const char *LABEL_DISPOSITIVO = "sensor_prensa_g03";
 const char *VARIABLE_LABEL1 = "distancia_g03";
 const char *VARIABLE_LABEL2 = "estado_prensa_g03";
 const char *VARIABLE_LABEL3 = "precisa_lubrificar_prensa_g03";
@@ -28,28 +28,28 @@ void callback(char *topic, byte *payload, unsigned int length) {
 // Classe UbidotsConnector
 class UbidotsConnector {
   private:
-    Ubidots ubidots = Ubidots(UBIDOTS_TOKEN, CLIENT_ID);
+    Ubidots ubidots = Ubidots(TOKEN_UBIDOTS_G03, CLIENT_ID);
 
   public:
     void iniciar() {
-        ubidots.connectToWifi(WIFI_SSID, WIFI_PASS);
+        ubidots.connectToWifi(SSID_WIFI, SENHA_WIFI);
         ubidots.setCallback(callback);
         ubidots.setup();
         ubidots.reconnect();
-        ubidots.subscribeLastValue(DEVICE_LABEL, BUTTON_VARIABLE);
+        ubidots.subscribeLastValue(LABEL_DISPOSITIVO, BUTTON_VARIABLE);
     }
 
     void conectar() {
         if (!ubidots.connected()) {
             ubidots.reconnect();
-            ubidots.subscribeLastValue(DEVICE_LABEL, BUTTON_VARIABLE);
+            ubidots.subscribeLastValue(LABEL_DISPOSITIVO, BUTTON_VARIABLE);
         }
         ubidots.loop();
     }
 
     void publicar(const char *variableLabel, float value) {
         ubidots.add(variableLabel, value);
-        ubidots.publish(DEVICE_LABEL);
+        ubidots.publish(LABEL_DISPOSITIVO);
     }
 };
 
@@ -65,7 +65,7 @@ class SensorDist {
         pinMode(pinEcho, INPUT);
     }
 
-    uint8_t medirDistancia() {
+    float medirDistancia() {
         digitalWrite(pinTrig, LOW);
         delayMicroseconds(2);
         digitalWrite(pinTrig, HIGH);
@@ -173,6 +173,7 @@ class PrensaMaquina {
 
     void operar() {
         unsigned long agora = millis();
+        ubidots.conectar();
 
         // Atualizar o display apenas a cada 1 segundo
         if (agora - ultimaAtualizacaoLCD >= intervaloLCD) {
@@ -185,7 +186,7 @@ class PrensaMaquina {
                 if (mostrarTempoOleo) {
                     display.exibirTempoOleo(tempoUsoLubrificante);
                 } else {
-                    uint8_t distancia = sensor.medirDistancia();
+                    float distancia = sensor.medirDistancia();
                     display.exibirDistancia(distancia);
                 }
 
@@ -194,8 +195,16 @@ class PrensaMaquina {
             }
         }
 
-        uint8_t distancia = sensor.medirDistancia();
+        float distancia = sensor.medirDistancia();
+        ubidots.publicar(VARIABLE_LABEL1, distancia);
         estadoMaquina = distancia <= 10;
+        ubidots.publicar(VARIABLE_LABEL2, estadoMaquina);
+
+        if (tempoUsoLubrificante >= tempoTrocaLubrificante) {
+          ubidots.publicar(VARIABLE_LABEL3, 1);
+        } else {
+          ubidots.publicar(VARIABLE_LABEL3, 0);
+        };
 
         calcularTempoOleo();
         verificarBotao();
