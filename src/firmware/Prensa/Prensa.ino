@@ -1,25 +1,19 @@
 #include "UbidotsEsp32Mqtt.h"
 #include <Wire.h>
 #include <LiquidCrystal_I2C.h>
+#include "UbidotsEsp32Mqtt.h"
 
-LiquidCrystal_I2C lcd(0x27, 16, 2);
-
-/****************************************
- * Define Constants
- ****************************************/
-const char *UBIDOTS_TOKEN = "BBUS-8BejMhII1GlD8t674oErTtbaaIvcdV";          //pegue o token no menu vertical esquerdo de quando vc criou o "black device"
-const char *WIFI_SSID = "Claret";                                           // Put here your Wi-Fi SSID
-const char *WIFI_PASS = "Claret2504";                                       // Put here your Wi-Fi password
-const char *DEVICE_LABEL = "sensor_prensa_g03";                             // pegue o nome do device que você criou do "blank device"
-const char *VARIABLE_DIST = "distancia_g03";                                // Put here your Variable label to which data  will be published
-const char *VARIABLE_ESTADO_MAQUINA = "estado_prensa_g03";                  // Put here your Variable label to which data  will be published
-const char *VARIABLE_BOTAO = "botao_registra_lubrificacao_prensa_g03";      // Put here your Variable label to which data  will be published
-const char *VARIABLE_PRECISA_LUBRIFICAR = "precisa_lubrificar_prensa_g03";  // Put here your Variable label to which data  will be published
-
+// Configurações da plataforma Ubidots
+const char *UBIDOTS_TOKEN = "BBUS-nQhubeoMQ6ywNUlkcqtCTRno5uqSVo"; // Token de autenticação Ubidots
+const char *WIFI_SSID = "Inteli.Iot"; // Nome da rede Wi-Fi
+const char *WIFI_PASS = "@Intelix10T#"; // Senha da rede Wi-Fi
+const char *DEVICE_LABEL = "sensor_prensa_g03"; // Rótulo do dispositivo no Ubidots
+const char *VARIABLE_LABEL1 = "distancia_g03"; // Variável para distância
+const char *VARIABLE_LABEL2 = "estado_prensa_g03"; // Variável para estado do compressor (ligado/desligado)
+const char *VARIABLE_LABEL3 = "precisa_lubrificar_prensa_g03"; // Variável para alertar a necessidade de troca de óleo
+const char *BUTTON_VARIABLE = "botao_registra_lubrificacao_prensa_g03"; // Variável que indica quando o óleo foi trocado
+const char *CLIENT_ID = "carbone";
 bool botaoUbidots = false;
-
-Ubidots ubidots(UBIDOTS_TOKEN);
-
 
 void callback(char *topic, byte *payload, unsigned int length) {
   Serial.print("Message arrived [");
@@ -42,6 +36,41 @@ void callback(char *topic, byte *payload, unsigned int length) {
   }
   Serial.println("");
 }
+// Configuração do LCD: Endereço I2C, colunas e linhas
+LiquidCrystal_I2C lcd(0x27, 16, 2); // Substitua 0x27 pelo endereço correto do seu LCD
+
+// Classe para conexão e publicação no Ubidots
+class UbidotsConnector {
+  private:
+    Ubidots ubidots = Ubidots(UBIDOTS_TOKEN, CLIENT_ID);
+
+  public:
+    void iniciar() {
+      // Conecta ao Wi-Fi e inicializa o Ubidots
+      ubidots.connectToWifi(WIFI_SSID, WIFI_PASS);
+      ubidots.setCallback(callback);
+      ubidots.setup();
+      ubidots.reconnect();
+      ubidots.subscribeLastValue(DEVICE_LABEL, BUTTON_VARIABLE);
+    }
+
+    void conectar() {
+      // Reconecta ao Ubidots caso a conexão caia
+      if (!ubidots.connected()) {
+        ubidots.reconnect();
+        ubidots.subscribeLastValue(DEVICE_LABEL, BUTTON_VARIABLE);
+      }
+      ubidots.loop();
+    }
+
+    void publicar(const char *variableLabel, float value) {
+      // Publica dados no Ubidots
+      ubidots.add(variableLabel, value);
+      ubidots.publish(DEVICE_LABEL);
+    }
+};
+
+UbidotsConnector ubidots;
 
 // criando a classe botão
 class Botao {
@@ -229,10 +258,11 @@ public:
 
   // método para reiniciar a variavel da lubrificação da prensa
   void lubrificaPrensa() {
-    // verifica o estado do botão
     if (botaoLubrificante.estado_botao() == HIGH || botaoUbidots == true) {
-      _lubrificouUmaVez = true;          // altera a variavel auxiliar da conta
-      _ultimaTroca = _tempoTotalLigada;  // configura a variavel auxiliar da conta
+      _lubrificouUmaVez = true;
+      ubidots.publicar(VARIABLE_LABEL3, false);
+      _ultimaTroca = _tempoTotalLigada;
+
     }
 
     // condição para a conta do tempo de uso do lubrificante
@@ -250,6 +280,7 @@ public:
 
       if (millis() - ultimaMedida >= 2000) {
         Serial.print("Lubrifique a prensa agora! \n");
+        ubidots.publicar(VARIABLE_LABEL3, true);
         Serial.print("O tempo de Uso do lubrificante já ultrapassou em: ");
         Serial.print((_tempoUsoLubrificante - _tempoDaTrocaDeLubrificante )/ 1000);
         Serial.print(" segundos \n");
@@ -282,7 +313,7 @@ public:
     return _tempoUsoLubrificante;
   }
 };
-// instânciando as classes usadas no sistema
+
 SensorDistancia sensorUltrassonico(18, 17);
 PrensaMaquina prensa(18, 17, 34, 14);
 
@@ -297,38 +328,27 @@ void setup() {
   lcd.begin(16, 2); // Ajuste os valores conforme seu LCD
   lcd.backlight();
   lcd.print("Iniciando...");
-
-  ubidots.setDebug(false);  // uncomment this to make debug messages available
-  ubidots.connectToWifi(WIFI_SSID, WIFI_PASS);
-  ubidots.setCallback(callback);
-  ubidots.setup();
-  ubidots.reconnect();
-  ubidots.subscribeLastValue(DEVICE_LABEL, VARIABLE_BOTAO);  // Insert the dataSource and Variable's Labels
-  
+  ubidots.iniciar();
+  pinMode(25, OUTPUT);
+  pinMode(26, OUTPUT);
 }
 
 void loop() {
+  static unsigned long lastReadTime = 0; // Controle da leitura dos sensores
+  static unsigned long tempoDisplay = 0; // Controle da alternância do display
+  static bool verEstado = true;          // Estado alternante
+  const unsigned long readInterval = 1000;       // Intervalo de leitura
+  const unsigned long intervaloDisplay = 5000;   // Alternância de exibição a cada 5 segundos
+  unsigned long currentMillis = millis();
 
-  if (!ubidots.connected()) {
-    ubidots.reconnect();
-    ubidots.subscribeLastValue(DEVICE_LABEL, VARIABLE_BOTAO);  // Insert the dataSource and Variable's Labels
-  }
+  ubidots.conectar();
 
-  ubidots.loop();
+  // Atualiza o estado da prensa
+  prensa.lubrificaPrensa();
+  // Alterna entre exibir estado da máquina e tempo de uso do óleo
+  if (currentMillis - tempoDisplay >= intervaloDisplay) {
+    tempoDisplay = currentMillis;
 
-  // Configura as variáveis de contagem de tempo
-  static unsigned long intervaloUltimaMedida = 0;
-  unsigned long intervaloMedida = 1000;
-  static unsigned long ultimaMedidaEnvio = 0;
-
-  // Variáveis para alternância do display
-  static unsigned long tempoDisplay = 0;
-  static bool verEstado = true;
-  const unsigned long intervaloDisplay = 5000;
-
-  // Alterna entre os modos do display
-  if (millis() - tempoDisplay >= intervaloDisplay) {
-    tempoDisplay = millis();
     verEstado = !verEstado; // Alterna o estado do display
   }
 
@@ -359,6 +379,9 @@ void loop() {
 
     if (verEstado) {
       // Exibe o estado da máquina e a distância
+      int8_t distancia = sensorUltrassonico.medirDistancia();
+      ubidots.publicar(VARIABLE_LABEL1, distancia);
+
       if (prensa.estadoMaquina()) {
         lcd.setCursor(0, 0);
         lcd.print("Estado: Ligada");
@@ -406,4 +429,6 @@ void loop() {
       }
     }
   }
+  ubidots.publicar(VARIABLE_LABEL2, prensa.estadoMaquina());
 }
+
