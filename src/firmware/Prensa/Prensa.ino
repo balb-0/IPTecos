@@ -55,7 +55,7 @@ class ConectorUbidots {
     // Publica um determinado valor de uma variável para uma determinada lable no Ubidots
     void publicar(const char *labelVariavel, float valorVariavel) {
       ubidots.add(labelVariavel, valorVariavel);
-      ubidots.publish(LABEL_DISPOSITIVO);
+      ubidots.publish(DISPOSITIVO);
     }
 };
 
