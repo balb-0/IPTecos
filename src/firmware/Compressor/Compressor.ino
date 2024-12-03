@@ -241,12 +241,13 @@ class DispositivoCompressor {
     unsigned long _intervaloAlternanciaDisplay = 2000; // Intervalo de alternância (2 segundos)
     bool _exibirTemperatura = true; // Controle para alternância de exibição
 
-    float _limiteTemperatura = 50.0; // Limite de temperatura
+    float _limiteTemperatura = 16.0; // Limite de temperatura
 
     bool _trocaOleoNecessaria = false; // Indica necessidade de troca de óleo
 
     uint8_t _pinLEDVerde, _pinLEDVermelho, _pinLEDAmarelo; // Pinos dos LEDs utilizados
     uint8_t _pinBotaoTrocaOleo; // Pino do botão para indicar troca de óleo
+    uint8_t _pinBuzzer; // Pino do buzzer utilizado
 
     // Checa costantemente por quando a troca de óleo é realizada
     void _checarTrocaOleo() {
@@ -272,17 +273,19 @@ class DispositivoCompressor {
     void _checarSuperAquecimento(float temperatura) {
       if (temperatura > _limiteTemperatura) {
         digitalWrite(_pinLEDVermelho, HIGH);
+        digitalWrite(_pinBuzzer, HIGH);
       } else {
         digitalWrite(_pinLEDVermelho, LOW);
+        digitalWrite(_pinBuzzer, LOW);
       }
     }
 
   public:
-    // Construtor da classe que  leva os pinos SDA e SCL, o pino do botão para troca de óleo, os pinos para os LEDs verde, vermelho e amarelo como argumentos
+    // Construtor da classe que  leva os pinos SDA e SCL, o pino do botão para troca de óleo, os pinos para os LEDs verde, vermelho e amarelo, o pino para o buzzer como argumentos
     DispositivoCompressor(uint8_t pinSda, uint8_t pinScl, uint8_t pinBotaoTrocaOleo, 
-                      uint8_t pinLEDVerde, uint8_t pinLEDVermelho, uint8_t pinLEDAmarelo)
+                      uint8_t pinLEDVerde, uint8_t pinLEDVermelho, uint8_t pinLEDAmarelo, uint8_t pinBuzzer)
       : sensorVibracao(pinSda, pinScl), _pinBotaoTrocaOleo(pinBotaoTrocaOleo),
-        _pinLEDVerde(pinLEDVerde), _pinLEDVermelho(pinLEDVermelho), _pinLEDAmarelo(pinLEDAmarelo) {}
+        _pinLEDVerde(pinLEDVerde), _pinLEDVermelho(pinLEDVermelho), _pinLEDAmarelo(pinLEDAmarelo), _pinBuzzer(pinBuzzer) {}
 
     // Inicializa o dispositivo e todos os seus componentes
     void iniciar() {
@@ -293,6 +296,8 @@ class DispositivoCompressor {
       pinMode(_pinLEDAmarelo, OUTPUT);
       // Inicializa propriamente o botão para troca de óleo
       pinMode(_pinBotaoTrocaOleo, INPUT);
+      // Inicializa propriamente o buzzer
+      pinMode(_pinBuzzer, OUTPUT);
 
       // Inicializa o monitor serial
       Serial.begin(115200);
@@ -364,7 +369,7 @@ class DispositivoCompressor {
 
 
 // Instância do compressor
-DispositivoCompressor dispositivo(21, 22, 34, 27, 26, 25);
+DispositivoCompressor dispositivo(21, 22, 34, 27, 26, 25, 17);
 
 // Inicia o dispositivo
 void setup() {
