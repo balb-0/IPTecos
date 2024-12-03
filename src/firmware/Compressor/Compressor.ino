@@ -325,7 +325,7 @@ class DispositivoCompressor {
       if (_tempoAtual - _tempoUltimoRelatorio >= _tempoIntervaloRelatorios) {
         _tempoUltimoRelatorio = _tempoAtual;
 
-        bool _estadoCompressor = sensorVibracao.verificarEstadoCompressor(); // Verifica o estado do compressor continuamente
+        bool _estadoCompressor = sensorVibracao.verificarEstadoCompressor(0.1); // Verifica o estado do compressor continuamente
         float _temperatura = sensorTemperatura.medirTemperatura(); // Realiza a leitura da temperatura continuamente
         unsigned long _tempoLigado = sensorVibracao.calcularTempoLigado(); // Mantém atualizado o cálculo do tempo ligado
 
@@ -338,6 +338,12 @@ class DispositivoCompressor {
           }
         } else {
           display.exibirErro(); // Exibe mensagem de erro caso não seja possível realizar alguma leitura
+        }
+
+        if (_estadoCompressor) {
+          digitalWrite(_pinLEDVerde, HIGH);
+        } else {
+          digitalWrite(_pinLEDVerde, LOW);
         }
 
         // Mantém o Ubidots conectado
@@ -358,7 +364,7 @@ class DispositivoCompressor {
 
 
 // Instância do compressor
-DispositivoCompressor dispositivo(21, 22, 34, 27, 26, 14);
+DispositivoCompressor dispositivo(21, 22, 34, 27, 26, 25);
 
 // Inicia o dispositivo
 void setup() {
