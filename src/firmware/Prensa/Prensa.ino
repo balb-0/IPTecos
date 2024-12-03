@@ -130,37 +130,39 @@ class DisplayLCD {
 // Classe do dispositivo IoT
 class DispositivoPrensa {
   private:
-    // Instâncias das classes dos sensor de distância, conector Ubidots e display LCD
+    // Variáveis já existentes
     SensorDistancia sensor;
     ConectorUbidots ubidots;
     DisplayLCD display;
-
-    // Variáveis para os pins dos LEDs e do botão de troca de óleo
     uint8_t _pinLEDVerde, _pinLEDVermelho, _pinLEDAmarelo, _pinBotao;
-
-    // Variáveis para controle de tempo no dispositivo
-    unsigned long _tempoInicial, _tempoUsoOleo;
+    unsigned long _tempoInicial, _tempoUsoOleo, _tempoUltimaAtualizacaoLCD, _tempoUltimaExibicaoDisplay, _tempoTotal;
     const unsigned long _tempoLimiteUsoOleo = 30000;
-    unsigned long _tempoUltimaAtualizacaoLCD = 0;
     const unsigned long _tempoExibicaoLCD = 2000;
-    unsigned long _tempoUltimaExibicaoDisplay = 0;
     bool _mostrarTempoUsoOleo = true;
-
-    // Variável que indica se a prensa está ligada ou desligada
     bool _estadoPrensa;
 
     // Atualiza todos os LEDs conforme a funcionalidade
     void _atualizarLEDs() {
-      digitalWrite(_pinLEDVermelho, !_estadoPrensa); // LED vermelho acende quando a máquina está desligada
-      digitalWrite(_pinLEDVerde, _estadoPrensa); // LED verde acende quando a máquina está ligada
-      digitalWrite(_pinLEDAmarelo, _tempoUsoOleo >= _tempoLimiteUsoOleo); // LED amarelo acende quando a troca de óleo é necessária
+      digitalWrite(_pinLEDVermelho, !_estadoPrensa);
+      digitalWrite(_pinLEDVerde, _estadoPrensa);
+      digitalWrite(_pinLEDAmarelo, _tempoUsoOleo >= _tempoLimiteUsoOleo);
     }
 
-    // Calcula o tempo de uso do óleo
+    // Calcula o tempo de uso de óleo
     void _calcularTempoUsoOleo() {
       if (_estadoPrensa) {
         _tempoUsoOleo = millis() - _tempoInicial;
       }
+    }
+
+    // Calcula o tempo total em que a prensa esteve ligada
+    void _calcularTempoTotal() {
+      static unsigned long _ultimoRegistroTempo = 0;
+      if (_estadoPrensa) {
+        unsigned long agora = millis();
+        _tempoTotal += (agora - _ultimoRegistroTempo);
+      }
+      _ultimoRegistroTempo = millis();
     }
 
     // Registra a troca de óleo, quando acionada via botão físico ou virtual
@@ -180,42 +182,32 @@ class DispositivoPrensa {
 
   public:
     // Construtor da classe
-    // Argumentos a serem passados: pino Echo, pino Trig, pino do LED verde, pino do LED vermelho, pino do LED amarelo, pino do botão
     DispositivoPrensa(int pinEcho, int pinTrig, uint8_t pinLEDVerde, uint8_t pinLEDVermelho, uint8_t pinLEDAmarelo, uint8_t pinBotao)
       : sensor(pinEcho, pinTrig), _pinLEDVerde(pinLEDVerde), _pinLEDVermelho(pinLEDVermelho),
-        _pinLEDAmarelo(pinLEDAmarelo), _pinBotao(pinBotao), _estadoPrensa(false), _tempoUsoOleo(0) {}
+        _pinLEDAmarelo(pinLEDAmarelo), _pinBotao(pinBotao), _estadoPrensa(false), _tempoUsoOleo(0), _tempoTotal(0) {}
 
     // Inicia o sistema
-    // Esse método é desenvolvido para ser implementado na função setup()
     void iniciar() {
-      // Ativa todos os LEDs propriamente
       pinMode(_pinLEDVerde, OUTPUT);
       pinMode(_pinLEDVermelho, OUTPUT);
       pinMode(_pinLEDAmarelo, OUTPUT);
-      // Ativa o botão propriamente
       pinMode(_pinBotao, INPUT_PULLUP);
 
-      // Inicia o display
-      display.iniciar();
-      // Inicia o conector Ubidots
-      ubidots.iniciar();
+      Serial.begin(115200);
 
-      // Reseta o controle de tempo
+      display.iniciar();
+      ubidots.iniciar();
       _tempoInicial = millis();
     }
 
     // Mantém o sistema operando
-    // Esse método é desenvolvido para ser implementado na função loop()
     void operar() {
-      // Definição constante de variáveis necessárias para operação
-      unsigned long tempoAtual = millis(); // Define um temporizador
-      float distancia = sensor.medirDistancia(); // Calcula a distância
-      _estadoPrensa = distancia <= 50; // Define quando a prensa é considerada ligada
-
-      // Mantém o Ubidots conectado via conector Ubidots
+      unsigned long tempoAtual = millis();
+      float distancia = sensor.medirDistancia();
+      _estadoPrensa = distancia <= 50;
       ubidots.conectar();
 
-      // Logica para alteração entre os valores da distância e do tempo de uso de óleo no display
+      // Lógica para alternar o display
       if (tempoAtual - _tempoUltimaAtualizacaoLCD >= _tempoExibicaoLCD) {
         _tempoUltimaAtualizacaoLCD = tempoAtual;
 
@@ -232,25 +224,33 @@ class DispositivoPrensa {
         }
       }
 
-      // Publica as variáveis de distância e do estado da prensa no Ubidots
+      // Publica as variáveis
       ubidots.publicar(DISTANCIA, distancia);
       ubidots.publicar(ESTADO_PRENSA, _estadoPrensa);
 
-      // Lógica para alertar a necessidade de troca de óleo no Ubidots
       if (_tempoUsoOleo >= _tempoLimiteUsoOleo) {
         ubidots.publicar(ALERTA_TROCA_OLEO, 1);
       } else {
         ubidots.publicar(ALERTA_TROCA_OLEO, 0);
-      };
+      }
 
-      // Calcula o tempo de uso de óleo continuamente
+      // Calcula tempos
       _calcularTempoUsoOleo();
-      // Verifica se algum dos botões foi pressionado continuamente
+      _calcularTempoTotal();
+
+      // Verifica botões
       _verificarBotao();
-      // Mantém os LEDs funcionando conforme o esperado
+
+      // Atualiza LEDs
       _atualizarLEDs();
+
+      // Exibe o tempo total no monitor serial
+      Serial.print("Tempo total ligado: ");
+      Serial.print(_tempoTotal / 1000);
+      Serial.println(" segundos");
     }
 };
+
 
 // Instância da classe do dispositivo IoT
 DispositivoPrensa dispositivo(18, 17, 25, 26, 14, 34);
