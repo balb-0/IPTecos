@@ -784,16 +784,16 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 
 _Vídeo de explicação sobre a arquitetura do protótipo físico: (coloque aqui o link do vídeo)_
 
-_Descreva as tecnologias utilizadas de forma detalhada (visão de tecnologia).
+&nbsp;&nbsp;&nbsp;&nbsp;A arquitetura do protótipo consiste em um sistema de sensores conectados a dispositivos de monitoramento, projetados para observar o funcionamento de duas máquinas: um compressor e uma prensa. Cada máquina possui seu próprio condicionador de sinal, que coleta dados de diferentes sensores e transmite essas informações a um sistema central. 
 
-Descreva a arquitetura usando um diagrama de blocos similar à visão anterior, porém especificando as tecnologias utilizadas. O diagrama de arquitetura deve:_
-- _Mostrar microcontroladores, incluindo descrições de sua função no sistema (por exemplo: "Irá processar o sinal dos sensores a cada X minutos")_
-- _Mostrar sensores, incluindo descrição de função e especificações técnicas do tipo de informação que será coletada_
-- _Mostrar apresentadores de informação (displays), incluindo descrição de que tipo de informação será apresentada (por exemplo, "Mostrar temperatura dos sensores")_
-- _Mostrar atuadores, caso existam na solução, incluindo descrições do que irão acionar (por exemplo, "Ligar motor de irrigação durante x minutos")_
-- _Mostrar o broker MQTT e o dashboard que é a interface do usuário_
-- _Mostrar ligações entre os elementos (com fio ou sem fio) – incluindo conexões com sensores e atuadores, conexão com WiFi, entre outros._
-_Faça uma tabela dos possíveis componentes utilizados. Todos os componentes devem estar presentes na arquitetura._
+&nbsp;&nbsp;&nbsp;&nbsp;O condicionador de sinal do compressor utiliza sensores de temperatura e vibração para detectar variações térmicas e mudanças de vibração no equipamento, sinalizando possíveis falhas ou necessidade de manutenção. Da mesma forma, o condicionador de sinal da prensa é equipado com um sensor de distância para medir a posição do pistão, ajudando a monitorar o ciclo de operação. Ambos os condicionadores amplificam os sinais dos sensores com uma antena, ampliando o alcance dos microcontroladores que processam os dados e gerenciam a comunicação com o restante da rede. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;Cada condicionador tem sua própria fonte de energia, composta por carregadores e conversores  para garantir a autonomia. Além disso, dispositivos de entrada indicam o status da troca de óleo, e dispositivos de saída, como LEDs e displays LCD, fornecem indicações visuais sobre o status das máquinas e as leituras dos sensores. A comunicação entre os condicionadores e o sistema central é realizada via protocolo MQTT, um padrão de IoT adequado para redes com largura de banda limitada. Os dados processados pelos microcontroladores são enviados a um servidor web usando o broker MQTT, que assegura a entrega eficiente das informações ao servidor.
+
+ &nbsp;&nbsp;&nbsp;&nbsp;O servidor, hospedado na plataforma Ubidots, armazena, processa e exibe os dados em um dashboard acessível ao cliente. O banco de dados do Ubidots armazena informações críticas sobre o status e a identificação dos dispositivos, permitindo ao cliente acessar relatórios e análises históricas. O dashboard oferece uma interface para monitorar as máquinas em tempo real, exibindo leituras dos sensores, necessidade de troca de óleo, tempo de uso de cada máquina e variações de distância e temperatura ao longo do tempo. Caso necessário, o cliente pode enviar comandos de volta ao sistema por meio do protocolo MQTT, completando o ciclo de comunicação e controle.
+
+ &nbsp;&nbsp;&nbsp;&nbsp;O usuário pode interagir tanto com o produto físico quanto com o dashboard. No dispositivo físico, LEDs e o display LCD indicam os estados da máquina, como superaquecimento ou a necessidade de troca de óleo, com a possibilidade de reiniciar o contador de troca de óleo pelo botão do dispositivo. No dashboard, o usuário tem acesso a dados detalhados, como histórico de temperatura e tempo de operação da máquina, e pode gerenciar as trocas de óleo remotamente.
+
 
 | **Componente** | **Descrição** | **Tipo** | 
 |----------|----------|----------|
