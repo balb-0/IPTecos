@@ -862,31 +862,31 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
     <div style="display: inline-block; text-align: center; margin-right: 10px;">
       <h4>Teste 1</h4>
       <a href="https://youtube.com/shorts/YFqT5zZgsZ4">
-        <img src="https://i9.ytimg.com/vi_webp/YFqT5zZgsZ4/mq2.webp?sqp=CKC8nboG-oaymwEoCMACELQB8quKqQMcGADwAQH4AY4CgALgA4oCDAgAEAEYZSBTKEIwDw==&rs=AOn4CLD5yOplZcknxkFvMdimEsNxLNH5JQ" alt="Thumbnail 1" width="200" />
+        <img src="https://i3.ytimg.com/vi/shorts/I4A5V3ld5l4/maxresdefault.jpg" alt="Thumbnail 1" width="200" />
       </a>
     </div>
     <div style="display: inline-block; text-align: center; margin-right: 10px;">
       <h4>Teste 2</h4>
       <a href="https://youtube.com/shorts/Ry0grD9ZtCk">
-        <img src="https://i9.ytimg.com/vi_webp/Ry0grD9ZtCk/mq2.webp?sqp=CKC8nboG-oaymwEoCMACELQB8quKqQMcGADwAQH4AY4CgALgA4oCDAgAEAEYZSBYKEgwDw==&rs=AOn4CLB_Rsa6867VKPeqx_3G_31FOCkzbg" alt="Thumbnail 2" width="200" />
+        <img src="https://i3.ytimg.com/vi/shorts/I4A5V3ld5l4/maxresdefault.jpg" alt="Thumbnail 2" width="200" />
       </a>
     </div>
     <div style="display: inline-block; text-align: center; margin-right: 10px;">
       <h4>Teste 3</h4>
       <a href="https://youtube.com/shorts/I4A5V3ld5l4">
-        <img src="https://i9.ytimg.com/vi_webp/I4A5V3ld5l4/mq2.webp?sqp=CKC8nboG-oaymwEoCMACELQB8quKqQMcGADwAQH4AY4CgALgA4oCDAgAEAEYZSBRKEEwDw==&rs=AOn4CLDHDQri_2MTpYSan_DZNriEUzOIgw" alt="Thumbnail 3" width="200" />
+        <img src="https://i3.ytimg.com/vi/shorts/I4A5V3ld5l4/maxresdefault.jpg" alt="Thumbnail 3" width="200" />
       </a>
     </div>
     <div style="display: inline-block; text-align: center; margin-right: 10px;">
       <h4>Teste 4</h4>
       <a href="https://youtu.be/DoAhofVMEsQ">
-        <img src="https://i9.ytimg.com/vi_webp/DoAhofVMEsQ/mq2.webp?sqp=CPS5nboG-oaymwEmCMACELQB8quKqQMa8AEB-AH-CYACqAWKAgwIABABGEsgYyhlMA8=&rs=AOn4CLCKiPA9Z3QgKQyiHTdI9ajUFqpc4Q" alt="Thumbnail 4" width="200" />
+        <img src="https://i3.ytimg.com/vi/DoAhofVMEsQ/maxresdefault.jpg" alt="Thumbnail 4" width="200" />
       </a>
     </div>
     <div style="display: inline-block; text-align: center;">
       <h4>Teste 5</h4>
       <a href="https://youtu.be/3EDGXAyfA_g">
-        <img src="https://i9.ytimg.com/vi_webp/3EDGXAyfA_g/mq2.webp?sqp=CPS5nboG-oaymwEmCMACELQB8quKqQMa8AEB-AH-CYACqAWKAgwIABABGEogYyhlMA8=&rs=AOn4CLCwOIsjTnQyCWIe0r0UuPoiipFrHQ" alt="Thumbnail 5" width="200" />
+        <img src="https://i3.ytimg.com/vi/3EDGXAyfA_g/maxresdefault.jpg" alt="Thumbnail 5" width="200" />
       </a>
     </div>
   </p>
