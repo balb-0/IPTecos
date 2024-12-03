@@ -564,7 +564,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 <div align="center">
 <sub><a name="f"></a>Figura X - Mapa de jornada - Pablo</sub></br>
-<img src="..\assets\mapa_jornada_pablo.jpg" width="70%" alt="Mapa Jornada Pablo"/></br>
+<img src="..\assets\jornada_do_usuario_pablo.png" width="70%" alt="Mapa Jornada Pablo"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 <p>
