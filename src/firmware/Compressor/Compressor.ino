@@ -237,6 +237,9 @@ class DispositivoCompressor {
     unsigned long _tempoIntervaloRelatorios = 1000; // Intervalo para envio de dados
     unsigned long _tempoUltimaTrocaOleo = 0; // Tempo desde a última troca de óleo
     unsigned long _tempoLimiteUsoOleo = 10000; // Intervalo recomendado para troca de óleo
+    unsigned long _tempoUltimaTrocaDisplay = 0; // Controle do tempo para alternar display
+    unsigned long _intervaloAlternanciaDisplay = 2000; // Intervalo de alternância (2 segundos)
+    bool _exibirTemperatura = true; // Controle para alternância de exibição
 
     float _limiteTemperatura = 50.0; // Limite de temperatura
 
@@ -309,8 +312,14 @@ class DispositivoCompressor {
     // Mantém as operações do dispositivo de forma contínua
 
     void operar() {
-      // Atualiza o controle de tempoL
+      // Atualiza o controle de tempo
       unsigned long _tempoAtual = millis();
+
+      // Alterna a exibição no display a cada 2 segundos
+      if (_tempoAtual - _tempoUltimaTrocaDisplay >= _intervaloAlternanciaDisplay) {
+        _tempoUltimaTrocaDisplay = _tempoAtual;
+        _exibirTemperatura = !_exibirTemperatura; // Alterna entre true e false
+      }
 
       // Mantém o envio dos relatórios para o Ubidots com um intervalo de 500ms entre eles
       if (_tempoAtual - _tempoUltimoRelatorio >= _tempoIntervaloRelatorios) {
@@ -321,8 +330,12 @@ class DispositivoCompressor {
         unsigned long _tempoLigado = sensorVibracao.calcularTempoLigado(); // Mantém atualizado o cálculo do tempo ligado
 
         if (!isnan(_temperatura)) {
-          display.exibirTemperatura(_temperatura); // Exibe a temperatura
-          display.exibirTempoUsoOleo(_tempoLigado);  // Exibe o tempo de uso do óleo
+          // Alterna entre exibir temperatura e tempo de uso do óleo
+          if (_exibirTemperatura) {
+            display.exibirTemperatura(_temperatura);
+          } else {
+            display.exibirTempoUsoOleo(_tempoLigado);
+          }
         } else {
           display.exibirErro(); // Exibe mensagem de erro caso não seja possível realizar alguma leitura
         }
