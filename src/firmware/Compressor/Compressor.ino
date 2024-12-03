@@ -12,167 +12,154 @@
 #define REG_OUT_X_MSB 0x01
 
 // Configurações da plataforma Ubidots
-const char *UBIDOTS_TOKEN = "BBUS-nQhubeoMQ6ywNUlkcqtCTRno5uqSVo"; // Token de autenticação Ubidots
-const char *WIFI_SSID = "Inteli.Iot"; // Nome da rede Wi-Fi
-const char *WIFI_PASS = "@Intelix10T#"; // Senha da rede Wi-Fi
-const char *DEVICE_LABEL = "sensor_compressor_g03"; // Rótulo do dispositivo no Ubidots
-const char *VARIABLE_LABEL1 = "tempo_ligado"; // Variável para tempo ligado
-const char *VARIABLE_LABEL2 = "temperatura-1"; // Variável para temperatura
-const char *VARIABLE_LABEL3 = "estado_compressor"; // Variável para estado do compressor (ligado/desligado)
-const char *VARIABLE_LABEL4 = "troca_oleo_necessaria"; // Variável para alertar a necessidade de troca de óleo
-const char *BUTTON_VARIABLE = "registro_troca_oleo"; // Variável que indica quando o óleo foi trocado
-const char *CLIENT_ID = "carbone";
-bool botaoUbidots = false;
+const char *TOKEN_UBIDOTS_G03 = "BBUS-nQhubeoMQ6ywNUlkcqtCTRno5uqSVo"; // Token do grupo no Ubidots
+const char *SSID_WIFI = "Inteli.Iot"; // Nome da rede Wi-Fi
+const char *SENHA_WIFI = "@Intelix10T#"; // Senha da rede Wi-Fi
+const char *DISPOSITIVO = "sensor_compressor_g03"; // Rótulo do dispositivo no Ubidots
+const char *TEMPO_LIGADO = "tempo_ligado"; // Variável para tempo ligado
+const char *TEMPERATURA = "temperatura-1"; // Variável para temperatura
+const char *ESTADO_COMPRESSOR = "estado_compressor"; // Variável para estado do compressor (ligado/desligado)
+const char *ALERTA_TROCA_OLEO = "troca_oleo_necessaria"; // Variável para alertar a necessidade de troca de óleo
+const char *BOTAO_UBIDOTS = "registro_troca_oleo"; // Variável que indica quando o óleo foi trocado
+const char *ID_CLIENTE = "carbone"; // ID do usuário (crie um)
 
-LiquidCrystal_I2C lcd(0x27, 16, 2);
+bool botaoUbidots = false; // Variável para monitorar o estado do botão de troca de óleo no Ubidots
 
-void callback(char *topic, byte *payload, unsigned int length) {
-  Serial.print("Message arrived [");
-  Serial.print(topic);
-  Serial.print("] ");
-  for (int i = 0; i < length; i++) {
-    Serial.print((char)payload[i]);
-  }
+// Instância para o display LCD I2C
+LiquidCrystal_I2C displayLCD(0x27, 16, 2); 
 
-  String message;
-  for (int i = 0; i < length; i++) {
-    message += (char)payload[i];
-  }
-
-  int state = message.toInt();
-  if (state == 1) {
-    botaoUbidots = true;
-  } else {
-    botaoUbidots = false;
-  }
-  Serial.println("");
+// Função de callback necessária para receber variáveis do Ubidots
+void _callback(char *topic, byte *payload, unsigned int length) {
+  int state = atoi((char *)payload);
+  botaoUbidots = (state == 1);
+  Serial.println(botaoUbidots ? "Botão Ubidots pressionado" : "Botão Ubidots desativado");
 }
 
 // Classe para conexão e publicação no Ubidots
-class UbidotsConnector {
+class ConectorUbidots {
   private:
-    Ubidots ubidots = Ubidots(UBIDOTS_TOKEN, CLIENT_ID);
+    Ubidots ubidots = Ubidots(TOKEN_UBIDOTS_G03, ID_CLIENTE);
 
   public:
+    // Conecta ao Wi-Fi e inicializa o Ubidots
     void iniciar() {
-      // Conecta ao Wi-Fi e inicializa o Ubidots
-      ubidots.connectToWifi(WIFI_SSID, WIFI_PASS);
-      ubidots.setCallback(callback);
+      ubidots.connectToWifi(SSID_WIFI, SENHA_WIFI);
+      ubidots.setCallback(_callback);
       ubidots.setup();
       ubidots.reconnect();
-      ubidots.subscribeLastValue(DEVICE_LABEL, BUTTON_VARIABLE);
+      ubidots.subscribeLastValue(DISPOSITIVO, BOTAO_UBIDOTS);
     }
 
     void conectar() {
       // Reconecta ao Ubidots caso a conexão caia
       if (!ubidots.connected()) {
         ubidots.reconnect();
-        ubidots.subscribeLastValue(DEVICE_LABEL, BUTTON_VARIABLE);
+        ubidots.subscribeLastValue(DISPOSITIVO, BOTAO_UBIDOTS);
       }
       ubidots.loop();
     }
 
-    void publicar(const char *variableLabel, float value) {
+    void publicar(const char *labelVariavel, float valorVariavel) {
       // Publica dados no Ubidots
-      ubidots.add(variableLabel, value);
-      ubidots.publish(DEVICE_LABEL);
+      ubidots.add(labelVariavel, valorVariavel);
+      ubidots.publish(DISPOSITIVO);
     }
 };
 
 // Classe para gerenciar o sensor de vibração (acelerômetro)
-class SensorVibr {
+class SensorVibracao {
   private:
-    uint8_t sdaPin, sclPin; // Pinos de comunicação I2C
-    float lastX = 0, lastY = 0, lastZ = 0; // Últimos valores de aceleração
-    unsigned long lastVibrationTime = 0; // Momento da última vibração
-    unsigned long tempoInicioLigado = 0; // Tempo em que o compressor foi ligado
-    unsigned long tempoTotalLigado = 0; // Tempo total que o compressor esteve ligado
+    uint8_t _pinSda, _pinScl; // Pinos de comunicação I2C
+    float _ultimoValorX = 0, _ultimoValorY = 0, _ultimoValorZ = 0; // Últimos valores de aceleração
+    unsigned long _ultimoRegistroVibracao = 0; // Momento da última vibração
+    unsigned long _tempoLigadoInicio = 0; // Tempo em que o compressor foi ligado
+    unsigned long _tempoTotalLigado = 0; // Tempo total que o compressor esteve ligado
 
-    void lerAcelerometro(float &x, float &y, float &z) {
-      // Lê os dados do acelerômetro
+    // Lê os dados do acelerômetro
+    void _medirAceleracao(float &x, float &y, float &z) {
       Wire.beginTransmission(MMA8452_ADDRESS);
       Wire.write(REG_OUT_X_MSB);
       Wire.endTransmission(false);
       Wire.requestFrom(MMA8452_ADDRESS, 6);
 
       if (Wire.available() == 6) {
-        int16_t xRaw = (Wire.read() << 8) | Wire.read();
-        int16_t yRaw = (Wire.read() << 8) | Wire.read();
-        int16_t zRaw = (Wire.read() << 8) | Wire.read();
+        int16_t xInicial = (Wire.read() << 8) | Wire.read();
+        int16_t yInicial = (Wire.read() << 8) | Wire.read();
+        int16_t zInicial = (Wire.read() << 8) | Wire.read();
 
-        x = (float)xRaw / 4096;
-        y = (float)yRaw / 4096;
-        z = (float)zRaw / 4096;
+        x = (float)xInicial / 4096;
+        y = (float)yInicial / 4096;
+        z = (float)zInicial / 4096;
       }
     }
 
   public:
-    SensorVibr(uint8_t sda, uint8_t scl) : sdaPin(sda), sclPin(scl) {}
+    SensorVibracao(uint8_t pinSda, uint8_t pinScl) : _pinSda(pinSda), _pinScl(pinScl) {}
 
-    bool compressorLigado = false; // Estado do compressor
+    bool estadoCompressor = false; // Estado do compressor
 
-    void iniciar(uint8_t rangeG = 2) {
+    void iniciar(uint8_t faixa = 2) {
       // Inicializa o acelerômetro com o alcance configurado
-      Wire.begin(sdaPin, sclPin);
+      Wire.begin(_pinSda, _pinScl);
       Wire.beginTransmission(MMA8452_ADDRESS);
       Wire.write(REG_CTRL_REG1);
       Wire.write(0x01);
       Wire.endTransmission();
 
-      uint8_t range = 0x00;
-      if (rangeG == 4) range = 0x01;
-      else if (rangeG == 8) range = 0x02;
+      uint8_t _faixa = 0x00;
+      if (faixa == 4) _faixa = 0x01;
+      else if (faixa == 8) _faixa = 0x02;
 
       Wire.beginTransmission(MMA8452_ADDRESS);
       Wire.write(REG_XYZ_DATA_CFG);
-      Wire.write(range);
+      Wire.write(_faixa);
       Wire.endTransmission();
     }
 
-    bool estaVibrando(float threshold = 0.5) {
+    bool verificarEstadoCompressor(float tolerancia = 0.5) {
       // Verifica se o compressor está vibrando com base em um limite
       float x, y, z;
-      lerAcelerometro(x, y, z);
+      _medirAceleracao(x, y, z);
 
-      float diffX = abs(x - lastX);
-      float diffY = abs(y - lastY);
-      float diffZ = abs(z - lastZ);
+      float _diferencaX = abs(x - _ultimoValorX);
+      float _diferencaY = abs(y - _ultimoValorY);
+      float _diferencaZ = abs(z - _ultimoValorZ);
 
       // Atualiza os últimos valores com uma média ponderada
-      lastX = (lastX * 0.9) + (x * 0.1);
-      lastY = (lastY * 0.9) + (y * 0.1);
-      lastZ = (lastZ * 0.9) + (z * 0.1);
+      _ultimoValorX = (_ultimoValorX * 0.9) + (x * 0.1);
+      _ultimoValorY = (_ultimoValorY * 0.9) + (y * 0.1);
+      _ultimoValorZ = (_ultimoValorZ * 0.9) + (z * 0.1);
 
-      if (diffX > threshold || diffY > threshold || diffZ > threshold) {
+      if (_diferencaX > tolerancia || _diferencaY > tolerancia || _diferencaZ > tolerancia) {
         // Detecta vibração
-        if (!compressorLigado) {
-          compressorLigado = true;
-          tempoInicioLigado = millis();
+        if (!estadoCompressor) {
+          estadoCompressor = true;
+          _tempoLigadoInicio = millis();
         }
-        lastVibrationTime = millis();
+        _ultimoRegistroVibracao = millis();
         return true;
-      } else if (compressorLigado && millis() - lastVibrationTime > 500) {
+      } else if (estadoCompressor && millis() - _ultimoRegistroVibracao > 500) {
         // Se não vibrar por mais de 500ms, considera o compressor desligado
-        compressorLigado = false;
-        tempoTotalLigado += millis() - tempoInicioLigado;
+        estadoCompressor = false;
+        _tempoTotalLigado += millis() - _tempoLigadoInicio;
       }
       return false;
     }
 
-    unsigned long tempoLigado() const {
+    unsigned long calcularTempoLigado() const {
       // Retorna o tempo total que o compressor esteve ligado
-      if (compressorLigado) {
-        return tempoTotalLigado + (millis() - tempoInicioLigado);
+      if (estadoCompressor) {
+        return _tempoTotalLigado + (millis() - _tempoLigadoInicio);
       }
-      return tempoTotalLigado;
+      return _tempoTotalLigado;
     }
 };
 
 // Classe para gerenciar o sensor de temperatura
-class SensorTemp {
+class SensorTemperatura {
   private:
     BME280I2C sensor; // Sensor BME280
-    float lastTemp = 0;
+    float ultimaTemperatura = 0;
 
   public:
     void iniciar() {
@@ -183,15 +170,15 @@ class SensorTemp {
       }
     }
 
-    float medir() {
+    float medirTemperatura() {
       // Mede a temperatura
-      float t = sensor.temp();
-      if (isnan(t)) {
+      float temperatura = sensor.temp();
+      if (isnan(temperatura)) {
         Serial.println("Erro ao ler temperatura!");
-        return lastTemp;
+        return ultimaTemperatura;
       }
-      lastTemp = t;
-      return t;
+      ultimaTemperatura = temperatura;
+      return temperatura;
     }
 };
 
@@ -200,144 +187,145 @@ class DisplayLCD {
 
   public:
     void iniciar() {
-      lcd.begin(16, 2);      // Inicializa o LCD
-      lcd.backlight();  // Liga a luz de fundo
-      lcd.print("Iniciando...");
+      displayLCD.init();      // Inicializa o LCD
+      displayLCD.backlight();  // Liga a luz de fundo
+      displayLCD.print("Iniciando...");
     }
 
     void exibirTemperatura(float temperatura) {
-        lcd.clear();
-        lcd.setCursor(0, 0);
-        lcd.print("Temp compressor: ");
-        lcd.setCursor(4, 1);
-        lcd.print(temperatura);
-        lcd.print(" C");
+      displayLCD.clear();
+      displayLCD.setCursor(0, 0);
+      displayLCD.print("Temp compressor: ");
+      displayLCD.setCursor(4, 1);
+      displayLCD.print(temperatura);
+      displayLCD.print(" C");
     }
 
-    void exibirTempoOleo(unsigned long tempoUsoOleo) {
-      lcd.clear();
-      lcd.setCursor(0, 0);
-      lcd.print("Tempo Uso Oleo: ");
-      lcd.setCursor(4, 1);
-      lcd.print(tempoUsoOleo/1000);
-      lcd.print(" s");
+    void exibirTempoUsoOleo(unsigned long tempoUsoOleo) {
+      displayLCD.clear();
+      displayLCD.setCursor(0, 0);
+      displayLCD.print("Tempo Uso Oleo: ");
+      displayLCD.setCursor(4, 1);
+      displayLCD.print(tempoUsoOleo/1000);
+      displayLCD.print(" s");
     }
 
     void exibirErro() {
-      lcd.clear();
-      lcd.setCursor(0, 1);
-      lcd.print("Erro no sensor!");
+      displayLCD.clear();
+      displayLCD.setCursor(0, 1);
+      displayLCD.print("Erro no sensor!");
     }
 };
 
 
 // Classe principal que gerencia a máquina compressor
-class CompressorMaquina {
+class DispositivoCompressor {
   private:
-    SensorVibr sensorVibr;
-    SensorTemp sensorTemp;
-    UbidotsConnector ubidots;
+    SensorVibracao sensorVibracao;
+    SensorTemperatura sensorTemperatura;
+    ConectorUbidots ubidots;
     DisplayLCD display;
 
-    unsigned long lastReportTime = 0; // Controle de intervalo de relatórios
-    unsigned long reportInterval = 1000; // Intervalo para envio de dados
+    unsigned long _tempoUltimoRelatorio = 0; // Controle de intervalo de relatórios
+    unsigned long _tempoIntervaloRelatorios = 2000; // Intervalo para envio de dados
+    unsigned long _tempoUltimaTrocaOleo = 0; // Tempo desde a última troca de óleo
+    unsigned long _tempoLimiteUsoOleo = 10000; // Intervalo recomendado para troca de óleo
 
-    unsigned long lastOilChangeTime = 0; // Tempo desde a última troca de óleo
-    unsigned long oilChangeInterval = 10000; // Intervalo recomendado para troca de óleo
-    uint8_t oilChangeButtonPin; // Pino do botão para troca de óleo
-    bool oilChangeNeed = false;
+    float _limiteTemperatura = 50.0; // Limite de temperatura
 
-    float temperatureThreshold = 50.0; // Limite de temperatura
+    bool _trocaOleoNecessaria = false;
 
-    uint8_t greenLEDPin, redLEDPin, yellowLEDPin; // Pinos dos LEDs de status
+    uint8_t _pinLEDVerde, _pinLEDVermelho, _pinLEDAmarelo; // Pinos dos LEDs de status
+    uint8_t _pinBotaoTrocaOleo; // Pino do botão para troca de óleo
 
-    void checkOilChange() {
-      unsigned long currentTime = millis();
-      unsigned long timeSinceLastChange = currentTime - lastOilChangeTime;
+    void _checarTrocaOleo() {
+      unsigned long _tempoAtual = millis();
+      unsigned long _tempoAposUltimaTroca = _tempoAtual - _tempoUltimaTrocaOleo;
 
-      if (digitalRead(oilChangeButtonPin) == HIGH || botaoUbidots == true) {
+      if (digitalRead(_pinBotaoTrocaOleo) == HIGH || botaoUbidots == true) {
         botaoUbidots = false;
-        lastOilChangeTime = currentTime;
-        oilChangeNeed = false;
-        digitalWrite(yellowLEDPin, LOW);
+        _tempoUltimaTrocaOleo = _tempoAtual;
+        _trocaOleoNecessaria = false;
+        digitalWrite(_pinLEDAmarelo, LOW);
         Serial.println("Troca de óleo realizada.");
       }
 
-      if (timeSinceLastChange > oilChangeInterval) {
-        oilChangeNeed = true;
-        digitalWrite(yellowLEDPin, HIGH);
+      if (_tempoAposUltimaTroca > _tempoLimiteUsoOleo) {
+        _trocaOleoNecessaria = true;
+        digitalWrite(_pinLEDAmarelo, HIGH);
         Serial.println("Troca de óleo necessária!");
       }
     }
 
-    void checkTemperature(float temperature) {
-      if (temperature > temperatureThreshold) {
-        digitalWrite(redLEDPin, HIGH);
+    void _checarSuperAquecimento(float temperatura) {
+      if (temperatura > _limiteTemperatura) {
+        digitalWrite(_pinLEDVermelho, HIGH);
       } else {
-        digitalWrite(redLEDPin, LOW);
+        digitalWrite(_pinLEDVermelho, LOW);
       }
     }
 
   public:
-    CompressorMaquina(uint8_t vibrSDA, uint8_t vibrSCL, uint8_t buttonPin, 
-                      uint8_t greenPin, uint8_t redPin, uint8_t yellowPin)
-      : sensorVibr(vibrSDA, vibrSCL), oilChangeButtonPin(buttonPin),
-        greenLEDPin(greenPin), redLEDPin(redPin), yellowLEDPin(yellowPin) {}
+    DispositivoCompressor(uint8_t pinSda, uint8_t pinScl, uint8_t pinBotaoTrocaOleo, 
+                      uint8_t pinLEDVerde, uint8_t pinLEDVermelho, uint8_t pinLEDAmarelo)
+      : sensorVibracao(pinSda, pinScl), _pinBotaoTrocaOleo(pinBotaoTrocaOleo),
+        _pinLEDVerde(pinLEDVerde), _pinLEDVermelho(pinLEDVermelho), _pinLEDAmarelo(pinLEDAmarelo) {}
 
     void iniciar() {
-      pinMode(greenLEDPin, OUTPUT);
-      pinMode(redLEDPin, OUTPUT);
-      pinMode(yellowLEDPin, OUTPUT);
 
-      pinMode(oilChangeButtonPin, INPUT);
+      pinMode(_pinLEDVerde, OUTPUT);
+      pinMode(_pinLEDVermelho, OUTPUT);
+      pinMode(_pinLEDAmarelo, OUTPUT);
 
-      sensorVibr.iniciar();
-      sensorTemp.iniciar();
-      ubidots.iniciar();
+      pinMode(_pinBotaoTrocaOleo, INPUT);
+
+      Serial.begin(115200);
+
+      sensorVibracao.iniciar();
+      sensorTemperatura.iniciar();
       display.iniciar();
+      ubidots.iniciar();
 
-      lastOilChangeTime = millis();
+      _tempoUltimaTrocaOleo = millis();
     }
 
     void operar() {
       unsigned long currentMillis = millis();
-      if (currentMillis - lastReportTime >= reportInterval) {
-        lastReportTime = currentMillis;
+      if (currentMillis - _tempoUltimoRelatorio >= _tempoIntervaloRelatorios) {
+        _tempoUltimoRelatorio = currentMillis;
 
-        bool vibrando = sensorVibr.estaVibrando();
-        float temperatura = sensorTemp.medir();
-        unsigned long tempoLigado = sensorVibr.tempoLigado();
+        bool _estadoCompressor = sensorVibracao.verificarEstadoCompressor();
+        float _temperatura = sensorTemperatura.medirTemperatura();
+        unsigned long _tempoLigado = sensorVibracao.calcularTempoLigado();
 
-        if (!isnan(temperatura)) {
-          display.exibirTemperatura(temperatura); // Exibe a temperatura
-          display.exibirTempoOleo(tempoLigado);  // Exibe o tempo de uso do óleo
+        if (!isnan(_temperatura)) {
+          display.exibirTemperatura(_temperatura); // Exibe a temperatura
+          display.exibirTempoUsoOleo(_tempoLigado);  // Exibe o tempo de uso do óleo
         } else {
           display.exibirErro(); // Exibe mensagem de erro
         }
 
         ubidots.conectar();
-        ubidots.publicar(VARIABLE_LABEL1, tempoLigado / 1000);
-        ubidots.publicar(VARIABLE_LABEL2, temperatura);
-        ubidots.publicar(VARIABLE_LABEL3, sensorVibr.compressorLigado);
-        ubidots.publicar(VARIABLE_LABEL4, oilChangeNeed);
+        ubidots.publicar(TEMPO_LIGADO, _tempoLigado / 1000);
+        ubidots.publicar(TEMPERATURA, _temperatura);
+        ubidots.publicar(ESTADO_COMPRESSOR, sensorVibracao.estadoCompressor);
+        ubidots.publicar(ALERTA_TROCA_OLEO, _trocaOleoNecessaria);
 
-        checkOilChange();
-        checkTemperature(temperatura);
+        _checarTrocaOleo();
+        _checarSuperAquecimento(_temperatura);
       }
     }
 };
 
 
 // Instância do compressor
-CompressorMaquina compressor(21, 22, 34, 27, 26, 14);
+DispositivoCompressor dispositivo(21, 22, 34, 27, 26, 14);
 
 void setup() {
-  // Configurações iniciais do ESP32
-  Serial.begin(115200);
-  compressor.iniciar();
+  dispositivo.iniciar();
 }
 
 void loop() {
   // Loop principal
-  compressor.operar();
+  dispositivo.operar();
 }
