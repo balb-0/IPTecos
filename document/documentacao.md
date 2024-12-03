@@ -773,6 +773,9 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 
 ### 3.3.5. Arquitetura do Protótipo(sprint 4)	
 
+&nbsp;&nbsp;&nbsp;&nbsp; A arquitetura do protótipo define a estrutura e a organização das tecnologias de um sistema para atender aos requisitos de um projeto. No contexto atual, em que se desenvolveu dois dispositivos IoT para monitoramento de máquinas, a arquitetura do protótipo especifica as tecnologias utilizadas, como os sensores ,microcontroladores e softwares, bem como suas funções dentro do projeto. Construir uma boa arquitetura do protótipo é extremamente importante pois proporciona uma base sólida para o desenvolvimento do projeto, o que por sua vez colabora para que o projeto atenda aos requisitos predefinidos. Dessa forma, a arquitetura do protótipo proporciona uma visão mais clara sobre o projeto IoT desenvolvido para o IPT.
+
+
 _Vídeo de explicação sobre a arquitetura do protótipo físico: (coloque aqui o link do vídeo)_
 
 _Descreva as tecnologias utilizadas de forma detalhada (visão de tecnologia).
