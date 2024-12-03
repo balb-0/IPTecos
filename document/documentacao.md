@@ -987,6 +987,18 @@ Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esq
 _Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
 Também inclua figuras da versão final do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
 
+### 3.4.6. Testes de Usabilidade 
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os testes de usabilidade foram realizados no INTELI, localizado em São Paulo, SP, no dia 2 de dezembro de 2024. O objetivo principal foi validar a funcionalidade da aplicação IoT para monitoramento de vibração, contemplando dois cenários de uso: o monitoramento de vibração em um compressor e em uma prensa. O público presente incluiu orientadores, professores e alunos das turmas 11 e 12, que participaram ativamente do processo, oferecendo observações e feedback durante o experimento.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;Inicialmente, um problema técnico foi detectado na solução destinada à prensa pouco antes do início dos testes, impossibilitando seu uso naquele momento. Diante disso, optou-se por testar a solução projetada para o compressor, utilizando o motor de um carro como alternativa prática para simular condições reais de operação. Essa abordagem permitiu que o experimento prosseguisse dentro do cronograma e sem prejuízo para a análise da funcionalidade da aplicação.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os resultados obtidos foram satisfatórios. Durante o teste, os dados de vibração foram coletados e transmitidos corretamente, permitindo uma visualização precisa na plataforma utilizada. Os participantes observaram que o sistema respondeu bem às condições simuladas, e os resultados obtidos indicaram que a solução é viável e confiável.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;Após a conclusão do teste, o dispositivo da prensa foi reparado e agora está em pleno funcionamento, o que possibilita novos testes para validar o sistema nesse contexto específico. Essa etapa futura será essencial para confirmar a robustez da solução em diferentes cenários.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, o teste foi um marco importante no desenvolvimento da aplicação, destacando sua capacidade de adaptação a diferentes contextos industriais e reforçando a confiabilidade da solução. A escolha de utilizar o motor de um carro como alternativa se mostrou acertada, demonstrando a flexibilidade do projeto e garantindo a continuidade do processo de validação. A partir dos próximos testes, espera-se consolidar a aplicação como uma ferramenta eficiente para monitoramento industrial, permitindo futuras expansões e melhorias baseadas nas demandas identificadas durante sua implementação prática.  
+
 # <a name="c4"></a>4. Conclusões e Recomendações
 
 _Escreva, de forma resumida, sobre os principais resultados do seu projeto e faça recomendações formais ao seu parceiro de projeto em relação ao uso dessa solução. Você pode aproveitar este espaço para comentar sobre possíveis materiais extras._
