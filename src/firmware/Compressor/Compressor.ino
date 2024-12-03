@@ -11,7 +11,7 @@
 #define REG_OUT_X_MSB 0x01
 
 // Configurações da plataforma Ubidots
-const char *UBIDOTS_TOKEN = "BBUS-OZPHnh1xPcvBbnhMkdajclu62aswpi"; // Token de autenticação Ubidots
+const char *UBIDOTS_TOKEN = "BBUS-nQhubeoMQ6ywNUlkcqtCTRno5uqSVo"; // Token de autenticação Ubidots
 const char *WIFI_SSID = "Inteli.Iot"; // Nome da rede Wi-Fi
 const char *WIFI_PASS = "@Intelix10T#"; // Senha da rede Wi-Fi
 const char *DEVICE_LABEL = "sensor_compressor_g03"; // Rótulo do dispositivo no Ubidots
@@ -20,6 +20,7 @@ const char *VARIABLE_LABEL2 = "temperatura-1"; // Variável para temperatura
 const char *VARIABLE_LABEL3 = "estado_compressor"; // Variável para estado do compressor (ligado/desligado)
 const char *VARIABLE_LABEL4 = "troca_oleo_necessaria"; // Variável para alertar a necessidade de troca de óleo
 const char *BUTTON_VARIABLE = "registro_troca_oleo"; // Variável que indica quando o óleo foi trocado
+const char *CLIENT_ID = "carbone";
 bool botaoUbidots = false;
 
 LiquidCrystal_I2C lcd(0x27, 16, 2);
@@ -49,7 +50,7 @@ void callback(char *topic, byte *payload, unsigned int length) {
 // Classe para conexão e publicação no Ubidots
 class UbidotsConnector {
   private:
-    Ubidots ubidots = Ubidots(UBIDOTS_TOKEN);
+    Ubidots ubidots = Ubidots(UBIDOTS_TOKEN, CLIENT_ID);
 
   public:
     void iniciar() {
