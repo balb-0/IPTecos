@@ -715,7 +715,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 
 <div align="center">
 <sub>Figura X - Arquitetura de Solução</sub>
-<img src="/assets/Arquitetura_de_Solução_02.png">
+<img src="../assets/arquitetura.png">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
