@@ -4,7 +4,6 @@
 #include <LiquidCrystal_I2C.h>
 #include "UbidotsEsp32Mqtt.h"
 
-
 // Constantes para o endereço e registros do acelerômetro MMA8452
 #define MMA8452_ADDRESS 0x1C
 #define REG_CTRL_REG1 0x2A
