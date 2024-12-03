@@ -384,7 +384,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 <div align="center">
 <sub>Figura X - Bill of Material - Compressor (BOM) </sub><br>
-<img src="../assets/bom_compressor.png" width="80%" ><br>
+<img src="../assets/bom_compressor.jpg" width="80%" ><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
