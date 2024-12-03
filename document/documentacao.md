@@ -394,16 +394,25 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 - **ESP32**  
   - **Descrição**: Microcontrolador com conectividade Wi-Fi e Bluetooth.  
 
+---
+
 ### 2. Diversos
 - **Sensor térmico (DHT22)**  
   - **Descrição**: Sensor de temperatura e umidade de alta precisão.  
 
 - **Acelerômetro (WH-616)**  
-  - **Descrição**: Sensor de aceleração em três eixos, utilizado para monitoramento de vibrações.  
+  - **Descrição**: Sensor de aceleração em três eixos, utilizado para monitoramento de vibrações.
+
+- **Antena**
+  - **Descrição**: Antena utilizada para conectividade Wifi do projeto.
+
+
+- **Visor LCD (1602a)**
+  - **Descrição**: Display LCD utilizado para exibição de informações.
+
+---
 
 ### 3. Custos Diversos
-- **Chave Táctil (6x6x5 mm)**  
-  - **Descrição**: Botão de pressão utilizado para acionamento de funções.  
 
 - **LED Verde 5mm**  
   - **Descrição**: LED para indicação visual de funcionamento.  
@@ -422,6 +431,8 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 - **Chave Táctil (6x6x5 mm)**  
   - **Descrição**: Botão de pressão adicional para funcionalidades diversas.  
+
+---
 
 &nbsp;&nbsp;&nbsp;&nbsp;A BOM do protótipo de compressor destaca o ESP32 como componente central, que oferece capacidade de conectividade e processamento para o projeto. O sensor térmico (DHT22) e o acelerômetro (WH-616) adicionam funcionalidades críticas para monitoramento e controle das variáveis de temperatura e aceleração, elementos importantes para o desenvolvimento de um compressor inteligente. Esses componentes formam a base para um sistema que pode monitorar em tempo real o desempenho do compressor, identificando possíveis falhas ou variações de funcionamento que necessitem de ajustes. O valor total estimado permite que a equipe tenha uma visão clara do investimento necessário para o protótipo, garantindo que o projeto permaneça dentro do orçamento.
 
