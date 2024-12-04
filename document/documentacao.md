@@ -795,10 +795,28 @@ _Vídeo de explicação sobre a arquitetura do protótipo físico: (coloque aqui
  &nbsp;&nbsp;&nbsp;&nbsp;O usuário pode interagir tanto com o produto físico quanto com o dashboard. No dispositivo físico, LEDs e o display LCD indicam os estados da máquina, como superaquecimento ou a necessidade de troca de óleo, com a possibilidade de reiniciar o contador de troca de óleo pelo botão do dispositivo. No dashboard, o usuário tem acesso a dados detalhados, como histórico de temperatura e tempo de operação da máquina, e pode gerenciar as trocas de óleo remotamente.
 
 
-| **Componente** | **Descrição** | **Tipo** | 
-|----------|----------|----------|
-|E.g. ESP32 WROOM 32 Devkit|E.g. Trata-se de um microcontrolador amplamente usado na indústria e em projetos educacionais, que possui interfaces mais amigáveis para conexão de componentes diversos...|E.g. Microcontrolador|
-|E.g. sensor XPTO|E.g. Este sensor mede o sinal de XYZ em unidades q/s, e possui tolerância de abcd...|E.g. Sensor|
+| **Componente**                                          | **Utilização no Projeto**                                        | **Tipo**                   |
+|-----------------------------------------------------|------------------------------------------------------------------|------------------------|
+| Microcontrolador Esp32 (Wroom 32U)                 | Comunicação e controle de periféricos via protocolo MQTT         | Placa                  |
+| Led Amarelo                                            | Indicação visual da necessidade de troca de óleo                          | Componente             |
+| Led Vermelho(compressor)                                      | Indicação visual de que a temperatura está muito alta                          | Componente             |
+| Led Vermelho(prensa)                                      | Indicação visual de a prensa está desligada                      | Componente 
+| Led Verde                                            | Indicação visual de que a prensa e o compressor estão ligados                          | Componente             |          |
+|Sensor de temperatura  (DHT22)  | Medição de temperatura do sistema                     | Sensor                 |
+|Sensor Acelerômetro (WH-616)  | Medição da vibração do compressor                     | Sensor                 |
+|Sensor Ultrassônico (HC-SR04) | Sensor de distância, utilizado para monitoramento de movimentação da prensa                    | Sensor                 |
+| Display LCD                                        | Exibição de dados temperatura, distância da prensa e tempo de uso de óleo                | Display                 |
+| Fio de conexão (jumper)                            | Conexão entre componentes e Esp32                                | Componente             |
+| Botão (pushButton)                                 | Controle de diversas condições do projeto, como zerar o tempo de uso de óleo    | Componente             |
+| Regulador de Tensão Ajustável MT3608               | Realização a carga de forma segura garantindo que a tensão em cada bateria não supere a tensão máxima | Conversor              |
+| Antena wi-fi (2.4Ghz 3dBi Cabo Pigtail UFL)         | Amplificação do sinal MQTT                                       | Componente             |
+| Resistor 10K Ω e 330 Ω               | Limitação de corrente para melhor funcionamento                  | Componente             |
+| Placa de circuito impresso                         | Conexão do Esp32 aos outros componentes                          | Componente             |
+| C++                                                | Linguagem de programação para o desenvolvimento do sistema       | Linguagem de Programação|
+| Arduino IDE                                        | Ambiente de desenvolvimento para o código em C++                | Ambiente de Programação|
+| MQTT                                               | Protocolo de comunicação entre Ubidots e o condicionador de sinais | Protocolo              |
+| Interface Ubidots                                  | Plataforma web para visualização de dados                       | Sistema Web            |
+
 
 ### 3.3.6. Arquitetura Refinada da Solução (sprint 5)	
 
