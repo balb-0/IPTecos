@@ -784,23 +784,50 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 
 ### 3.3.5. Arquitetura do Protótipo(sprint 4)	
 
+&nbsp;&nbsp;&nbsp;&nbsp; A arquitetura do protótipo define a estrutura e a organização das tecnologias de um sistema para atender aos requisitos de um projeto. No contexto atual, em que se desenvolveu dois dispositivos IoT para monitoramento de máquinas, a arquitetura do protótipo especifica as tecnologias utilizadas, como os sensores ,microcontroladores e softwares, bem como suas funções dentro do projeto. Construir uma boa arquitetura do protótipo é extremamente importante pois proporciona uma base sólida para o desenvolvimento do projeto, o que por sua vez colabora para que o projeto atenda aos requisitos predefinidos. Dessa forma, a arquitetura do protótipo proporciona uma visão mais clara sobre o projeto IoT desenvolvido para o IPT.
+
+<div align="center">
+<sub>Figura X -  Arquitetura do Protótipo </sub><br>
+<img src="../assets/Arquitetura_prototipo.png" width = "100%" alt="Arquitetura do Protótipo" />
+</a><br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
 _Vídeo de explicação sobre a arquitetura do protótipo físico: (coloque aqui o link do vídeo)_
 
-_Descreva as tecnologias utilizadas de forma detalhada (visão de tecnologia).
+&nbsp;&nbsp;&nbsp;&nbsp;A arquitetura do protótipo consiste em um sistema de sensores conectados a dispositivos de monitoramento, projetados para observar o funcionamento de duas máquinas: um compressor e uma prensa. Cada máquina possui seu próprio condicionador de sinal, que coleta dados de diferentes sensores e transmite essas informações a um sistema central. 
 
-Descreva a arquitetura usando um diagrama de blocos similar à visão anterior, porém especificando as tecnologias utilizadas. O diagrama de arquitetura deve:_
-- _Mostrar microcontroladores, incluindo descrições de sua função no sistema (por exemplo: "Irá processar o sinal dos sensores a cada X minutos")_
-- _Mostrar sensores, incluindo descrição de função e especificações técnicas do tipo de informação que será coletada_
-- _Mostrar apresentadores de informação (displays), incluindo descrição de que tipo de informação será apresentada (por exemplo, "Mostrar temperatura dos sensores")_
-- _Mostrar atuadores, caso existam na solução, incluindo descrições do que irão acionar (por exemplo, "Ligar motor de irrigação durante x minutos")_
-- _Mostrar o broker MQTT e o dashboard que é a interface do usuário_
-- _Mostrar ligações entre os elementos (com fio ou sem fio) – incluindo conexões com sensores e atuadores, conexão com WiFi, entre outros._
-_Faça uma tabela dos possíveis componentes utilizados. Todos os componentes devem estar presentes na arquitetura._
+&nbsp;&nbsp;&nbsp;&nbsp;O condicionador de sinal do compressor utiliza sensores de temperatura e vibração para detectar variações térmicas e mudanças de vibração no equipamento, sinalizando possíveis falhas ou necessidade de manutenção. Da mesma forma, o condicionador de sinal da prensa é equipado com um sensor de distância para medir a posição do pistão, ajudando a monitorar o ciclo de operação. Ambos os condicionadores amplificam os sinais dos sensores com uma antena, ampliando o alcance dos microcontroladores que processam os dados e gerenciam a comunicação com o restante da rede. 
 
-| **Componente** | **Descrição** | **Tipo** | 
-|----------|----------|----------|
-|E.g. ESP32 WROOM 32 Devkit|E.g. Trata-se de um microcontrolador amplamente usado na indústria e em projetos educacionais, que possui interfaces mais amigáveis para conexão de componentes diversos...|E.g. Microcontrolador|
-|E.g. sensor XPTO|E.g. Este sensor mede o sinal de XYZ em unidades q/s, e possui tolerância de abcd...|E.g. Sensor|
+&nbsp;&nbsp;&nbsp;&nbsp;Cada condicionador tem sua própria fonte de energia, composta por carregadores e conversores  para garantir a autonomia. Além disso, dispositivos de entrada indicam o status da troca de óleo, e dispositivos de saída, como LEDs e displays LCD, fornecem indicações visuais sobre o status das máquinas e as leituras dos sensores. A comunicação entre os condicionadores e o sistema central é realizada via protocolo MQTT, um padrão de IoT adequado para redes com largura de banda limitada. Os dados processados pelos microcontroladores são enviados a um servidor web usando o broker MQTT, que assegura a entrega eficiente das informações ao servidor.
+
+ &nbsp;&nbsp;&nbsp;&nbsp;O servidor, hospedado na plataforma Ubidots, armazena, processa e exibe os dados em um dashboard acessível ao cliente. O banco de dados do Ubidots armazena informações críticas sobre o status e a identificação dos dispositivos, permitindo ao cliente acessar relatórios e análises históricas. O dashboard oferece uma interface para monitorar as máquinas em tempo real, exibindo leituras dos sensores, necessidade de troca de óleo, tempo de uso de cada máquina e variações de distância e temperatura ao longo do tempo. Caso necessário, o cliente pode enviar comandos de volta ao sistema por meio do protocolo MQTT, completando o ciclo de comunicação e controle.
+
+ &nbsp;&nbsp;&nbsp;&nbsp;O usuário pode interagir tanto com o produto físico quanto com o dashboard. No dispositivo físico, LEDs e o display LCD indicam os estados da máquina, como superaquecimento ou a necessidade de troca de óleo, com a possibilidade de reiniciar o contador de troca de óleo pelo botão do dispositivo. No dashboard, o usuário tem acesso a dados detalhados, como histórico de temperatura e tempo de operação da máquina, e pode gerenciar as trocas de óleo remotamente.
+
+
+| **Componente**                                          | **Utilização no Projeto**                                        | **Tipo**                   |
+|-----------------------------------------------------|------------------------------------------------------------------|------------------------|
+| Microcontrolador Esp32 (Wroom 32U)                 | Comunicação e controle de periféricos via protocolo MQTT         | Placa                  |
+| Led Amarelo                                            | Indicação visual da necessidade de troca de óleo                          | Componente             |
+| Led Vermelho(compressor)                                      | Indicação visual de que a temperatura está muito alta                          | Componente             |
+| Led Vermelho(prensa)                                      | Indicação visual de a prensa está desligada                      | Componente 
+| Led Verde                                            | Indicação visual de que a prensa e o compressor estão ligados                          | Componente             |          |
+|Sensor de temperatura  (DHT22)  | Medição de temperatura do sistema                     | Sensor                 |
+|Sensor Acelerômetro (WH-616)  | Medição da vibração do compressor                     | Sensor                 |
+|Sensor Ultrassônico (HC-SR04) | Sensor de distância, utilizado para monitoramento de movimentação da prensa                    | Sensor                 |
+| Display LCD                                        | Exibição de dados temperatura, distância da prensa e tempo de uso de óleo                | Display                 |
+| Fio de conexão (jumper)                            | Conexão entre componentes e Esp32                                | Componente             |
+| Botão (pushButton)                                 | Controle de diversas condições do projeto, como zerar o tempo de uso de óleo    | Componente             |
+| Regulador de Tensão Ajustável MT3608               | Realização a carga de forma segura garantindo que a tensão em cada bateria não supere a tensão máxima | Conversor              |
+| Antena wi-fi (2.4Ghz 3dBi Cabo Pigtail UFL)         | Amplificação do sinal MQTT                                       | Componente             |
+| Resistor 10K Ω e 330 Ω               | Limitação de corrente para melhor funcionamento                  | Componente             |
+| Placa de circuito impresso                         | Conexão do Esp32 aos outros componentes                          | Componente             |
+| C++                                                | Linguagem de programação para o desenvolvimento do sistema       | Linguagem de Programação|
+| Arduino IDE                                        | Ambiente de desenvolvimento para o código em C++                | Ambiente de Programação|
+| MQTT                                               | Protocolo de comunicação entre Ubidots e o condicionador de sinais | Protocolo              |
+| Interface Ubidots                                  | Plataforma web para visualização de dados                       | Sistema Web            |
+
 
 ### 3.3.6. Arquitetura Refinada da Solução (sprint 5)	
 
