@@ -731,7 +731,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 
 <br>
 
-[_Link_ do vídeo de explicação da arquitetura de solução](https://docs.google.com/document/d/1un644PTjrdrMhF60pDxYI8eUb7FZcXOYvntFdof8x9Y/edit?usp=sharing)
+[_Link_ do vídeo de explicação da arquitetura de solução](https://youtu.be/M15tbPMPA0Q)
 
 &nbsp;&nbsp;&nbsp;&nbsp;A arquitetura da solução consiste em uma rede de sensores conectados a dispositivos de monitoramento, configurados para observar o funcionamento de duas máquinas: um compressor e uma prensa. Cada máquina possui seu próprio condicionador de sinal, que coleta e processa dados de diferentes sensores antes de transmitir essas informações para um sistema central de monitoramento.
 
@@ -793,7 +793,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-_Vídeo de explicação sobre a arquitetura do protótipo físico: (coloque aqui o link do vídeo)_
+[_Link_ do vídeo de explicação da arquitetura do protótipo](https://youtu.be/YypImvp4Vbo)
 
 &nbsp;&nbsp;&nbsp;&nbsp;A arquitetura do protótipo consiste em um sistema de sensores conectados a dispositivos de monitoramento, projetados para observar o funcionamento de duas máquinas: um compressor e uma prensa. Cada máquina possui seu próprio condicionador de sinal, que coleta dados de diferentes sensores e transmite essas informações a um sistema central. 
 
