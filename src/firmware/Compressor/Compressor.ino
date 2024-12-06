@@ -145,6 +145,20 @@ public:
       estadoCompressor = false;
       _tempoTotalLigado += millis() - _tempoLigadoInicio;
     }
+
+    Serial.println("Vibração:");
+    Serial.print("X: ");
+    Serial.print(_ultimoValorX);
+    Serial.print(" g, ");
+
+    Serial.print("Y: ");
+    Serial.print(_ultimoValorY);
+    Serial.print(" g, ");
+
+    Serial.print("Z: ");
+    Serial.print(_ultimoValorZ);
+    Serial.println(" g");
+
     return false;
   }
 
@@ -265,12 +279,13 @@ private:
       Serial.println("Troca de óleo realizada.");
     }
 
-    _tempoAposUltimaTroca = _tempoAtual - _tempoUltimaTrocaOleo;
+    if (sensorVibracao.estadoCompressor) {
+      _tempoAposUltimaTroca = _tempoAtual - _tempoUltimaTrocaOleo;
+    }
 
     if (_tempoAposUltimaTroca > _tempoLimiteUsoOleo) {
       _trocaOleoNecessaria = true;
       digitalWrite(_pinLEDAmarelo, HIGH);
-      Serial.println("Troca de óleo necessária!");
     }
   }
 
@@ -364,8 +379,6 @@ public:
         _tempoUltimaEnvioUbidots = _tempoAtual;
         ubidots.publicar(ALERTA_TROCA_OLEO, _trocaOleoNecessaria);
         ubidots.publicar(TEMPERATURA, _temperatura);
-        Serial.print("\n Troca de oleo: ");
-        Serial.println(_trocaOleoNecessaria);
       } else {
         ubidots.publicar(TEMPO_LIGADO, _tempoLigado / 1000);
         ubidots.publicar(TEMPO_USO_OLEO, _tempoAposUltimaTroca / 1000);
