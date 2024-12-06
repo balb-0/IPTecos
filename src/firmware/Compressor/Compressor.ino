@@ -256,7 +256,6 @@ private:
   // Checa costantemente por quando a troca de óleo é realizada
   void _checarTrocaOleo() {
     unsigned long _tempoAtual = millis();
-    _tempoAposUltimaTroca = _tempoAtual - _tempoUltimaTrocaOleo;
 
     if (digitalRead(_pinBotaoTrocaOleo) == HIGH || botaoUbidots == true) {
       botaoUbidots = false;
@@ -265,6 +264,8 @@ private:
       digitalWrite(_pinLEDAmarelo, LOW);
       Serial.println("Troca de óleo realizada.");
     }
+
+    _tempoAposUltimaTroca = _tempoAtual - _tempoUltimaTrocaOleo;
 
     if (_tempoAposUltimaTroca > _tempoLimiteUsoOleo) {
       _trocaOleoNecessaria = true;
@@ -363,9 +364,11 @@ public:
         _tempoUltimaEnvioUbidots = _tempoAtual;
         ubidots.publicar(ALERTA_TROCA_OLEO, _trocaOleoNecessaria);
         ubidots.publicar(TEMPERATURA, _temperatura);
+        Serial.print("\n Troca de oleo: ");
+        Serial.println(_trocaOleoNecessaria);
       } else {
         ubidots.publicar(TEMPO_LIGADO, _tempoLigado / 1000);
-        ubidots.publicar(TEMPO_USO_OLEO, _tempoAposUltimaTroca /1000);
+        ubidots.publicar(TEMPO_USO_OLEO, _tempoAposUltimaTroca / 1000);
         ubidots.publicar(ESTADO_COMPRESSOR, sensorVibracao.estadoCompressor);
       }
 
