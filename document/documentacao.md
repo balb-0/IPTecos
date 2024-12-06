@@ -907,33 +907,34 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <div align="center">
   <p align="center">
     <div style="display: inline-block; text-align: center; margin-right: 10px;">
-      <a href="https://youtube.com/shorts/YFqT5zZgsZ4">
+      <a href="https://youtu.be/EnKXOPZ-NhY">
       Teste 1
       </a>
     </div>
     <div style="display: inline-block; text-align: center; margin-right: 10px;">
-      <a href="https://youtube.com/shorts/Ry0grD9ZtCk">
+      <a href="https://youtu.be/qhJirn91vfk">
       Teste 2
       </a>
     </div>
     <div style="display: inline-block; text-align: center; margin-right: 10px;">
-      <a href="https://youtube.com/shorts/I4A5V3ld5l4">
+      <a href="https://youtu.be/9HxwbTIinsw">
       Teste 3
       </a>
     </div>
     <div style="display: inline-block; text-align: center; margin-right: 10px;">
-      <a href="https://youtu.be/DoAhofVMEsQ">
+      <a href="https://youtu.be/qGTB0sHXy0s">
       Teste 4
       </a>
     </div>
     <div style="display: inline-block; text-align: center;">
-      <a href="https://youtu.be/3EDGXAyfA_g">
+      <a href="https://youtu.be/2kLWA772lSo">
       Teste 5
       </a>
     </div>
   </p>
 </div>
 
+&nbsp;&nbsp;&nbsp;&nbsp;_Os testes do compressor foram realizados no protótipo já soldado, diferentemente dos testes da prensa, por motivos de tempo em relação à entrega do artefado da sprint 4._
 
 &nbsp;&nbsp;&nbsp;&nbsp;A construção e os testes do dispositivo IoT para monitoramento do compressor demonstraram sua eficácia em captar informações críticas para a manutenção preditiva do equipamento. Através da verificação dos sensores de vibração e temperatura, é possível validar se o dispositivo opera conforme o esperado, detectando tanto o tempo de funcionamento do compressor quanto as condições de hiperaquecimento que exigem atenção. Dessa forma, o dispositivo previne falhas inesperadas, mas também contribui para a longevidade do equipamento, otimizando a rotina de manutenção e aprimorando a eficiência operacional
 
