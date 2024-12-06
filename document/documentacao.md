@@ -884,52 +884,16 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 &nbsp;&nbsp;&nbsp;&nbsp;A realização de testes físicos permite a melhor validação da eficácia do dispositivo IoT. Esses testes avaliam se os componentes e sensores estão funcionando conforme esperado e garantir que as interações de leitura e escrita entre o dispositivo e o ambiente aconteçam de maneira precisa e sem falhas.  Assegurar a coleta e o processamento corretos dos dados,que são críticos para tomadas de decisão, possibilitam a manutenção preventiva e aumento da vida útil do equipamento.
 
 #### 3.4.2.1 Teste físico prensa
+
 &nbsp;&nbsp;&nbsp;&nbsp; O teste físico do dispositivo IoT da prensa tem como objetivo servir como medida de verificação do bom funcionamento da solução desenvolvida. Os testes servem para que o usuário possa ter uma melhor compreenção de como dispositivo deve se comportar em cada uma de suas funcionalidades como notificar se o dispositivo está ligado e funcionando, se ele registra o tempo de uso de forma correta e por fim comunica e reinia o tempo da troca de óleo.
 
-**#** | **Descrição** | **Pré-condição** | **Procedimento de teste** | **Pós-condição/Resultado esperado** | **Observações**
-|----------|----------|----------|----------|----------|----------|
-|01|Verificação para checar se o dispositivo IoT está ligado.| O dispositivo está ligado na tomada.| Ligue o dispositivo IoT na tomada, aguarde alguns segundos e verifique se algum dos LEDs está acesso.| O LED verde deve acender se a prensa estiver ligada e o LED vermelho deve acender caso a prensa esteja desligada.| 
-|02|Verificação do estado(Ligado/Desligado) corredo da prensa.|A prensa está se desligada e o dispositivo IoT está com o LED vermelho acesso.|Ligue e movimente a prensa.| Após movimentar a prensa para cima ou para baixo, em alguns segundos o LED verde deve acender indicando que a prensa está ligada.| Se a prensa permanecer imóvel por 5 minutos o LED vemelho deve acender.
-|03| Verificação para chechar se o dispositivo está registrando o tempo total que a máquina permaneceu ligada.|A prensa está ligada,o LED verde está acesso e o dispositivo IoT conectado a um computador para observar o serial print.| Movimente a prensa. |o computador deve registrar o serial print do tempo de uso total da máquina em segundos.|
-|04|Verificação para checar se o dispositivo IoT notifica a troca de óleo. | Máquina ligada por 900 horas ou mais.| Utilize a prensa pelo tempo de no mínimo 900 horas.| Após o tempo de uso específicado o LED amarelo deve ficar acesso.| Se o dispositivo estiver conectado a um computador o serial Print também irá comunicar sobre a necessidade de troca de óleo.
-|05| Verificação para checar se o dispositivo reinia o tempo de uso do óleo após o botão ser pressionado. | O LED amarelo deve estar ligado.| Verifique se o LED amarelo está ligado e pressione o Botão após trocar o óleo da máquina. | O LED amarelo deve apagar. | Após isso o tempo de 900 horas será reinicado.
-
-
-<div align="center">
-  <p align="center">
-    <div style="display: inline-block; text-align: center; margin-right: 10px;">
-      <h4>Teste 1</h4>
-      <a href="https://youtube.com/shorts/YFqT5zZgsZ4">
-        <img src="https://i9.ytimg.com/vi_webp/YFqT5zZgsZ4/mq2.webp?sqp=CKC8nboG-oaymwEoCMACELQB8quKqQMcGADwAQH4AY4CgALgA4oCDAgAEAEYZSBTKEIwDw==&rs=AOn4CLD5yOplZcknxkFvMdimEsNxLNH5JQ" alt="Thumbnail 1" width="200" />
-      </a>
-    </div>
-    <div style="display: inline-block; text-align: center; margin-right: 10px;">
-      <h4>Teste 2</h4>
-      <a href="https://youtube.com/shorts/Ry0grD9ZtCk">
-        <img src="https://i9.ytimg.com/vi_webp/Ry0grD9ZtCk/mq2.webp?sqp=CKC8nboG-oaymwEoCMACELQB8quKqQMcGADwAQH4AY4CgALgA4oCDAgAEAEYZSBYKEgwDw==&rs=AOn4CLB_Rsa6867VKPeqx_3G_31FOCkzbg" alt="Thumbnail 2" width="200" />
-      </a>
-    </div>
-    <div style="display: inline-block; text-align: center; margin-right: 10px;">
-      <h4>Teste 3</h4>
-      <a href="https://youtube.com/shorts/I4A5V3ld5l4">
-        <img src="https://i9.ytimg.com/vi_webp/I4A5V3ld5l4/mq2.webp?sqp=CKC8nboG-oaymwEoCMACELQB8quKqQMcGADwAQH4AY4CgALgA4oCDAgAEAEYZSBRKEEwDw==&rs=AOn4CLDHDQri_2MTpYSan_DZNriEUzOIgw" alt="Thumbnail 3" width="200" />
-      </a>
-    </div>
-    <div style="display: inline-block; text-align: center; margin-right: 10px;">
-      <h4>Teste 4</h4>
-      <a href="https://youtu.be/DoAhofVMEsQ">
-        <img src="https://i9.ytimg.com/vi_webp/DoAhofVMEsQ/mq2.webp?sqp=CPS5nboG-oaymwEmCMACELQB8quKqQMa8AEB-AH-CYACqAWKAgwIABABGEsgYyhlMA8=&rs=AOn4CLCKiPA9Z3QgKQyiHTdI9ajUFqpc4Q" alt="Thumbnail 4" width="200" />
-      </a>
-    </div>
-    <div style="display: inline-block; text-align: center;">
-      <h4>Teste 5</h4>
-      <a href="https://youtu.be/3EDGXAyfA_g">
-        <img src="https://i9.ytimg.com/vi_webp/3EDGXAyfA_g/mq2.webp?sqp=CPS5nboG-oaymwEmCMACELQB8quKqQMa8AEB-AH-CYACqAWKAgwIABABGEogYyhlMA8=&rs=AOn4CLCwOIsjTnQyCWIe0r0UuPoiipFrHQ" alt="Thumbnail 5" width="200" />
-      </a>
-    </div>
-  </p>
-</div>
-
+**#** | **Descrição** | **Pré-condição** | **Procedimento de teste** | **Pós-condição/Resultado esperado** | **Observações** | **Vídeo do Teste** | 
+|----------|----------|----------|----------|----------|----------|------------|
+|01|Verificação para checar se o dispositivo IoT está ligado.| O dispositivo está ligado na tomada.| Ligue o dispositivo IoT na tomada, aguarde alguns segundos e verifique se algum dos LEDs está acesso.| O LED verde deve acender se a prensa estiver ligada e o LED vermelho deve acender caso a prensa esteja desligada.| |[Link aqui](https://youtube.com/shorts/YFqT5zZgsZ4)
+|02|Verificação do estado(Ligado/Desligado) corredo da prensa.|A prensa está se desligada e o dispositivo IoT está com o LED vermelho acesso.|Ligue e movimente a prensa.| Após movimentar a prensa para cima ou para baixo, em alguns segundos o LED verde deve acender indicando que a prensa está ligada.| Se a prensa permanecer imóvel por 5 minutos o LED vemelho deve acender.| [Link aqui](https://youtube.com/shorts/Ry0grD9ZtCk)
+|03| Verificação para chechar se o dispositivo está registrando o tempo total que a máquina permaneceu ligada.|A prensa está ligada,o LED verde está acesso e o dispositivo IoT conectado a um computador para observar o serial print.| Movimente a prensa. |o computador deve registrar o serial print do tempo de uso total da máquina em segundos.| | [Link aqui](https://youtube.com/shorts/I4A5V3ld5l4)
+|04|Verificação para checar se o dispositivo IoT notifica a troca de óleo. | Máquina ligada por 900 horas ou mais.| Utilize a prensa pelo tempo de no mínimo 900 horas.| Após o tempo de uso específicado o LED amarelo deve ficar acesso.| Se o dispositivo estiver conectado a um computador o serial Print também irá comunicar sobre a necessidade de troca de óleo.| [Link aqui](https://youtu.be/DoAhofVMEsQ)
+|05| Verificação para checar se o dispositivo reinia o tempo de uso do óleo após o botão ser pressionado. | O LED amarelo deve estar ligado.| Verifique se o LED amarelo está ligado e pressione o Botão após trocar o óleo da máquina. | O LED amarelo deve apagar. | Após isso o tempo de 900 horas será reinicado. | [Link aqui](https://youtu.be/3EDGXAyfA_g)
 
 
 &nbsp;&nbsp;&nbsp;&nbsp; Logo, ao utilizar esses testes que serão realizados no dispositivo IoT responsável por analisar a situação da prensa, o usuário poderá compreeder se a solução desenvolvida para prensa está em pleno funcionamento.
@@ -938,17 +902,19 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 &nbsp;&nbsp;&nbsp;&nbsp;O dispositivo IoT desenvolvido para monitoramento do compressor é projetado para coletar e analisar dados em tempo real sobre a operação do equipamento. Ele utiliza sensores para medir vibração e temperatura, detectando variações que possam indicar possíveis problemas de desempenho ou riscos de falha. Através desses dados, é possível verificar o status de funcionamento do compressor, monitorar o tempo total de operação e detectar condições de hiperaquecimento. Esse monitoramento contínuo facilita a manutenção preventiva, reduzindo o risco de paradas não planejadas e prolongando a vida útil do compressor. Em caso de condições anômalas, o dispositivo emite alertas para que as ações corretivas sejam tomadas com rapidez e precisão.
 
-<br>
+#### 3.4.2.2 Teste físico compressor
+&nbsp;&nbsp;&nbsp;&nbsp; O teste físico do dispositivo IoT do compressor tem como objetivo servir como medida de verificação do bom funcionamento da solução desenvolvida. Os testes servem para que o usuário possa ter uma melhor compreenção de como dispositivo deve se comportar em cada uma de suas funcionalidades como notificar se o dispositivo está ligado e funcionando, se ele registra o tempo de uso de forma correta e por fim comunica e a verificação de casos de hiperaquecimento.
 
-**#** | **Descrição** | **Pré-condição** | **Procedimento de teste** | **Pós-condição/Resultado esperado** | **Observações**  
-|----------|----------|----------|----------|----------|----------|  
-|01| Verificação para checar se o dispositivo IoT inicializa corretamente.| Dispositivo IoT conectado à fonte de alimentação, inicializado e sensor de vibração configurado.| Conecte o dispositivo IoT, aguarde alguns segundos e verifique a reação dele conforme o estado de funcionamento do compressor.| O LED verde deve estar aceso se o compressor estiver ligado, enquanto nenhum LED deve estar aceso se o compressor estiver desligado |  
-|02| Verificação do sensor de vibração e leitura correta dos valores dos eixos X, Y e Z.| Dispositivo inicializado, sensor de vibração configurado e compressor funcionando.| Observe as leituras dos valores de X, Y, e Z no console serial.| Os valores dos eixos devem ser atualizados e exibidos no console serial.| É possível configurar o sensor de vibração para o intervalo de valores considerados, bem como para a sensibilidade dele.  
-|03| Verificação do tempo total que o compressor ficou ligado.| Dispositivo inicializado e com o sensor de vibração ativo (LED verde aceso).| Observe o tempo pelo qual o compressor esteve funcionando.| O console serial deve mostrar o tempo total do compressor ligado em milissegundos.| Este tempo deve somar o tempo acumulado de cada ciclo de ativação do compressor.
-|04| Verificação da leitura de temperatura pelo sensor.| Sensor de temperatura conectado e dispositivo inicializado.| Observe a saída do console serial para a leitura de temperatura. Certifique-se de que o ambiente tem uma temperatura previsível.| O console serial deve exibir a leitura da temperatura em graus Celsius, com valores condizentes com a temperatura ambiente.| Se o sensor falhar, o console deve exibir "Falha ao ler sensor BME280".  
-|05| Verificação do alerta de hiperaquecimento.| Sensor de temperatura conectado e dispositivo inicializado.| Observe o aumento da temperatura da máquina ou ajuste o código para que a leitura exceda 50°C.| O console deve exibir "Máquina hiperaquecendo" quando a temperatura ultrapassar o limite de 50°C.| A mensagem deve ser exibida apenas quando a temperatura medida exceder 50°C.
+**#** | **Descrição** | **Pré-condição** | **Procedimento de teste** | **Pós-condição/Resultado esperado** | **Observações**  | **Vídeo do Teste** |
+|----------|----------|----------|----------|----------|----------|------------|  
+|01| Verificação para checar se o dispositivo IoT inicializa corretamente.| Dispositivo IoT conectado à fonte de alimentação, inicializado e sensor de vibração configurado.| Conecte o dispositivo IoT, aguarde alguns segundos e verifique a reação dele conforme o estado de funcionamento do compressor.| O LED verde deve estar aceso se o compressor estiver ligado, enquanto nenhum LED deve estar aceso se o compressor estiver desligado |  | [Link aqui](https://youtu.be/EnKXOPZ-NhY)
+|02| Verificação do sensor de vibração e leitura correta dos valores dos eixos X, Y e Z.| Dispositivo inicializado, sensor de vibração configurado e compressor funcionando.| Observe as leituras dos valores de X, Y, e Z no console serial.| Os valores dos eixos devem ser atualizados e exibidos no console serial.| É possível configurar o sensor de vibração para o intervalo de valores considerados, bem como para a sensibilidade dele. | [Link aqui](https://youtu.be/qhJirn91vfk)
+|03| Verificação do tempo total que o compressor ficou ligado.| Dispositivo inicializado e com o sensor de vibração ativo (LED verde aceso).| Observe o tempo pelo qual o compressor esteve funcionando.| O console serial deve mostrar o tempo total do compressor ligado em milissegundos.| Este tempo deve somar o tempo acumulado de cada ciclo de ativação do compressor. | [Link aqui](https://youtu.be/9HxwbTIinsw)
+|04| Verificação da leitura de temperatura pelo sensor.| Sensor de temperatura conectado e dispositivo inicializado.| Observe a saída do console serial para a leitura de temperatura. Certifique-se de que o ambiente tem uma temperatura previsível.| O console serial deve exibir a leitura da temperatura em graus Celsius, com valores condizentes com a temperatura ambiente.| Se o sensor falhar, o console deve exibir "Falha ao ler sensor BME280".  | [Link aqui](https://youtu.be/qGTB0sHXy0s)
+|05| Verificação do alerta de hiperaquecimento.| Sensor de temperatura conectado e dispositivo inicializado.| Observe o aumento da temperatura da máquina ou ajuste o código para que a leitura exceda 50°C.| O console deve exibir "Máquina hiperaquecendo" quando a temperatura ultrapassar o limite de 50°C.| A mensagem deve ser exibida apenas quando a temperatura medida exceder 50°C. | [Link aqui](https://youtu.be/2kLWA772lSo)
 
-<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;_Os testes do compressor foram realizados no protótipo já soldado, diferentemente dos testes da prensa, por motivos de tempo em relação à entrega do artefado da sprint 4._
 
 &nbsp;&nbsp;&nbsp;&nbsp;A construção e os testes do dispositivo IoT para monitoramento do compressor demonstraram sua eficácia em captar informações críticas para a manutenção preditiva do equipamento. Através da verificação dos sensores de vibração e temperatura, é possível validar se o dispositivo opera conforme o esperado, detectando tanto o tempo de funcionamento do compressor quanto as condições de hiperaquecimento que exigem atenção. Dessa forma, o dispositivo previne falhas inesperadas, mas também contribui para a longevidade do equipamento, otimizando a rotina de manutenção e aprimorando a eficiência operacional
 
