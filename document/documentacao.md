@@ -995,7 +995,7 @@ Também inclua figuras da versão final do protótipo físico e dashboards, alé
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os resultados obtidos foram satisfatórios. Durante o teste, os dados de vibração foram coletados e transmitidos corretamente, permitindo uma visualização precisa na plataforma utilizada. Os participantes observaram que o sistema respondeu bem às condições simuladas, e os resultados obtidos indicaram que a solução é viável e confiável.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Após a conclusão do teste, o dispositivo da prensa foi reparado e agora está em pleno funcionamento, o que possibilita novos testes para validar o sistema nesse contexto específico. Essa etapa futura será essencial para confirmar a robustez da solução em diferentes cenários.  
+&nbsp;&nbsp;&nbsp;&nbsp;Após a conclusão do teste, o dispositivo da prensa foi reparado e agora está em pleno funcionamento, o que possibilita novos testes para validar o sistema nesse contexto específico. Essa etapa futura será muito importante para confirmar a robustez da solução em diferentes cenários.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, o teste foi um marco importante no desenvolvimento da aplicação, destacando sua capacidade de adaptação a diferentes contextos industriais e reforçando a confiabilidade da solução. A escolha de utilizar o motor de um carro como alternativa se mostrou acertada, demonstrando a flexibilidade do projeto e garantindo a continuidade do processo de validação. A partir dos próximos testes, espera-se consolidar a aplicação como uma ferramenta eficiente para monitoramento industrial, permitindo futuras expansões e melhorias baseadas nas demandas identificadas durante sua implementação prática.  
 
