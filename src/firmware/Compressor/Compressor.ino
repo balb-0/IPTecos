@@ -146,19 +146,6 @@ public:
       _tempoTotalLigado += millis() - _tempoLigadoInicio;
     }
 
-    Serial.println("Vibração:");
-    Serial.print("X: ");
-    Serial.print(_ultimoValorX);
-    Serial.print(" g, ");
-
-    Serial.print("Y: ");
-    Serial.print(_ultimoValorY);
-    Serial.print(" g, ");
-
-    Serial.print("Z: ");
-    Serial.print(_ultimoValorZ);
-    Serial.println(" g");
-
     return false;
   }
 
@@ -253,7 +240,7 @@ private:
   unsigned long _tempoIntervaloRelatorios = 1000;  // Intervalo para envio de dados
   unsigned long _tempoUltimaTrocaOleo = 0;         // Tempo desde a última troca de óleo
   unsigned long _tempoUltimaEnvioUbidots = 0;
-  unsigned long _tempoLimiteUsoOleo = 50000;          // Intervalo recomendado para troca de óleo
+  unsigned long _tempoLimiteUsoOleo = 30000;          // Intervalo recomendado para troca de óleo
   unsigned long _tempoUltimaTrocaDisplay = 0;         // Controle do tempo para alternar display
   unsigned long _intervaloAlternanciaDisplay = 2000;  // Intervalo de alternância (2 segundos)
   bool _exibirTemperatura = true;                     // Controle para alternância de exibição
@@ -285,6 +272,7 @@ private:
 
     if (_tempoAposUltimaTroca > _tempoLimiteUsoOleo) {
       _trocaOleoNecessaria = true;
+      Serial.println("Troca de óleo necessária.");
       digitalWrite(_pinLEDAmarelo, HIGH);
     }
   }
