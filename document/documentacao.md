@@ -397,10 +397,10 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 ---
 
 ### 2. Diversos
-- **Sensor térmico (DHT22)**  
+- **Sensor térmico (BME280)**  
   - **Descrição**: Sensor de temperatura e umidade de alta precisão.  
 
-- **Acelerômetro (WH-616)**  
+- **Acelerômetro (MMA8452)**  
   - **Descrição**: Sensor de aceleração em três eixos, utilizado para monitoramento de vibrações.
 
 - **Antena**
