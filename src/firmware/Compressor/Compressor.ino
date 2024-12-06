@@ -145,7 +145,6 @@ public:
       estadoCompressor = false;
       _tempoTotalLigado += millis() - _tempoLigadoInicio;
     }
-
     return false;
   }
 
@@ -154,6 +153,10 @@ public:
     if (estadoCompressor) {
       return _tempoTotalLigado + (millis() - _tempoLigadoInicio);
     }
+    return _tempoTotalLigado;
+  }
+
+  unsigned long retornaTempoTotalLigado() {
     return _tempoTotalLigado;
   }
 };
@@ -236,17 +239,15 @@ private:
   DisplayLCD display;
 
   // Controle de tempo das atividades do dispositivo
-  unsigned long _tempoUltimoRelatorio = 0;         // Momento em que foi realizada a última troca de óleo
-  unsigned long _tempoIntervaloRelatorios = 1000;  // Intervalo para envio de dados
-  unsigned long _tempoUltimaTrocaOleo = 0;         // Tempo desde a última troca de óleo
-  unsigned long _tempoUltimaEnvioUbidots = 0;
-  unsigned long _tempoLimiteUsoOleo = 30000;          // Intervalo recomendado para troca de óleo
+  unsigned long _tempoUltimoRelatorio = 0;            // Momento em que foi realizada a última troca de óleo
+  unsigned long _tempoIntervaloRelatorios = 1000;     // Intervalo para envio de dados
+  unsigned long _tempoUltimaTrocaOleo = 0;            // Tempo desde a última troca de óleo
+  unsigned long _tempoLimiteUsoOleo = 10000;          // Intervalo recomendado para troca de óleo
   unsigned long _tempoUltimaTrocaDisplay = 0;         // Controle do tempo para alternar display
   unsigned long _intervaloAlternanciaDisplay = 2000;  // Intervalo de alternância (2 segundos)
   bool _exibirTemperatura = true;                     // Controle para alternância de exibição
-  unsigned long _tempoAposUltimaTroca = 0;
 
-  float _limiteTemperatura = 30.0;  // Limite de temperatura
+  float _limiteTemperatura = 28.0;  // Limite de temperatura
 
   bool _trocaOleoNecessaria = false;  // Indica necessidade de troca de óleo
 
@@ -254,26 +255,44 @@ private:
   uint8_t _pinBotaoTrocaOleo;                             // Pino do botão para indicar troca de óleo
   uint8_t _pinBuzzer;                                     // Pino do buzzer utilizado
 
+  unsigned long _tempoUsoOleo = 0;
+  unsigned long _ultimaTroca = 0;
+  unsigned long _tempoUltimaEnvioUbidots = 0;
+
+  bool _trocouUmaVez = false;
+
+
+
   // Checa costantemente por quando a troca de óleo é realizada
   void _checarTrocaOleo() {
     unsigned long _tempoAtual = millis();
 
+    unsigned long tempoTotalLigado = sensorVibracao.calcularTempoLigado();
+    // if (sensorVibracao.verificarEstadoCompressor(0.1)) {
+    //   _tempoUsoOleo = tempoTotalLigado + (_tempoAtual - millis()) - _ultimaTroca;
+    // } else {
+    //   _tempoUsoOleo = tempoTotalLigado - _ultimaTroca;
+    // }
+
+    if (_trocouUmaVez) {
+      _tempoUsoOleo = tempoTotalLigado - _ultimaTroca;
+    } else {
+      _tempoUsoOleo = tempoTotalLigado;
+    }
+
+    if (_tempoUsoOleo > _tempoLimiteUsoOleo) {
+      _trocaOleoNecessaria = true;
+      digitalWrite(_pinLEDAmarelo, HIGH);
+      Serial.println("Troca de óleo necessária!");
+    }
+
     if (digitalRead(_pinBotaoTrocaOleo) == HIGH || botaoUbidots == true) {
+      _ultimaTroca = tempoTotalLigado;
       botaoUbidots = false;
-      _tempoUltimaTrocaOleo = _tempoAtual;
+      _trocouUmaVez = true;
       _trocaOleoNecessaria = false;
       digitalWrite(_pinLEDAmarelo, LOW);
       Serial.println("Troca de óleo realizada.");
-    }
-
-    if (sensorVibracao.estadoCompressor) {
-      _tempoAposUltimaTroca = _tempoAtual - _tempoUltimaTrocaOleo;
-    }
-
-    if (_tempoAposUltimaTroca > _tempoLimiteUsoOleo) {
-      _trocaOleoNecessaria = true;
-      Serial.println("Troca de óleo necessária.");
-      digitalWrite(_pinLEDAmarelo, HIGH);
     }
   }
 
@@ -317,14 +336,13 @@ public:
     display.iniciar();
     // Inicializa o ubidots
     ubidots.iniciar();
-
-    // Reseta a contagem de tempo
-    _tempoUltimaTrocaOleo = millis();
   }
 
   // Mantém as operações do dispositivo de forma contínua
 
   void operar() {
+    // Mantém o Ubidots conectado
+    ubidots.conectar();
     // Atualiza o controle de tempo
     unsigned long _tempoAtual = millis();
 
@@ -347,7 +365,7 @@ public:
         if (_exibirTemperatura) {
           display.exibirTemperatura(_temperatura);
         } else {
-          display.exibirTempoUsoOleo(_tempoLigado);
+          display.exibirTempoUsoOleo(_tempoUsoOleo);
         }
       } else {
         display.exibirErro();  // Exibe mensagem de erro caso não seja possível realizar alguma leitura
@@ -359,20 +377,17 @@ public:
         digitalWrite(_pinLEDVerde, LOW);
       }
 
-      // Mantém o Ubidots conectado
-      ubidots.conectar();
-      // Faz a publicação de todas as variáveis observadas ou calculadas
 
+      // Faz a publicação de todas as variáveis observadas ou calculadas
       if (_tempoAtual - _tempoUltimaEnvioUbidots >= 2000) {
         _tempoUltimaEnvioUbidots = _tempoAtual;
         ubidots.publicar(ALERTA_TROCA_OLEO, _trocaOleoNecessaria);
         ubidots.publicar(TEMPERATURA, _temperatura);
       } else {
         ubidots.publicar(TEMPO_LIGADO, _tempoLigado / 1000);
-        ubidots.publicar(TEMPO_USO_OLEO, _tempoAposUltimaTroca / 1000);
+        ubidots.publicar(TEMPO_USO_OLEO, _tempoUsoOleo / 1000);
         ubidots.publicar(ESTADO_COMPRESSOR, sensorVibracao.estadoCompressor);
       }
-
 
       // Checa constantemente pela troca de óleo
       _checarTrocaOleo();
@@ -382,10 +397,10 @@ public:
   }
 };
 
-// uint8_t pinSda, uint8_t pinScl, uint8_t pinBotaoTrocaOleo,
-//                       uint8_t pinLEDVerde, uint8_t pinLEDVermelho, uint8_t pinLEDAmarelo, uint8_t pinBuzzer
+
 // Instância do compressor
 DispositivoCompressor dispositivo(21, 22, 25, 18, 17, 5, 23);
+
 
 // Inicia o dispositivo
 void setup() {
