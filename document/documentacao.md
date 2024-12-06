@@ -860,33 +860,28 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <div align="center">
   <p align="center">
     <div style="display: inline-block; text-align: center; margin-right: 10px;">
-      <h4>Teste 1</h4>
       <a href="https://youtube.com/shorts/YFqT5zZgsZ4">
-        <img src="https://i3.ytimg.com/vi/shorts/I4A5V3ld5l4/maxresdefault.jpg" alt="Thumbnail 1" width="200" />
+      Teste 1
       </a>
     </div>
     <div style="display: inline-block; text-align: center; margin-right: 10px;">
-      <h4>Teste 2</h4>
       <a href="https://youtube.com/shorts/Ry0grD9ZtCk">
-        <img src="https://i3.ytimg.com/vi/shorts/I4A5V3ld5l4/maxresdefault.jpg" alt="Thumbnail 2" width="200" />
+      Teste 2
       </a>
     </div>
     <div style="display: inline-block; text-align: center; margin-right: 10px;">
-      <h4>Teste 3</h4>
       <a href="https://youtube.com/shorts/I4A5V3ld5l4">
-        <img src="https://i3.ytimg.com/vi/shorts/I4A5V3ld5l4/maxresdefault.jpg" alt="Thumbnail 3" width="200" />
+      Teste 3
       </a>
     </div>
     <div style="display: inline-block; text-align: center; margin-right: 10px;">
-      <h4>Teste 4</h4>
       <a href="https://youtu.be/DoAhofVMEsQ">
-        <img src="https://i3.ytimg.com/vi/DoAhofVMEsQ/maxresdefault.jpg" alt="Thumbnail 4" width="200" />
+      Teste 4
       </a>
     </div>
     <div style="display: inline-block; text-align: center;">
-      <h4>Teste 5</h4>
       <a href="https://youtu.be/3EDGXAyfA_g">
-        <img src="https://i3.ytimg.com/vi/3EDGXAyfA_g/maxresdefault.jpg" alt="Thumbnail 5" width="200" />
+      Teste 5
       </a>
     </div>
   </p>
@@ -909,7 +904,36 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 |04| Verificação da leitura de temperatura pelo sensor.| Sensor de temperatura conectado e dispositivo inicializado.| Observe a saída do console serial para a leitura de temperatura. Certifique-se de que o ambiente tem uma temperatura previsível.| O console serial deve exibir a leitura da temperatura em graus Celsius, com valores condizentes com a temperatura ambiente.| Se o sensor falhar, o console deve exibir "Falha ao ler sensor BME280".  
 |05| Verificação do alerta de hiperaquecimento.| Sensor de temperatura conectado e dispositivo inicializado.| Observe o aumento da temperatura da máquina ou ajuste o código para que a leitura exceda 50°C.| O console deve exibir "Máquina hiperaquecendo" quando a temperatura ultrapassar o limite de 50°C.| A mensagem deve ser exibida apenas quando a temperatura medida exceder 50°C.
 
-<br>
+<div align="center">
+  <p align="center">
+    <div style="display: inline-block; text-align: center; margin-right: 10px;">
+      <a href="https://youtube.com/shorts/YFqT5zZgsZ4">
+      Teste 1
+      </a>
+    </div>
+    <div style="display: inline-block; text-align: center; margin-right: 10px;">
+      <a href="https://youtube.com/shorts/Ry0grD9ZtCk">
+      Teste 2
+      </a>
+    </div>
+    <div style="display: inline-block; text-align: center; margin-right: 10px;">
+      <a href="https://youtube.com/shorts/I4A5V3ld5l4">
+      Teste 3
+      </a>
+    </div>
+    <div style="display: inline-block; text-align: center; margin-right: 10px;">
+      <a href="https://youtu.be/DoAhofVMEsQ">
+      Teste 4
+      </a>
+    </div>
+    <div style="display: inline-block; text-align: center;">
+      <a href="https://youtu.be/3EDGXAyfA_g">
+      Teste 5
+      </a>
+    </div>
+  </p>
+</div>
+
 
 &nbsp;&nbsp;&nbsp;&nbsp;A construção e os testes do dispositivo IoT para monitoramento do compressor demonstraram sua eficácia em captar informações críticas para a manutenção preditiva do equipamento. Através da verificação dos sensores de vibração e temperatura, é possível validar se o dispositivo opera conforme o esperado, detectando tanto o tempo de funcionamento do compressor quanto as condições de hiperaquecimento que exigem atenção. Dessa forma, o dispositivo previne falhas inesperadas, mas também contribui para a longevidade do equipamento, otimizando a rotina de manutenção e aprimorando a eficiência operacional
 
