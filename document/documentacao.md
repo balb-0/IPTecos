@@ -980,13 +980,13 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 
 A conclusão desta etapa representa um marco significativo no desenvolvimento do projeto, consolidando a integração entre hardware e software para monitoramento eficiente das máquinas. A implementação do protocolo MQTT garantiu uma comunicação ágil e confiável entre os dispositivos IoT e a plataforma Ubidots, permitindo a visualização detalhada dos dados em dashboards intuitivos e personalizados para cada máquina. O sucesso na configuração e operação dos protótipos físicos, aliados à funcionalidade dos dashboards, demonstra a viabilidade do sistema e sua aplicabilidade em cenários reais, estabelecendo uma base sólida para futuras expansões e aprimoramentos no monitoramento industrial.
-### 3.4.4. Protótipo Físico do Projeto (online) (sprint 4)	
+### 3.4.4. Protótipo Físico do Projeto (online)
 
-_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema. <br>
-**Desta vez, utilize diagramas de sequência UML para descrever os fluxos de teste do sistema.** <br>
-Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
+Nesta seção, serão apresentados os processos necessários para garantir que o comportamento do protótipo físico esteja em conformidade com os [casos de teste](#342-protótipo-físico-do-projeto-offline) previamente definidos. Para atingir esse objetivo, serão utilizados diagramas UML (_Unified Modeling Language_), uma linguagem de modelagem utilizada para representar, de forma clara e padronizada, os aspectos estruturais e comportamentais de um sistema. Cada diagrama é elaborado com base em um caso de teste específico, detalhando as interações entre os componentes do sistema e o fluxo de execução esperado. A inclusão de diagramas UML é essencial neste contexto, pois facilita a visualização e a validação dos requisitos funcionais, além de servir como um guia estruturado para a implementação e o diagnóstico de possíveis desvios de comportamento durante o desenvolvimento e os testes do protótipo.
 
 #### 3.4.4.1. Procedimento de ligar o dispositivo IoT da prensa
+
+O diagrama UML apresentado descreve a sequência de interações necessárias para o funcionamento do dispositivo IoT que monitora o estado da prensa utilizando um microcontrolador ESP32, sensor ultrassônico HC-SR04, LEDs indicativos e comunicação via protocolo MQTT. O fluxo detalha como os dados são coletados pelo sensor, processados pelo ESP32, sinalizados localmente com LEDs e enviados para uma plataforma remota (Ubidots) por meio de um broker MQTT. Este diagrama é uma ferramenta essencial para visualizar e entender o comportamento esperado do sistema, facilitando a validação do seu funcionamento em conformidade com os requisitos estabelecidos.
 
 <div align="center">
 <sub>Diagrama UML - caso de teste 01 da prensa</sub>
@@ -994,7 +994,25 @@ Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esq
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
+**Passos do Processo**
+
+1. O usuário conecta a fonte de energia para inicializar o sistema.  
+2. O ESP32 configura os pinos `Echo` e `Trig` do sensor ultrassônico como saída e entrada, respectivamente.  
+3. O ESP32 solicita ao sensor ultrassônico o envio de um pulso sonoro.  
+4. O sensor ultrassônico emite o pulso sonoro e aguarda o reflexo.  
+5. O sensor retorna o tempo de duração do pulso refletido, e o ESP32 calcula a distância com base nesse valor.  
+6. O ESP32 aciona o LED verde ou vermelho dependendo do estado da prensa (operacional ou inativo).  
+7. O valor medido é enviado para o broker MQTT através da função de publicação implementada no ESP32.  
+8. O broker MQTT encaminha os dados para o servidor Ubidots.  
+9. O ESP32 estabelece uma conexão com o servidor Ubidots utilizando a rede Wi-Fi configurada.  
+10. O servidor Ubidots recebe e registra o valor enviado, atualizando o estado correspondente no dashboard.  
+11. O cliente Ubidots exibe o indicador de estado no painel remoto e confirma o recebimento do valor enviado.
+
+O diagrama apresentado oferece uma visão clara e detalhada das interações entre os componentes do sistema IoT, desde a coleta de dados pelo sensor até a atualização do estado no _dashboard_ remoto. Essa representação permite identificar potenciais falhas no fluxo, além de fornecer uma base sólida para a implementação e o teste do sistema. O uso combinado do sensor ultrassônico, LEDs indicativos e comunicação MQTT demonstra como a integração eficiente de _hardware_ e _software_ pode atender aos requisitos funcionais do projeto de forma robusta e confiável.
+
 #### 3.4.4.2. Procedimento de verificar estado da prensa
+
+O diagrama UML apresentado ilustra o fluxo de interações necessárias para registrar o estado da prensa enquanto está em operação. Nesse cenário, o sistema coleta dados da redução de distância medida pelo sensor ultrassônico em resposta ao movimento da máquina, processa essas informações no ESP32 e sinaliza o estado por meio de LEDs. Em seguida, o valor calculado é enviado via protocolo MQTT para o servidor Ubidots, onde é registrado e exibido no dashboard remoto. Esse fluxo automatizado assegura a coleta precisa de dados e a comunicação eficiente entre o hardware e a interface de monitoramento, essencial para acompanhar o funcionamento da prensa em tempo real.
 
 <div align="center">
 <sub>Diagrama UML - caso de teste 02 da prensa</sub>
@@ -1002,7 +1020,24 @@ Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esq
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
+**Passos do Processo**
+
+1. O usuário movimenta a máquina, acionando o funcionamento da prensa.  
+2. A distância entre a prensa e o sensor ultrassônico é reduzida devido ao movimento da máquina.  
+3. O sensor ultrassônico detecta a redução da distância e envia a medição para o ESP32.  
+4. O ESP32 computa o valor da distância reduzida e determina o estado atual da prensa.  
+5. O ESP32 acende o LED verde para indicar o estado operacional normal da prensa.  
+6. O valor medido é publicado pelo ESP32 em uma variável no broker MQTT, utilizando a função de envio.  
+7. O broker MQTT encaminha o valor para o servidor Ubidots.  
+8. O servidor Ubidots estabelece a conexão com a rede Wi-Fi, registra o valor recebido e o aloca em seu sistema.  
+9. O dashboard do cliente Ubidots atualiza o indicador de estado, exibindo "ligado".  
+10. O servidor confirma o recebimento do valor enviado via MQTT.
+
+O diagrama ilustra a sinergia entre os componentes do sistema para monitorar o funcionamento da prensa em tempo real. A integração de sensores, LEDs e comunicação MQTT proporciona uma solução robusta e eficiente, garantindo que os dados coletados sejam processados e disponibilizados no dashboard remoto de maneira confiável. Essa abordagem não só melhora a visibilidade do estado da máquina, mas também contribui para a manutenção preditiva e o acompanhamento contínuo do desempenho.
+
 #### 3.4.4.3. Procedimento de verificar o tempo total em que a prensa permaneceu ligada
+
+O diagrama a seugir descreve o processo de monitoramento do tempo de uso do óleo em uma máquina com base na interação entre o sensor de distância, o ESP32, um display LCD e o servidor Ubidots. O sistema utiliza o sensor ultrassônico para registrar o funcionamento da prensa e iniciar um cronômetro. Os dados do tempo acumulado são exibidos no display e enviados para o servidor via MQTT, onde são atualizados no dashboard. Quando a máquina para de operar, o sistema interrompe o cronômetro e mantém o tempo registrado.
 
 <div align="center">
 <sub>Diagrama UML - caso de teste 03 da prensa</sub>
@@ -1010,7 +1045,29 @@ Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esq
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
+**Passos do Processo**
+
+1. O usuário movimenta a máquina, acionando o funcionamento da prensa.  
+2. A distância entre a prensa e o sensor ultrassônico é reduzida devido ao movimento da máquina.  
+3. O sensor detecta a distância reduzida e envia o valor para o ESP32.  
+4. O ESP32 computa a distância reduzida e determina que a máquina está operando.  
+5. O ESP32 inicia o cronômetro e solicita a exibição do tempo de uso do óleo no display LCD.  
+6. O tempo de uso acumulado é exibido no display LCD de forma contínua.  
+7. O ESP32 publica o valor do tempo acumulado em uma variável no broker MQTT.  
+8. O broker MQTT encaminha os dados para o servidor Ubidots.  
+9. O servidor Ubidots estabelece a conexão com a rede Wi-Fi, aloca o valor recebido e o registra em seu sistema.  
+10. O dashboard do cliente Ubidots atualiza o contador do tempo de uso do óleo.  
+11. Quando o usuário para de movimentar a máquina, o sensor ultrassônico deixa de detectar a redução de distância.  
+12. O ESP32 interrompe o cronômetro e mantém o último valor do tempo exibido no display LCD.  
+13. O ESP32 publica o valor final do tempo na variável do broker MQTT.  
+14. O broker MQTT encaminha o valor final para o servidor Ubidots.  
+15. O servidor confirma o recebimento do valor e registra o estado final no dashboard.
+
+Este diagrama demonstra o fluxo de trabalho de um sistema que monitora o tempo de uso do óleo em máquinas industriais, integrando hardware e software para fornecer dados precisos e em tempo real. A combinação do sensor de distância, do display LCD e da comunicação via MQTT permite uma coleta eficiente de informações e sua visualização no dashboard. A capacidade de registrar o tempo acumulado mesmo após a parada da máquina garante a integridade dos dados, oferecendo suporte valioso para a manutenção preditiva e a gestão de recursos.
+
 #### 3.4.4.4. Procedimento de verificar notificação da troca de óleo
+
+O diagrama UML descreve o processo de monitoramento do tempo de uso de uma máquina industrial utilizando um sensor ultrassônico, um microcontrolador ESP32, e integração com o servidor Ubidots via protocolo MQTT. Ele detalha as interações entre os componentes do sistema, desde a detecção do tempo de operação até a notificação no dashboard do cliente sobre a necessidade de manutenção.
 
 <div align="center">
 <sub>Diagrama UML - caso de teste 04 da prensa</sub>
@@ -1018,7 +1075,22 @@ Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esq
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
+**Passos do Processo**
+
+1. O usuário utiliza a máquina, acumulando um tempo de uso superior a 900 horas.  
+2. O sensor HC-SR04 detecta e computa o movimento da máquina continuamente pelas 900 horas acumuladas.  
+3. O ESP32 acende um LED amarelo para sinalizar que o limite de uso foi atingido.  
+4. O ESP32 envia o valor do tempo acumulado para uma variável do Ubidots via protocolo MQTT.  
+5. O broker MQTT recebe o valor e o encaminha para o servidor Ubidots.  
+6. O servidor Ubidots estabelece conexão via WiFi, aloca o valor recebido e o registra no sistema.  
+7. O servidor Ubidots notifica o cliente sobre a necessidade de manutenção, atualizando o dashboard.  
+8. O broker MQTT confirma o recebimento dos dados ao ESP32.
+
+O diagrama apresenta um sistema automatizado eficiente que monitora o tempo de uso da máquina, sinaliza a necessidade de manutenção localmente com um LED e envia os dados para a nuvem. A integração entre os dispositivos IoT e o servidor Ubidots garante a rastreabilidade do tempo de operação e uma interface amigável para o cliente no dashboard.
+
 #### 3.4.4.5. Procedimento de ativar o botão de troca de óleo
+
+O diagrama detalha o processo de reinicialização do monitoramento do tempo de uso de uma máquina industrial após a troca do óleo. Ele descreve as interações entre os componentes, desde o acionamento manual pelo usuário até a atualização no servidor Ubidots, indicando que a manutenção foi realizada.
 
 <div align="center">
 <sub>Diagrama UML - caso de teste 05 da prensa</sub>
@@ -1026,7 +1098,23 @@ Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esq
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
+**Passos do Processo**
+
+1. O usuário pressiona o botão após realizar a troca do óleo.  
+2. O botão envia um sinal elétrico para o ESP32.  
+3. O ESP32 interpreta o sinal e apaga o LED amarelo, indicando que o limite de uso foi redefinido.  
+4. O ESP32 interrompe o contador de tempo e reinicia o processo de monitoramento.  
+5. O ESP32 publica o novo valor da variável no broker MQTT.  
+6. O broker MQTT encaminha o valor para o servidor Ubidots.  
+7. O servidor Ubidots estabelece conexão com a rede WiFi, aloca o valor recebido e registra a alteração no sistema.  
+8. O servidor Ubidots remove a notificação de necessidade de troca de óleo no dashboard do cliente.  
+9. O broker MQTT confirma o recebimento do novo estado ao ESP32.
+
+Este diagrama demonstra a funcionalidade de redefinição do sistema após a manutenção, garantindo que o monitoramento seja retomado com novos parâmetros e que as notificações no dashboard reflitam o estado atualizado da máquina.
+
 #### 3.4.4.6. Procedimento de ligar o dispositivo IoT do compressor
+
+Este diagrama descreve o processo de monitoramento das condições de operação de um compressor utilizando sensores conectados a um ESP32. Ele detalha as interações desde a inicialização do sistema até a atualização do estado no dashboard do cliente Ubidots.
 
 <div align="center">
 <sub>Diagrama UML - caso de teste 01 do compressor</sub>
@@ -1034,7 +1122,28 @@ Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esq
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
+**Passos do Processo**
+
+1. O usuário conecta a fonte de energia ao sistema.  
+2. O ESP32 define os endereços para conexão com o sensor acelerômetro MMA8452.  
+3. O ESP32 inicializa os pinos de comunicação I2C (SCL e SDA) para leitura dos sensores.  
+4. O ESP32 solicita a leitura da aceleração do compressor ao sensor MMA8452.  
+5. O ESP32 solicita a leitura da temperatura do compressor ao sensor BME280.  
+6. O ESP32 computa os dados de vibração (aceleração) e temperatura do compressor.  
+7. O ESP32 acende o LED verde ou vermelho dependendo do estado do compressor:  
+   - Verde: compressor está dentro dos parâmetros normais de operação.  
+   - Vermelho: compressor fora dos parâmetros ideais (superaquecimento ou vibração excessiva).  
+8. O ESP32 publica o estado do compressor (temperatura e vibração) no broker MQTT.  
+9. O broker MQTT encaminha os dados ao servidor Ubidots.  
+10. O servidor Ubidots estabelece conexão via WiFi, aloca os dados recebidos e registra o estado do compressor no sistema.  
+11. O cliente Ubidots atualiza o dashboard, exibindo o estado atualizado do compressor.  
+12. O broker MQTT confirma o recebimento do valor ao ESP32.
+
+Este diagrama ilustra o fluxo de informações no monitoramento do compressor, destacando o papel do ESP32 na leitura dos sensores e comunicação com o broker MQTT e o servidor Ubidots. Essa integração permite um acompanhamento em tempo real das condições de operação do equipamento.
+
 #### 3.4.4.7. Procedimento de verificar a leitura da vibração pelo dispositivo IoT
+
+O diagrama descreve um fluxo simplificado que detalha a interação entre o compressor, o sensor de aceleração MMA8452 e o ESP32. Ele ilustra a captura e o processamento de dados de vibração em um cenário de teste básico.
 
 <div align="center">
 <sub>Diagrama UML - caso de teste 02 do compressor</sub>
@@ -1042,7 +1151,20 @@ Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esq
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-#### 3.4.4.9. Procedimento de verificar o tempo total em que o compressor permaneceu ligado
+**Passos do Processo**
+
+1. O usuário liga o compressor manualmente.
+2. O compressor gera vibração enquanto está ativo.
+3. O sensor MMA8452 mede os valores de aceleração nos eixos X, Y e Z.
+4. O ESP32 processa os dados lidos do sensor e exibe os valores de aceleração no monitor serial.
+
+Este diagrama é ideal para validar o funcionamento do sensor de aceleração e do ESP32 em um ambiente controlado. Ele fornece uma base sólida para depuração e ajustes antes da integração com outros componentes do sistema.
+
+#### 3.4.4.8. Procedimento de verificar o tempo total em que o compressor permaneceu ligado
+
+O diagrama que segue detalha o ciclo operacional de um sistema IoT aplicado ao monitoramento de um compressor. Ele ilustra como o tempo de uso do óleo é monitorado e exibido em um display LCD, além de como os dados são transmitidos via MQTT para o servidor Ubidots. O fluxo de trabalho abrange desde a inicialização do compressor até a interrupção do monitoramento ao desligá-lo.
+
+**Passos do Processo**
 
 <div align="center">
 <sub>Diagrama UML - caso de teste 03 do compressor</sub>
@@ -1050,7 +1172,28 @@ Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esq
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
+1. O usuário liga o compressor.
+2. O compressor começa a vibrar e aquecer quando ativado.
+3. O sensor MMA8452 computa a vibração (aceleração).
+4. O sensor BME280 computa a temperatura.
+5. O ESP32 inicia um cronômetro e requisita a exibição do tempo de uso do óleo no display LCD.
+6. O ESP32 exibe o tempo de uso do óleo no display LCD.
+7. O ESP32 publica o valor do tempo de uso do óleo via MQTT.
+8. O broker MQTT recebe o valor enviado pelo ESP32.
+9. O servidor Ubidots estabelece conexão via WiFi e aloca o valor recebido no sistema.
+10. O cliente Ubidots atualiza o dashboard com o tempo de uso do óleo exibido.
+11. O usuário desliga o compressor.
+12. O compressor para de vibrar e aquecer.
+13. O ESP32 interrompe o cronômetro e mantém o tempo total exibido no display LCD.
+14. O ESP32 envia novamente o valor final acumulado via MQTT.
+15. O broker MQTT confirma o recebimento dos dados.
+16. O servidor Ubidots registra o valor final e para o contador no dashboard do cliente.
+
+Esse diagrama demonstra como um sistema IoT pode gerenciar e monitorar variáveis operacionais críticas de um compressor, integrando sensores, um microcontrolador e a nuvem para oferecer uma solução automatizada e acessível. Este processo assegura que os dados sejam registrados e exibidos para facilitar decisões baseadas em métricas confiáveis.
+
 #### 3.4.4.9. Procedimento de verificar a leitura da temperatura pelo dispositivo IoT
+
+Este diagrama descreve o processo de monitoramento da temperatura de um compressor usando um sensor BME280 e um ESP32. Ele ilustra as interações desde a inicialização do sistema até a exibição da temperatura no display LCD e sua atualização em um dashboard conectado ao servidor Ubidots.
 
 <div align="center">
 <sub>Diagrama UML - caso de teste 04 do compressor</sub>
@@ -1058,13 +1201,49 @@ Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esq
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
+**Passos do Processo**
+
+1. O usuário liga o compressor, iniciando o processo.  
+2. O compressor aquece enquanto está em operação.  
+3. O sensor BME280 calcula a temperatura atual do compressor.  
+4. O ESP32 solicita a exibição contínua da temperatura ao display LCD:  
+   - Limpa o display.  
+   - Posiciona o cursor e exibe a mensagem "Temp compressor".  
+   - Apresenta a temperatura medida seguida de "°C".  
+5. O ESP32 publica o valor da temperatura em uma variável usando o protocolo MQTT.  
+6. O broker MQTT encaminha os dados para o servidor Ubidots.  
+7. O servidor Ubidots estabelece conexão via WiFi e aloca o valor recebido na variável associada ao dispositivo.  
+8. O cliente Ubidots atualiza o dashboard com a temperatura atualizada do compressor.  
+9. O broker MQTT confirma o recebimento do valor ao ESP32.
+
+Este diagrama destaca como o ESP32 gerencia a coleta e exibição de dados, conectando diferentes dispositivos e plataformas para fornecer monitoramento em tempo real e centralizado da temperatura do compressor.
+
 #### 3.4.4.10. Procedimento de verificar a notificação de superaquecimento do compressor
+
+Este diagrama descreve o processo de monitoramento e alerta de superaquecimento de um compressor. Ele demonstra as interações entre os componentes, como o sensor BME280, ESP32, LED, buzzer e o servidor Ubidots, para monitorar a temperatura, emitir alertas locais e atualizar dados em um dashboard remoto.
 
 <div align="center">
 <sub>Diagrama UML - caso de teste 05 do compressor</sub>
 <img src="../assets/casos_de_teste_uml/CT05_compressor.jpg">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
+
+**Passos do Processo**
+
+1. O usuário liga o compressor.  
+2. O compressor aquece durante a operação.  
+3. O sensor BME280 calcula a temperatura do compressor.  
+4. O ESP32 verifica se a temperatura excede o limite configurado:  
+   - Caso a temperatura esteja acima do limite, o ESP32 acende o LED vermelho para indicar superaquecimento.  
+   - Caso contrário, o LED vermelho permanece apagado.  
+5. O ESP32 envia um pulso elétrico para o buzzer, emitindo um som de alerta em caso de superaquecimento.  
+6. O ESP32 publica a temperatura registrada em uma variável usando o protocolo MQTT.  
+7. O broker MQTT transmite os dados para o servidor Ubidots.  
+8. O servidor Ubidots estabelece conexão via WiFi e armazena o valor recebido na variável associada ao dispositivo.  
+9. O cliente Ubidots atualiza o dashboard, exibindo a temperatura atualizada do compressor.  
+10. O broker MQTT confirma o recebimento do valor ao ESP32.
+
+Este diagrama ressalta a funcionalidade de alerta local combinada com o monitoramento remoto. Ele integra sensores e sistemas de comunicação para garantir uma resposta rápida em caso de falhas operacionais, como superaquecimento do compressor.
 
 ### 3.4.5. Protótipo Final do Projeto (sprint 5)	
 
