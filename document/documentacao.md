@@ -1245,6 +1245,8 @@ Este diagrama descreve o processo de monitoramento e alerta de superaquecimento 
 
 Este diagrama ressalta a funcionalidade de alerta local combinada com o monitoramento remoto. Ele integra sensores e sistemas de comunicação para garantir uma resposta rápida em caso de falhas operacionais, como superaquecimento do compressor.
 
+Concluindo, essa seção demonstrou, por meio de diagramas UML e procedimentos detalhados, uma visão clara do funcionamento do protótipo físico, evidenciando a integração entre sensores, comunicação com o servidor e exibição de dados no _dashboard_. Esses modelos não apenas asseguram a validação funcional do sistema, mas também facilitam ajustes durante o desenvolvimento, garantindo que o projeto atenda aos requisitos propostos com eficiência e confiabilidade.
+
 ### 3.4.5. Protótipo Final do Projeto (sprint 5)	
 
 _Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
