@@ -986,6 +986,86 @@ _Aqui você deve registrar diversas situações de uso de seu sistema como um to
 **Desta vez, utilize diagramas de sequência UML para descrever os fluxos de teste do sistema.** <br>
 Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
 
+#### 3.4.4.1. Procedimento de ligar o dispositivo IoT da prensa
+
+<div align="center">
+<sub>Diagrama UML - caso de teste 01 da prensa</sub>
+<img src="../assets/casos_de_teste_uml/CT01_prensa.jpg">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+#### 3.4.4.2. Procedimento de verificar estado da prensa
+
+<div align="center">
+<sub>Diagrama UML - caso de teste 02 da prensa</sub>
+<img src="../assets/casos_de_teste_uml/CT02_prensa.jpg">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+#### 3.4.4.3. Procedimento de verificar o tempo total em que a prensa permaneceu ligada
+
+<div align="center">
+<sub>Diagrama UML - caso de teste 03 da prensa</sub>
+<img src="../assets/casos_de_teste_uml/CT03_prensa.jpg">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+#### 3.4.4.4. Procedimento de verificar notificação da troca de óleo
+
+<div align="center">
+<sub>Diagrama UML - caso de teste 04 da prensa</sub>
+<img src="../assets/casos_de_teste_uml/CT04_prensa.jpg">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+#### 3.4.4.5. Procedimento de ativar o botão de troca de óleo
+
+<div align="center">
+<sub>Diagrama UML - caso de teste 05 da prensa</sub>
+<img src="../assets/casos_de_teste_uml/CT05_prensa.jpg">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+#### 3.4.4.6. Procedimento de ligar o dispositivo IoT do compressor
+
+<div align="center">
+<sub>Diagrama UML - caso de teste 01 do compressor</sub>
+<img src="../assets/casos_de_teste_uml/CT01_compressor.jpg">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+#### 3.4.4.7. Procedimento de verificar a leitura da vibração pelo dispositivo IoT
+
+<div align="center">
+<sub>Diagrama UML - caso de teste 02 do compressor</sub>
+<img src="../assets/casos_de_teste_uml/CT02_compressor.jpg">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+#### 3.4.4.9. Procedimento de verificar o tempo total em que o compressor permaneceu ligado
+
+<div align="center">
+<sub>Diagrama UML - caso de teste 03 do compressor</sub>
+<img src="../assets/casos_de_teste_uml/CT03_compressor.jpg">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+#### 3.4.4.9. Procedimento de verificar a leitura da temperatura pelo dispositivo IoT
+
+<div align="center">
+<sub>Diagrama UML - caso de teste 04 do compressor</sub>
+<img src="../assets/casos_de_teste_uml/CT04_compressor.jpg">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+#### 3.4.4.10. Procedimento de verificar a notificação de superaquecimento do compressor
+
+<div align="center">
+<sub>Diagrama UML - caso de teste 05 do compressor</sub>
+<img src="../assets/casos_de_teste_uml/CT05_compressor.jpg">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
 ### 3.4.5. Protótipo Final do Projeto (sprint 5)	
 
 _Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
