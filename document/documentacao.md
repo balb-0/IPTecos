@@ -384,7 +384,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 <div align="center">
 <sub>Figura X - Bill of Material - Compressor (BOM) </sub><br>
-<img src="../assets/bom_compressor.png" width="80%" ><br>
+<img src="../assets/bom_compressor.jpg" width="80%" ><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
@@ -394,16 +394,25 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 - **ESP32**  
   - **Descrição**: Microcontrolador com conectividade Wi-Fi e Bluetooth.  
 
+---
+
 ### 2. Diversos
-- **Sensor térmico (DHT22)**  
+- **Sensor térmico (BME280)**  
   - **Descrição**: Sensor de temperatura e umidade de alta precisão.  
 
-- **Acelerômetro (WH-616)**  
-  - **Descrição**: Sensor de aceleração em três eixos, utilizado para monitoramento de vibrações.  
+- **Acelerômetro (MMA8452)**  
+  - **Descrição**: Sensor de aceleração em três eixos, utilizado para monitoramento de vibrações.
+
+- **Antena**
+  - **Descrição**: Antena utilizada para conectividade Wifi do projeto.
+
+
+- **Visor LCD (1602a)**
+  - **Descrição**: Display LCD utilizado para exibição de informações.
+
+---
 
 ### 3. Custos Diversos
-- **Chave Táctil (6x6x5 mm)**  
-  - **Descrição**: Botão de pressão utilizado para acionamento de funções.  
 
 - **LED Verde 5mm**  
   - **Descrição**: LED para indicação visual de funcionamento.  
@@ -422,6 +431,8 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 - **Chave Táctil (6x6x5 mm)**  
   - **Descrição**: Botão de pressão adicional para funcionalidades diversas.  
+
+---
 
 &nbsp;&nbsp;&nbsp;&nbsp;A BOM do protótipo de compressor destaca o ESP32 como componente central, que oferece capacidade de conectividade e processamento para o projeto. O sensor térmico (DHT22) e o acelerômetro (WH-616) adicionam funcionalidades críticas para monitoramento e controle das variáveis de temperatura e aceleração, elementos importantes para o desenvolvimento de um compressor inteligente. Esses componentes formam a base para um sistema que pode monitorar em tempo real o desempenho do compressor, identificando possíveis falhas ou variações de funcionamento que necessitem de ajustes. O valor total estimado permite que a equipe tenha uma visão clara do investimento necessário para o protótipo, garantindo que o projeto permaneça dentro do orçamento.
 
@@ -564,7 +575,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 <div align="center">
 <sub><a name="f"></a>Figura X - Mapa de jornada - Pablo</sub></br>
-<img src="..\assets\mapa_jornada_pablo.jpg" width="70%" alt="Mapa Jornada Pablo"/></br>
+<img src="..\assets\jornada_do_usuario_pablo.png" width="70%" alt="Mapa Jornada Pablo"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 <p>
@@ -619,7 +630,6 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 <img src="../assets/storyboard_alana.png" width="70%" alt="Storyboard Alana"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
-<p>
 
 &nbsp;&nbsp;&nbsp;&nbsp; O storyboard 1 demonstra como a Alana interage com o sistema IoT desenvolvido para o compresor de ar do IPT.
 - **1.** &nbsp;Alana Martirns recebe um alerta sobre o compressor de ar, identificando a necessidade da troca de óleo.
@@ -715,19 +725,19 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 
 <div align="center">
 <sub>Figura X - Arquitetura de Solução</sub>
-<img src="/assets/Arquitetura_de_Solução_02.png">
+<img src="../assets/arquitetura.png">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
 <br>
 
-[_Link_ do vídeo de explicação da arquitetura de solução](https://drive.google.com/file/d/1P03Hk5KVNTC1OMNuHcNIHNbg4DbKOdqy/view?usp=sharing)
+[_Link_ do vídeo de explicação da arquitetura de solução](https://youtu.be/M15tbPMPA0Q)
 
 &nbsp;&nbsp;&nbsp;&nbsp;A arquitetura da solução consiste em uma rede de sensores conectados a dispositivos de monitoramento, configurados para observar o funcionamento de duas máquinas: um compressor e uma prensa. Cada máquina possui seu próprio condicionador de sinal, que coleta e processa dados de diferentes sensores antes de transmitir essas informações para um sistema central de monitoramento.
 
 &nbsp;&nbsp;&nbsp;&nbsp;O condicionador de sinal do compressor conta com sensores de temperatura e vibração, que detectam variações térmicas no ambiente e mudanças de vibração no equipamento, indicando possíveis problemas ou necessidade de manutenção. Similarmente, o condicionador de sinal da prensa é equipado com um sensor de distância, que mede a posição do pistão, ajudando a avaliar o ciclo de operação da máquina. Em ambos os casos, os sinais dos sensores são amplificados por uma antena, aumentando o alcance do sinal dos microcontroladores, que servem como o núcleo dos condicionadores, processando dados e gerenciando as operações de comunicação com o restante da rede.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Cada condicionador possui sua própria fonte de energia, composta por carregadores, conversores e baterias para garantir a autonomia do sistema. Além disso, os condicionadores também possuem dispositivos de entrada, que indicam o status de troca de óleo, e dispositivos de saída, como LEDs e displays LCD, para informar o status das operações e exibir as leituras dos sensores em tempo real.
+&nbsp;&nbsp;&nbsp;&nbsp;Cada condicionador deverá ser conectado à fonte de energia por meio de tomada. Além disso, os condicionadores também possuem dispositivos de entrada, que indicam o status de troca de óleo, e dispositivos de saída, como LEDs e displays LCD, para informar o status das operações e exibir as leituras dos sensores em tempo real.
 
 &nbsp;&nbsp;&nbsp;&nbsp;A comunicação entre os condicionadores e o sistema central ocorre via protocolo MQTT, um padrão em IoT que facilita a transmissão de dados em redes com largura de banda limitada. Os dados processados pelos microcontroladores são enviados para um servidor web utilizando o broker MQTT, a camada de comunicação que atua como intermediária, garantindo que as informações sejam entregues aos servidores de forma eficiente. O servidor, hospedado na plataforma Ubidots, recebe, armazena e processa os dados, disponibilizando-os em um banco de dados e visualizando-os em um dashboard acessível ao cliente.
 
@@ -774,23 +784,50 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 
 ### 3.3.5. Arquitetura do Protótipo(sprint 4)	
 
-_Vídeo de explicação sobre a arquitetura do protótipo físico: (coloque aqui o link do vídeo)_
+&nbsp;&nbsp;&nbsp;&nbsp; A arquitetura do protótipo define a estrutura e a organização das tecnologias de um sistema para atender aos requisitos de um projeto. No contexto atual, em que se desenvolveu dois dispositivos IoT para monitoramento de máquinas, a arquitetura do protótipo especifica as tecnologias utilizadas, como os sensores ,microcontroladores e softwares, bem como suas funções dentro do projeto. Construir uma boa arquitetura do protótipo é extremamente importante pois proporciona uma base sólida para o desenvolvimento do projeto, o que por sua vez colabora para que o projeto atenda aos requisitos predefinidos. Dessa forma, a arquitetura do protótipo proporciona uma visão mais clara sobre o projeto IoT desenvolvido para o IPT.
 
-_Descreva as tecnologias utilizadas de forma detalhada (visão de tecnologia).
+<div align="center">
+<sub>Figura X -  Arquitetura do Protótipo </sub><br>
+<img src="../assets/Arquitetura_prototipo.png" width = "100%" alt="Arquitetura do Protótipo" />
+</a><br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
 
-Descreva a arquitetura usando um diagrama de blocos similar à visão anterior, porém especificando as tecnologias utilizadas. O diagrama de arquitetura deve:_
-- _Mostrar microcontroladores, incluindo descrições de sua função no sistema (por exemplo: "Irá processar o sinal dos sensores a cada X minutos")_
-- _Mostrar sensores, incluindo descrição de função e especificações técnicas do tipo de informação que será coletada_
-- _Mostrar apresentadores de informação (displays), incluindo descrição de que tipo de informação será apresentada (por exemplo, "Mostrar temperatura dos sensores")_
-- _Mostrar atuadores, caso existam na solução, incluindo descrições do que irão acionar (por exemplo, "Ligar motor de irrigação durante x minutos")_
-- _Mostrar o broker MQTT e o dashboard que é a interface do usuário_
-- _Mostrar ligações entre os elementos (com fio ou sem fio) – incluindo conexões com sensores e atuadores, conexão com WiFi, entre outros._
-_Faça uma tabela dos possíveis componentes utilizados. Todos os componentes devem estar presentes na arquitetura._
+[_Link_ do vídeo de explicação da arquitetura do protótipo](https://youtu.be/YypImvp4Vbo)
 
-| **Componente** | **Descrição** | **Tipo** | 
-|----------|----------|----------|
-|E.g. ESP32 WROOM 32 Devkit|E.g. Trata-se de um microcontrolador amplamente usado na indústria e em projetos educacionais, que possui interfaces mais amigáveis para conexão de componentes diversos...|E.g. Microcontrolador|
-|E.g. sensor XPTO|E.g. Este sensor mede o sinal de XYZ em unidades q/s, e possui tolerância de abcd...|E.g. Sensor|
+&nbsp;&nbsp;&nbsp;&nbsp;A arquitetura do protótipo consiste em um sistema de sensores conectados a dispositivos de monitoramento, projetados para observar, cada um, o funcionamento de uma de duas máquinas: um compressor e uma prensa. Cada dispositivo possui seu próprio condicionador de sinal, que coleta dados de diferentes sensores e transmite essas informações a um microcontrolador, o qual atua como sistema central. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;O condicionador de sinal do compressor utiliza sensores de temperatura e vibração para detectar variações térmicas e mudanças de vibração no equipamento, sinalizando possíveis falhas ou necessidade de manutenção. Da mesma forma, o condicionador de sinal da prensa é equipado com um sensor de distância para medir a posição do pistão, ajudando a monitorar o ciclo de operação. Em ambos, um microcontrolador ESP32 é responsável por administrar as informações a partir de um algoritmo estruturado em linguagem C++ de programação, compilado e executado pelo ambiente de desenvolvimento integrado Arduino IDE. Os dois condicionadores amplificam o alcance do sinal dos microcontroladores, transmitido via protocolo WiFi, o que permite o envio de mensagens via protocolo MQTT para o servidor Ubidots utilizado. Nesse sentido, os condicionadores de sinal utilizam de protocolos embutidos para estabelecer conexão (WiFi) e enviar mensagens (MQTT) para o servidor _web_. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;Cada dispositivo tem sua própria fonte de energia, composta por carregadores e conversores  para garantir a autonomia. Além disso, botões de pressão podem ser fisicamente utilizados para indicar troca de óleo, enquanto dispositivos de saída, LEDs, _displays_ LCD e _buzzers_ fornecem indicações visuais e sonoras sobre o status das máquinas, possíveis alertas e as leituras dos sensores. Os dados enviados ao servidor _web_ são, então, principalmente informações captadas pelos sensores, inferências sobre o estado da máquina (ligado/desligado) feitas a partir disso, tempo de uso do óleo baseado em ambas essas informações e necessidade de troca de óleo quando esse tempo excede um determinado limite. O microcontrolador recebe, ainda, informações do servidor Ubidots, também via conexão WiFi e protocolo MQTT para as mensagens, referentes à troca de óleo realizada e ajuste de parâmetros na lógica desenvolvida (como o tempo máximo para realização da troca do óleo).
+
+ &nbsp;&nbsp;&nbsp;&nbsp;O servidor _web_ armazena, processa e envia os dados para um _dashboard_, acessível ao cliente. Dessa forma, é possível ao usuário a interação com os dados, bem como com o próprio sistema do condicionador de sinal via Internet. O banco de dados do Ubidots armazena informações críticas sobre o status e a identificação dos dispositivos com aproximadamente 1 ano de validade para cada dado, o que permite ao cliente acessar relatórios e análises temporais. O _dashboard_ oferece uma interface para monitorar as máquinas em tempo real, exibindo leituras dos sensores, necessidade de troca de óleo, tempo de uso de cada máquina e variações de distância e temperatura ao longo do tempo. Caso necessário, o cliente pode enviar comandos de volta ao sistema por meio do protocolo MQTT, completando o ciclo de comunicação e controle.
+
+ &nbsp;&nbsp;&nbsp;&nbsp;O usuário pode interagir tanto com o produto físico quanto com o _dashboard_. No dispositivo físico, LEDs e o display LCD indicam os estados da máquina, como superaquecimento ou a necessidade de troca de óleo, com a possibilidade de reiniciar o contador de troca de óleo pelo botão do dispositivo. No _dashboard_, o usuário tem acesso a dados detalhados, como histórico de temperatura e tempo de operação da máquina, e pode gerenciar as trocas de óleo remotamente.
+
+
+| **Componente**                                          | **Utilização no Projeto**                                        | **Tipo**                   |
+|-----------------------------------------------------|------------------------------------------------------------------|------------------------|
+| Microcontrolador Esp32 (Wroom 32U)                 | Comunicação e controle de periféricos via protocolo MQTT         | Placa                  |
+| Led Amarelo                                            | Indicação visual da necessidade de troca de óleo                          | Componente             |
+| Led Vermelho(compressor)                                      | Indicação visual de que a temperatura está muito alta                          | Componente             |
+| Led Vermelho(prensa)                                      | Indicação visual de a prensa está desligada                      | Componente 
+| Led Verde                                            | Indicação visual de que a prensa e o compressor estão ligados                          | Componente             |          |
+|Sensor de temperatura  (DHT22)  | Medição de temperatura do sistema                     | Sensor                 |
+|Sensor Acelerômetro (WH-616)  | Medição da vibração do compressor                     | Sensor                 |
+|Sensor Ultrassônico (HC-SR04) | Sensor de distância, utilizado para monitoramento de movimentação da prensa                    | Sensor                 |
+| Display LCD                                        | Exibição de dados temperatura, distância da prensa e tempo de uso de óleo                | Display                 |
+| Fio de conexão (jumper)                            | Conexão entre componentes e Esp32                                | Componente             |
+| Botão (pushButton)                                 | Controle de diversas condições do projeto, como zerar o tempo de uso de óleo    | Componente             |
+| Regulador de Tensão Ajustável MT3608               | Realização a carga de forma segura garantindo que a tensão em cada bateria não supere a tensão máxima | Conversor              |
+| Antena wi-fi (2.4Ghz 3dBi Cabo Pigtail UFL)         | Amplificação do sinal MQTT                                       | Componente             |
+| Resistor 10K Ω e 330 Ω               | Limitação de corrente para melhor funcionamento                  | Componente             |
+| Placa de circuito impresso                         | Conexão do Esp32 aos outros componentes                          | Componente             |
+| C++                                                | Linguagem de programação para o desenvolvimento do sistema       | Linguagem de Programação|
+| Arduino IDE                                        | Ambiente de desenvolvimento para o código em C++                | Ambiente de Programação|
+| MQTT                                               | Protocolo de comunicação entre Ubidots e o condicionador de sinais | Protocolo              |
+| Interface Ubidots                                  | Plataforma web para visualização de dados                       | Sistema Web            |
+
 
 ### 3.3.6. Arquitetura Refinada da Solução (sprint 5)	
 
@@ -847,15 +884,17 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 &nbsp;&nbsp;&nbsp;&nbsp;A realização de testes físicos permite a melhor validação da eficácia do dispositivo IoT. Esses testes avaliam se os componentes e sensores estão funcionando conforme esperado e garantir que as interações de leitura e escrita entre o dispositivo e o ambiente aconteçam de maneira precisa e sem falhas.  Assegurar a coleta e o processamento corretos dos dados,que são críticos para tomadas de decisão, possibilitam a manutenção preventiva e aumento da vida útil do equipamento.
 
 #### 3.4.2.1 Teste físico prensa
+
 &nbsp;&nbsp;&nbsp;&nbsp; O teste físico do dispositivo IoT da prensa tem como objetivo servir como medida de verificação do bom funcionamento da solução desenvolvida. Os testes servem para que o usuário possa ter uma melhor compreenção de como dispositivo deve se comportar em cada uma de suas funcionalidades como notificar se o dispositivo está ligado e funcionando, se ele registra o tempo de uso de forma correta e por fim comunica e reinia o tempo da troca de óleo.
 
-**#** | **Descrição** | **Pré-condição** | **Procedimento de teste** | **Pós-condição/Resultado esperado** | **Observações**
-|----------|----------|----------|----------|----------|----------|
-|01|Verificação para checar se o dispositivo IoT está ligado.| O dispositivo está ligado na tomada.| Ligue o dispositivo IoT na tomada, aguarde alguns segundos e verifique se algum dos LEDs está acesso.| O LED verde deve acender se a prensa estiver ligada e o LED vermelho deve acender caso a prensa esteja desligada.| 
-|02|Verificação do estado(Ligado/Desligado) corredo da prensa.|A prensa está se desligada e o dispositivo IoT está com o LED vermelho acesso.|Ligue e movimente a prensa.| Após movimentar a prensa para cima ou para baixo, em alguns segundos o LED verde deve acender indicando que a prensa está ligada.| Se a prensa permanecer imóvel por 5 minutos o LED vemelho deve acender.
-|03| Verificação para chechar se o dispositivo está registrando o tempo total que a máquina permaneceu ligada.|A prensa está ligada,o LED verde está acesso e o dispositivo IoT conectado a um computador para observar o serial print.| Movimente a prensa. |o computador deve registrar o serial print do tempo de uso total da máquina em segundos.|
-|04|Verificação para checar se o dispositivo IoT notifica a troca de óleo. | Máquina ligada por 900 horas ou mais.| Utilize a prensa pelo tempo de no mínimo 900 horas.| Após o tempo de uso específicado o LED amarelo deve ficar acesso.| Se o dispositivo estiver conectado a um computador o serial Print também irá comunicar sobre a necessidade de troca de óleo.
-|05| Verificação para checar se o dispositivo reinia o tempo de uso do óleo após o botão ser pressionado. | O LED amarelo deve estar ligado.| Verifique se o LED amarelo está ligado e pressione o Botão após trocar o óleo da máquina. | O LED amarelo deve apagar. | Após isso o tempo de 900 horas será reinicado.
+**#** | **Descrição** | **Pré-condição** | **Procedimento de teste** | **Pós-condição/Resultado esperado** | **Observações** | **Vídeo do Teste** | 
+|----------|----------|----------|----------|----------|----------|------------|
+|01|Verificação para checar se o dispositivo IoT está ligado.| O dispositivo está ligado na tomada.| Ligue o dispositivo IoT na tomada, aguarde alguns segundos e verifique se algum dos LEDs está acesso.| O LED verde deve acender se a prensa estiver ligada e o LED vermelho deve acender caso a prensa esteja desligada.| |[Link aqui](https://youtube.com/shorts/YFqT5zZgsZ4)
+|02|Verificação do estado(Ligado/Desligado) corredo da prensa.|A prensa está se desligada e o dispositivo IoT está com o LED vermelho acesso.|Ligue e movimente a prensa.| Após movimentar a prensa para cima ou para baixo, em alguns segundos o LED verde deve acender indicando que a prensa está ligada.| Se a prensa permanecer imóvel por 5 minutos o LED vemelho deve acender.| [Link aqui](https://youtube.com/shorts/Ry0grD9ZtCk)
+|03| Verificação para chechar se o dispositivo está registrando o tempo total que a máquina permaneceu ligada.|A prensa está ligada,o LED verde está acesso e o dispositivo IoT conectado a um computador para observar o serial print.| Movimente a prensa. |o computador deve registrar o serial print do tempo de uso total da máquina em segundos.| | [Link aqui](https://youtube.com/shorts/I4A5V3ld5l4)
+|04|Verificação para checar se o dispositivo IoT notifica a troca de óleo. | Máquina ligada por 900 horas ou mais.| Utilize a prensa pelo tempo de no mínimo 900 horas.| Após o tempo de uso específicado o LED amarelo deve ficar acesso.| Se o dispositivo estiver conectado a um computador o serial Print também irá comunicar sobre a necessidade de troca de óleo.| [Link aqui](https://youtu.be/DoAhofVMEsQ)
+|05| Verificação para checar se o dispositivo reinia o tempo de uso do óleo após o botão ser pressionado. | O LED amarelo deve estar ligado.| Verifique se o LED amarelo está ligado e pressione o Botão após trocar o óleo da máquina. | O LED amarelo deve apagar. | Após isso o tempo de 900 horas será reinicado. | [Link aqui](https://youtu.be/3EDGXAyfA_g)
+
 
 &nbsp;&nbsp;&nbsp;&nbsp; Logo, ao utilizar esses testes que serão realizados no dispositivo IoT responsável por analisar a situação da prensa, o usuário poderá compreeder se a solução desenvolvida para prensa está em pleno funcionamento.
 
@@ -863,17 +902,19 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 &nbsp;&nbsp;&nbsp;&nbsp;O dispositivo IoT desenvolvido para monitoramento do compressor é projetado para coletar e analisar dados em tempo real sobre a operação do equipamento. Ele utiliza sensores para medir vibração e temperatura, detectando variações que possam indicar possíveis problemas de desempenho ou riscos de falha. Através desses dados, é possível verificar o status de funcionamento do compressor, monitorar o tempo total de operação e detectar condições de hiperaquecimento. Esse monitoramento contínuo facilita a manutenção preventiva, reduzindo o risco de paradas não planejadas e prolongando a vida útil do compressor. Em caso de condições anômalas, o dispositivo emite alertas para que as ações corretivas sejam tomadas com rapidez e precisão.
 
-<br>
+#### 3.4.2.2 Teste físico compressor
+&nbsp;&nbsp;&nbsp;&nbsp; O teste físico do dispositivo IoT do compressor tem como objetivo servir como medida de verificação do bom funcionamento da solução desenvolvida. Os testes servem para que o usuário possa ter uma melhor compreenção de como dispositivo deve se comportar em cada uma de suas funcionalidades como notificar se o dispositivo está ligado e funcionando, se ele registra o tempo de uso de forma correta e por fim comunica e a verificação de casos de hiperaquecimento.
 
-**#** | **Descrição** | **Pré-condição** | **Procedimento de teste** | **Pós-condição/Resultado esperado** | **Observações**  
-|----------|----------|----------|----------|----------|----------|  
-|01| Verificação para checar se o dispositivo IoT inicializa corretamente.| Dispositivo IoT conectado à fonte de alimentação, inicializado e sensor de vibração configurado.| Conecte o dispositivo IoT, aguarde alguns segundos e verifique a reação dele conforme o estado de funcionamento do compressor.| O LED verde deve estar aceso se o compressor estiver ligado, enquanto nenhum LED deve estar aceso se o compressor estiver desligado |  
-|02| Verificação do sensor de vibração e leitura correta dos valores dos eixos X, Y e Z.| Dispositivo inicializado, sensor de vibração configurado e compressor funcionando.| Observe as leituras dos valores de X, Y, e Z no console serial.| Os valores dos eixos devem ser atualizados e exibidos no console serial.| É possível configurar o sensor de vibração para o intervalo de valores considerados, bem como para a sensibilidade dele.  
-|03| Verificação do tempo total que o compressor ficou ligado.| Dispositivo inicializado e com o sensor de vibração ativo (LED verde aceso).| Observe o tempo pelo qual o compressor esteve funcionando.| O console serial deve mostrar o tempo total do compressor ligado em milissegundos.| Este tempo deve somar o tempo acumulado de cada ciclo de ativação do compressor.
-|04| Verificação da leitura de temperatura pelo sensor.| Sensor de temperatura conectado e dispositivo inicializado.| Observe a saída do console serial para a leitura de temperatura. Certifique-se de que o ambiente tem uma temperatura previsível.| O console serial deve exibir a leitura da temperatura em graus Celsius, com valores condizentes com a temperatura ambiente.| Se o sensor falhar, o console deve exibir "Falha ao ler sensor BME280".  
-|05| Verificação do alerta de hiperaquecimento.| Sensor de temperatura conectado e dispositivo inicializado.| Observe o aumento da temperatura da máquina ou ajuste o código para que a leitura exceda 50°C.| O console deve exibir "Máquina hiperaquecendo" quando a temperatura ultrapassar o limite de 50°C.| A mensagem deve ser exibida apenas quando a temperatura medida exceder 50°C.
+**#** | **Descrição** | **Pré-condição** | **Procedimento de teste** | **Pós-condição/Resultado esperado** | **Observações**  | **Vídeo do Teste** |
+|----------|----------|----------|----------|----------|----------|------------|  
+|01| Verificação para checar se o dispositivo IoT inicializa corretamente.| Dispositivo IoT conectado à fonte de alimentação, inicializado e sensor de vibração configurado.| Conecte o dispositivo IoT, aguarde alguns segundos e verifique a reação dele conforme o estado de funcionamento do compressor.| O LED verde deve estar aceso se o compressor estiver ligado, enquanto nenhum LED deve estar aceso se o compressor estiver desligado |  | [Link aqui](https://youtu.be/EnKXOPZ-NhY)
+|02| Verificação do sensor de vibração e leitura correta dos valores dos eixos X, Y e Z.| Dispositivo inicializado, sensor de vibração configurado e compressor funcionando.| Observe as leituras dos valores de X, Y, e Z no console serial.| Os valores dos eixos devem ser atualizados e exibidos no console serial.| É possível configurar o sensor de vibração para o intervalo de valores considerados, bem como para a sensibilidade dele. | [Link aqui](https://youtu.be/qhJirn91vfk)
+|03| Verificação do tempo total que o compressor ficou ligado.| Dispositivo inicializado e com o sensor de vibração ativo (LED verde aceso).| Observe o tempo pelo qual o compressor esteve funcionando.| O console serial deve mostrar o tempo total do compressor ligado em milissegundos.| Este tempo deve somar o tempo acumulado de cada ciclo de ativação do compressor. | [Link aqui](https://youtu.be/9HxwbTIinsw)
+|04| Verificação da leitura de temperatura pelo sensor.| Sensor de temperatura conectado e dispositivo inicializado.| Observe a saída do console serial para a leitura de temperatura. Certifique-se de que o ambiente tem uma temperatura previsível.| O console serial deve exibir a leitura da temperatura em graus Celsius, com valores condizentes com a temperatura ambiente.| Se o sensor falhar, o console deve exibir "Falha ao ler sensor BME280".  | [Link aqui](https://youtu.be/qGTB0sHXy0s)
+|05| Verificação do alerta de hiperaquecimento.| Sensor de temperatura conectado e dispositivo inicializado.| Observe o aumento da temperatura da máquina ou ajuste o código para que a leitura exceda 50°C.| O console deve exibir "Máquina hiperaquecendo" quando a temperatura ultrapassar o limite de 50°C.| A mensagem deve ser exibida apenas quando a temperatura medida exceder 50°C. | [Link aqui](https://youtu.be/2kLWA772lSo)
 
-<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;_Os testes do compressor foram realizados no protótipo já soldado, diferentemente dos testes da prensa, por motivos de tempo em relação à entrega do artefado da sprint 4._
 
 &nbsp;&nbsp;&nbsp;&nbsp;A construção e os testes do dispositivo IoT para monitoramento do compressor demonstraram sua eficácia em captar informações críticas para a manutenção preditiva do equipamento. Através da verificação dos sensores de vibração e temperatura, é possível validar se o dispositivo opera conforme o esperado, detectando tanto o tempo de funcionamento do compressor quanto as condições de hiperaquecimento que exigem atenção. Dessa forma, o dispositivo previne falhas inesperadas, mas também contribui para a longevidade do equipamento, otimizando a rotina de manutenção e aprimorando a eficiência operacional
 
@@ -939,16 +980,289 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 
 A conclusão desta etapa representa um marco significativo no desenvolvimento do projeto, consolidando a integração entre hardware e software para monitoramento eficiente das máquinas. A implementação do protocolo MQTT garantiu uma comunicação ágil e confiável entre os dispositivos IoT e a plataforma Ubidots, permitindo a visualização detalhada dos dados em dashboards intuitivos e personalizados para cada máquina. O sucesso na configuração e operação dos protótipos físicos, aliados à funcionalidade dos dashboards, demonstra a viabilidade do sistema e sua aplicabilidade em cenários reais, estabelecendo uma base sólida para futuras expansões e aprimoramentos no monitoramento industrial.
-### 3.4.4. Protótipo Físico do Projeto (online) (sprint 4)	
+### 3.4.4. Protótipo Físico do Projeto (online)
 
-_Aqui você deve registrar diversas situações de uso de seu sistema como um todo, indicando exemplos de ação do usuário e resposta do sistema, apontando como o ambiente deverá estar configurado para receber a ação e produzir a resposta. Estes registros serão utilizados para testar seu sistema, portanto, descreva várias situações, incluindo não apenas casos de sucesso, mas também de falha nos comportamentos do sistema. <br>
-**Desta vez, utilize diagramas de sequência UML para descrever os fluxos de teste do sistema.** <br>
-Siga as nomenclaturas e convenções já utilizadas anteriormente, e não se esqueça dos alinhamentos de negócios e experiência do usuário para pensar em situações representativas. Inclua figuras do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
+Nesta seção, serão apresentados os processos necessários para garantir que o comportamento do protótipo físico esteja em conformidade com os [casos de teste](#342-protótipo-físico-do-projeto-offline) previamente definidos. Para atingir esse objetivo, serão utilizados diagramas UML (_Unified Modeling Language_), uma linguagem de modelagem utilizada para representar, de forma clara e padronizada, os aspectos estruturais e comportamentais de um sistema. Cada diagrama é elaborado com base em um caso de teste específico, detalhando as interações entre os componentes do sistema e o fluxo de execução esperado. A inclusão de diagramas UML é essencial neste contexto, pois facilita a visualização e a validação dos requisitos funcionais, além de servir como um guia estruturado para a implementação e o diagnóstico de possíveis desvios de comportamento durante o desenvolvimento e os testes do protótipo.
+
+#### 3.4.4.1. Procedimento de ligar o dispositivo IoT da prensa
+
+O diagrama UML apresentado descreve a sequência de interações necessárias para o funcionamento do dispositivo IoT que monitora o estado da prensa utilizando um microcontrolador ESP32, sensor ultrassônico HC-SR04, LEDs indicativos e comunicação via protocolo MQTT. O fluxo detalha como os dados são coletados pelo sensor, processados pelo ESP32, sinalizados localmente com LEDs e enviados para uma plataforma remota (Ubidots) por meio de um broker MQTT. Este diagrama é uma ferramenta essencial para visualizar e entender o comportamento esperado do sistema, facilitando a validação do seu funcionamento em conformidade com os requisitos estabelecidos.
+
+<div align="center">
+<sub>Diagrama UML - caso de teste 01 da prensa</sub>
+<img src="../assets/casos_de_teste_uml/CT01_prensa.jpg">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+**Passos do Processo**
+
+1. O usuário conecta a fonte de energia para inicializar o sistema.  
+2. O ESP32 configura os pinos `Echo` e `Trig` do sensor ultrassônico como saída e entrada, respectivamente.  
+3. O ESP32 solicita ao sensor ultrassônico o envio de um pulso sonoro.  
+4. O sensor ultrassônico emite o pulso sonoro e aguarda o reflexo.  
+5. O sensor retorna o tempo de duração do pulso refletido, e o ESP32 calcula a distância com base nesse valor.  
+6. O ESP32 aciona o LED verde ou vermelho dependendo do estado da prensa (operacional ou inativo).  
+7. O valor medido é enviado para o broker MQTT através da função de publicação implementada no ESP32.  
+8. O broker MQTT encaminha os dados para o servidor Ubidots.  
+9. O ESP32 estabelece uma conexão com o servidor Ubidots utilizando a rede Wi-Fi configurada.  
+10. O servidor Ubidots recebe e registra o valor enviado, atualizando o estado correspondente no dashboard.  
+11. O cliente Ubidots exibe o indicador de estado no painel remoto e confirma o recebimento do valor enviado.
+
+O diagrama apresentado oferece uma visão clara e detalhada das interações entre os componentes do sistema IoT, desde a coleta de dados pelo sensor até a atualização do estado no _dashboard_ remoto. Essa representação permite identificar potenciais falhas no fluxo, além de fornecer uma base sólida para a implementação e o teste do sistema. O uso combinado do sensor ultrassônico, LEDs indicativos e comunicação MQTT demonstra como a integração eficiente de _hardware_ e _software_ pode atender aos requisitos funcionais do projeto de forma robusta e confiável.
+
+#### 3.4.4.2. Procedimento de verificar estado da prensa
+
+O diagrama UML apresentado ilustra o fluxo de interações necessárias para registrar o estado da prensa enquanto está em operação. Nesse cenário, o sistema coleta dados da redução de distância medida pelo sensor ultrassônico em resposta ao movimento da máquina, processa essas informações no ESP32 e sinaliza o estado por meio de LEDs. Em seguida, o valor calculado é enviado via protocolo MQTT para o servidor Ubidots, onde é registrado e exibido no dashboard remoto. Esse fluxo automatizado assegura a coleta precisa de dados e a comunicação eficiente entre o hardware e a interface de monitoramento, essencial para acompanhar o funcionamento da prensa em tempo real.
+
+<div align="center">
+<sub>Diagrama UML - caso de teste 02 da prensa</sub>
+<img src="../assets/casos_de_teste_uml/CT02_prensa.jpg">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+**Passos do Processo**
+
+1. O usuário movimenta a máquina, acionando o funcionamento da prensa.  
+2. A distância entre a prensa e o sensor ultrassônico é reduzida devido ao movimento da máquina.  
+3. O sensor ultrassônico detecta a redução da distância e envia a medição para o ESP32.  
+4. O ESP32 computa o valor da distância reduzida e determina o estado atual da prensa.  
+5. O ESP32 acende o LED verde para indicar o estado operacional normal da prensa.  
+6. O valor medido é publicado pelo ESP32 em uma variável no broker MQTT, utilizando a função de envio.  
+7. O broker MQTT encaminha o valor para o servidor Ubidots.  
+8. O servidor Ubidots estabelece a conexão com a rede Wi-Fi, registra o valor recebido e o aloca em seu sistema.  
+9. O dashboard do cliente Ubidots atualiza o indicador de estado, exibindo "ligado".  
+10. O servidor confirma o recebimento do valor enviado via MQTT.
+
+O diagrama ilustra a sinergia entre os componentes do sistema para monitorar o funcionamento da prensa em tempo real. A integração de sensores, LEDs e comunicação MQTT proporciona uma solução robusta e eficiente, garantindo que os dados coletados sejam processados e disponibilizados no dashboard remoto de maneira confiável. Essa abordagem não só melhora a visibilidade do estado da máquina, mas também contribui para a manutenção preditiva e o acompanhamento contínuo do desempenho.
+
+#### 3.4.4.3. Procedimento de verificar o tempo total em que a prensa permaneceu ligada
+
+O diagrama a seugir descreve o processo de monitoramento do tempo de uso do óleo em uma máquina com base na interação entre o sensor de distância, o ESP32, um display LCD e o servidor Ubidots. O sistema utiliza o sensor ultrassônico para registrar o funcionamento da prensa e iniciar um cronômetro. Os dados do tempo acumulado são exibidos no display e enviados para o servidor via MQTT, onde são atualizados no dashboard. Quando a máquina para de operar, o sistema interrompe o cronômetro e mantém o tempo registrado.
+
+<div align="center">
+<sub>Diagrama UML - caso de teste 03 da prensa</sub>
+<img src="../assets/casos_de_teste_uml/CT03_prensa.jpg">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+**Passos do Processo**
+
+1. O usuário movimenta a máquina, acionando o funcionamento da prensa.  
+2. A distância entre a prensa e o sensor ultrassônico é reduzida devido ao movimento da máquina.  
+3. O sensor detecta a distância reduzida e envia o valor para o ESP32.  
+4. O ESP32 computa a distância reduzida e determina que a máquina está operando.  
+5. O ESP32 inicia o cronômetro e solicita a exibição do tempo de uso do óleo no display LCD.  
+6. O tempo de uso acumulado é exibido no display LCD de forma contínua.  
+7. O ESP32 publica o valor do tempo acumulado em uma variável no broker MQTT.  
+8. O broker MQTT encaminha os dados para o servidor Ubidots.  
+9. O servidor Ubidots estabelece a conexão com a rede Wi-Fi, aloca o valor recebido e o registra em seu sistema.  
+10. O dashboard do cliente Ubidots atualiza o contador do tempo de uso do óleo.  
+11. Quando o usuário para de movimentar a máquina, o sensor ultrassônico deixa de detectar a redução de distância.  
+12. O ESP32 interrompe o cronômetro e mantém o último valor do tempo exibido no display LCD.  
+13. O ESP32 publica o valor final do tempo na variável do broker MQTT.  
+14. O broker MQTT encaminha o valor final para o servidor Ubidots.  
+15. O servidor confirma o recebimento do valor e registra o estado final no dashboard.
+
+Este diagrama demonstra o fluxo de trabalho de um sistema que monitora o tempo de uso do óleo em máquinas industriais, integrando hardware e software para fornecer dados precisos e em tempo real. A combinação do sensor de distância, do display LCD e da comunicação via MQTT permite uma coleta eficiente de informações e sua visualização no dashboard. A capacidade de registrar o tempo acumulado mesmo após a parada da máquina garante a integridade dos dados, oferecendo suporte valioso para a manutenção preditiva e a gestão de recursos.
+
+#### 3.4.4.4. Procedimento de verificar notificação da troca de óleo
+
+O diagrama UML descreve o processo de monitoramento do tempo de uso de uma máquina industrial utilizando um sensor ultrassônico, um microcontrolador ESP32, e integração com o servidor Ubidots via protocolo MQTT. Ele detalha as interações entre os componentes do sistema, desde a detecção do tempo de operação até a notificação no dashboard do cliente sobre a necessidade de manutenção.
+
+<div align="center">
+<sub>Diagrama UML - caso de teste 04 da prensa</sub>
+<img src="../assets/casos_de_teste_uml/CT04_prensa.jpg">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+**Passos do Processo**
+
+1. O usuário utiliza a máquina, acumulando um tempo de uso superior a 900 horas.  
+2. O sensor HC-SR04 detecta e computa o movimento da máquina continuamente pelas 900 horas acumuladas.  
+3. O ESP32 acende um LED amarelo para sinalizar que o limite de uso foi atingido.  
+4. O ESP32 envia o valor do tempo acumulado para uma variável do Ubidots via protocolo MQTT.  
+5. O broker MQTT recebe o valor e o encaminha para o servidor Ubidots.  
+6. O servidor Ubidots estabelece conexão via WiFi, aloca o valor recebido e o registra no sistema.  
+7. O servidor Ubidots notifica o cliente sobre a necessidade de manutenção, atualizando o dashboard.  
+8. O broker MQTT confirma o recebimento dos dados ao ESP32.
+
+O diagrama apresenta um sistema automatizado eficiente que monitora o tempo de uso da máquina, sinaliza a necessidade de manutenção localmente com um LED e envia os dados para a nuvem. A integração entre os dispositivos IoT e o servidor Ubidots garante a rastreabilidade do tempo de operação e uma interface amigável para o cliente no dashboard.
+
+#### 3.4.4.5. Procedimento de ativar o botão de troca de óleo
+
+O diagrama detalha o processo de reinicialização do monitoramento do tempo de uso de uma máquina industrial após a troca do óleo. Ele descreve as interações entre os componentes, desde o acionamento manual pelo usuário até a atualização no servidor Ubidots, indicando que a manutenção foi realizada.
+
+<div align="center">
+<sub>Diagrama UML - caso de teste 05 da prensa</sub>
+<img src="../assets/casos_de_teste_uml/CT05_prensa.jpg">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+**Passos do Processo**
+
+1. O usuário pressiona o botão após realizar a troca do óleo.  
+2. O botão envia um sinal elétrico para o ESP32.  
+3. O ESP32 interpreta o sinal e apaga o LED amarelo, indicando que o limite de uso foi redefinido.  
+4. O ESP32 interrompe o contador de tempo e reinicia o processo de monitoramento.  
+5. O ESP32 publica o novo valor da variável no broker MQTT.  
+6. O broker MQTT encaminha o valor para o servidor Ubidots.  
+7. O servidor Ubidots estabelece conexão com a rede WiFi, aloca o valor recebido e registra a alteração no sistema.  
+8. O servidor Ubidots remove a notificação de necessidade de troca de óleo no dashboard do cliente.  
+9. O broker MQTT confirma o recebimento do novo estado ao ESP32.
+
+Este diagrama demonstra a funcionalidade de redefinição do sistema após a manutenção, garantindo que o monitoramento seja retomado com novos parâmetros e que as notificações no dashboard reflitam o estado atualizado da máquina.
+
+#### 3.4.4.6. Procedimento de ligar o dispositivo IoT do compressor
+
+Este diagrama descreve o processo de monitoramento das condições de operação de um compressor utilizando sensores conectados a um ESP32. Ele detalha as interações desde a inicialização do sistema até a atualização do estado no dashboard do cliente Ubidots.
+
+<div align="center">
+<sub>Diagrama UML - caso de teste 01 do compressor</sub>
+<img src="../assets/casos_de_teste_uml/CT01_compressor.jpg">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+**Passos do Processo**
+
+1. O usuário conecta a fonte de energia ao sistema.  
+2. O ESP32 define os endereços para conexão com o sensor acelerômetro MMA8452.  
+3. O ESP32 inicializa os pinos de comunicação I2C (SCL e SDA) para leitura dos sensores.  
+4. O ESP32 solicita a leitura da aceleração do compressor ao sensor MMA8452.  
+5. O ESP32 solicita a leitura da temperatura do compressor ao sensor BME280.  
+6. O ESP32 computa os dados de vibração (aceleração) e temperatura do compressor.  
+7. O ESP32 acende o LED verde ou vermelho dependendo do estado do compressor:  
+   - Verde: compressor está dentro dos parâmetros normais de operação.  
+   - Vermelho: compressor fora dos parâmetros ideais (superaquecimento ou vibração excessiva).  
+8. O ESP32 publica o estado do compressor (temperatura e vibração) no broker MQTT.  
+9. O broker MQTT encaminha os dados ao servidor Ubidots.  
+10. O servidor Ubidots estabelece conexão via WiFi, aloca os dados recebidos e registra o estado do compressor no sistema.  
+11. O cliente Ubidots atualiza o dashboard, exibindo o estado atualizado do compressor.  
+12. O broker MQTT confirma o recebimento do valor ao ESP32.
+
+Este diagrama ilustra o fluxo de informações no monitoramento do compressor, destacando o papel do ESP32 na leitura dos sensores e comunicação com o broker MQTT e o servidor Ubidots. Essa integração permite um acompanhamento em tempo real das condições de operação do equipamento.
+
+#### 3.4.4.7. Procedimento de verificar a leitura da vibração pelo dispositivo IoT
+
+O diagrama descreve um fluxo simplificado que detalha a interação entre o compressor, o sensor de aceleração MMA8452 e o ESP32. Ele ilustra a captura e o processamento de dados de vibração em um cenário de teste básico.
+
+<div align="center">
+<sub>Diagrama UML - caso de teste 02 do compressor</sub>
+<img src="../assets/casos_de_teste_uml/CT02_compressor.jpg">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+**Passos do Processo**
+
+1. O usuário liga o compressor manualmente.
+2. O compressor gera vibração enquanto está ativo.
+3. O sensor MMA8452 mede os valores de aceleração nos eixos X, Y e Z.
+4. O ESP32 processa os dados lidos do sensor e exibe os valores de aceleração no monitor serial.
+
+Este diagrama é ideal para validar o funcionamento do sensor de aceleração e do ESP32 em um ambiente controlado. Ele fornece uma base sólida para depuração e ajustes antes da integração com outros componentes do sistema.
+
+#### 3.4.4.8. Procedimento de verificar o tempo total em que o compressor permaneceu ligado
+
+O diagrama que segue detalha o ciclo operacional de um sistema IoT aplicado ao monitoramento de um compressor. Ele ilustra como o tempo de uso do óleo é monitorado e exibido em um display LCD, além de como os dados são transmitidos via MQTT para o servidor Ubidots. O fluxo de trabalho abrange desde a inicialização do compressor até a interrupção do monitoramento ao desligá-lo.
+
+**Passos do Processo**
+
+<div align="center">
+<sub>Diagrama UML - caso de teste 03 do compressor</sub>
+<img src="../assets/casos_de_teste_uml/CT03_compressor.jpg">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+1. O usuário liga o compressor.
+2. O compressor começa a vibrar e aquecer quando ativado.
+3. O sensor MMA8452 computa a vibração (aceleração).
+4. O sensor BME280 computa a temperatura.
+5. O ESP32 inicia um cronômetro e requisita a exibição do tempo de uso do óleo no display LCD.
+6. O ESP32 exibe o tempo de uso do óleo no display LCD.
+7. O ESP32 publica o valor do tempo de uso do óleo via MQTT.
+8. O broker MQTT recebe o valor enviado pelo ESP32.
+9. O servidor Ubidots estabelece conexão via WiFi e aloca o valor recebido no sistema.
+10. O cliente Ubidots atualiza o dashboard com o tempo de uso do óleo exibido.
+11. O usuário desliga o compressor.
+12. O compressor para de vibrar e aquecer.
+13. O ESP32 interrompe o cronômetro e mantém o tempo total exibido no display LCD.
+14. O ESP32 envia novamente o valor final acumulado via MQTT.
+15. O broker MQTT confirma o recebimento dos dados.
+16. O servidor Ubidots registra o valor final e para o contador no dashboard do cliente.
+
+Esse diagrama demonstra como um sistema IoT pode gerenciar e monitorar variáveis operacionais críticas de um compressor, integrando sensores, um microcontrolador e a nuvem para oferecer uma solução automatizada e acessível. Este processo assegura que os dados sejam registrados e exibidos para facilitar decisões baseadas em métricas confiáveis.
+
+#### 3.4.4.9. Procedimento de verificar a leitura da temperatura pelo dispositivo IoT
+
+Este diagrama descreve o processo de monitoramento da temperatura de um compressor usando um sensor BME280 e um ESP32. Ele ilustra as interações desde a inicialização do sistema até a exibição da temperatura no display LCD e sua atualização em um dashboard conectado ao servidor Ubidots.
+
+<div align="center">
+<sub>Diagrama UML - caso de teste 04 do compressor</sub>
+<img src="../assets/casos_de_teste_uml/CT04_compressor.jpg">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+**Passos do Processo**
+
+1. O usuário liga o compressor, iniciando o processo.  
+2. O compressor aquece enquanto está em operação.  
+3. O sensor BME280 calcula a temperatura atual do compressor.  
+4. O ESP32 solicita a exibição contínua da temperatura ao display LCD:  
+   - Limpa o display.  
+   - Posiciona o cursor e exibe a mensagem "Temp compressor".  
+   - Apresenta a temperatura medida seguida de "°C".  
+5. O ESP32 publica o valor da temperatura em uma variável usando o protocolo MQTT.  
+6. O broker MQTT encaminha os dados para o servidor Ubidots.  
+7. O servidor Ubidots estabelece conexão via WiFi e aloca o valor recebido na variável associada ao dispositivo.  
+8. O cliente Ubidots atualiza o dashboard com a temperatura atualizada do compressor.  
+9. O broker MQTT confirma o recebimento do valor ao ESP32.
+
+Este diagrama destaca como o ESP32 gerencia a coleta e exibição de dados, conectando diferentes dispositivos e plataformas para fornecer monitoramento em tempo real e centralizado da temperatura do compressor.
+
+#### 3.4.4.10. Procedimento de verificar a notificação de superaquecimento do compressor
+
+Este diagrama descreve o processo de monitoramento e alerta de superaquecimento de um compressor. Ele demonstra as interações entre os componentes, como o sensor BME280, ESP32, LED, buzzer e o servidor Ubidots, para monitorar a temperatura, emitir alertas locais e atualizar dados em um dashboard remoto.
+
+<div align="center">
+<sub>Diagrama UML - caso de teste 05 do compressor</sub>
+<img src="../assets/casos_de_teste_uml/CT05_compressor.jpg">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+**Passos do Processo**
+
+1. O usuário liga o compressor.  
+2. O compressor aquece durante a operação.  
+3. O sensor BME280 calcula a temperatura do compressor.  
+4. O ESP32 verifica se a temperatura excede o limite configurado:  
+   - Caso a temperatura esteja acima do limite, o ESP32 acende o LED vermelho para indicar superaquecimento.  
+   - Caso contrário, o LED vermelho permanece apagado.  
+5. O ESP32 envia um pulso elétrico para o buzzer, emitindo um som de alerta em caso de superaquecimento.  
+6. O ESP32 publica a temperatura registrada em uma variável usando o protocolo MQTT.  
+7. O broker MQTT transmite os dados para o servidor Ubidots.  
+8. O servidor Ubidots estabelece conexão via WiFi e armazena o valor recebido na variável associada ao dispositivo.  
+9. O cliente Ubidots atualiza o dashboard, exibindo a temperatura atualizada do compressor.  
+10. O broker MQTT confirma o recebimento do valor ao ESP32.
+
+Este diagrama ressalta a funcionalidade de alerta local combinada com o monitoramento remoto. Ele integra sensores e sistemas de comunicação para garantir uma resposta rápida em caso de falhas operacionais, como superaquecimento do compressor.
+
+Concluindo, essa seção demonstrou, por meio de diagramas UML e procedimentos detalhados, uma visão clara do funcionamento do protótipo físico, evidenciando a integração entre sensores, comunicação com o servidor e exibição de dados no _dashboard_. Esses modelos não apenas asseguram a validação funcional do sistema, mas também facilitam ajustes durante o desenvolvimento, garantindo que o projeto atenda aos requisitos propostos com eficiência e confiabilidade.
 
 ### 3.4.5. Protótipo Final do Projeto (sprint 5)	
 
 _Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
 Também inclua figuras da versão final do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
+
+### 3.4.6. Testes de Usabilidade 
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os testes de usabilidade foram realizados no INTELI, localizado em São Paulo, SP, no dia 2 de dezembro de 2024. O objetivo principal foi validar a funcionalidade da aplicação IoT para monitoramento de vibração, contemplando dois cenários de uso: o monitoramento de vibração em um compressor e em uma prensa. O público presente incluiu orientadores, professores e alunos das turmas 11 e 12, que participaram ativamente do processo, oferecendo observações e feedback durante o experimento.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;Inicialmente, um problema técnico foi detectado na solução destinada à prensa pouco antes do início dos testes, impossibilitando seu uso naquele momento. Diante disso, optou-se por testar a solução projetada para o compressor, utilizando o motor de um carro como alternativa prática para simular condições reais de operação. Essa abordagem permitiu que o experimento prosseguisse dentro do cronograma e sem prejuízo para a análise da funcionalidade da aplicação.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os resultados obtidos foram satisfatórios. Durante o teste, os dados de vibração foram coletados e transmitidos corretamente, permitindo uma visualização precisa na plataforma utilizada. Os participantes observaram que o sistema respondeu bem às condições simuladas, e os resultados obtidos indicaram que a solução é viável e confiável.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;Após a conclusão do teste, o dispositivo da prensa foi reparado e agora está em pleno funcionamento, o que possibilita novos testes para validar o sistema nesse contexto específico. Essa etapa futura será muito importante para confirmar a robustez da solução em diferentes cenários.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, o teste foi um marco importante no desenvolvimento da aplicação, destacando sua capacidade de adaptação a diferentes contextos industriais e reforçando a confiabilidade da solução. A escolha de utilizar o motor de um carro como alternativa se mostrou acertada, demonstrando a flexibilidade do projeto e garantindo a continuidade do processo de validação. A partir dos próximos testes, espera-se consolidar a aplicação como uma ferramenta eficiente para monitoramento industrial, permitindo futuras expansões e melhorias baseadas nas demandas identificadas durante sua implementação prática.  
 
 # <a name="c4"></a>4. Conclusões e Recomendações
 
