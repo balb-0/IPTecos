@@ -318,65 +318,79 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 &nbsp;&nbsp;&nbsp;&nbsp;Por fim, a análise completa dos possíveis riscos que podem influenciar o desenvolvimento da solução IoT é facilitada pela Matriz de Riscos. Ao identificar os riscos com base em seu impacto e probabilidade de ocorrência, é possível estabelecer uma ordem de prioridades para as ameaças. Além disso, a Matriz de Riscos também permite identificar e explorar oportunidades que podem potencialmente beneficiar o projeto. Assim, além de prever ameaças, a matriz também serve como um guia para aproveitar ao máximo as condições favoráveis, contribuindo para o alcance dos objetivos e o sucesso do projeto.
 
 
-### 3.1.6. Política de Privacidade de acordo com a LGPD
+### 3.1.6. Política de Privacidade de acordo com a LGPD  
 
-&nbsp;&nbsp;&nbsp;&nbsp;A Política de Privacidade é um documento importante no contexto de colaboração entre o IPTecos — o Grupo 03 do 4º módulo de 2024 da Turma 12 de alunos do Inteli — e o Instituto de Pesquisas Tecnológicas (IPT) dada a necessidade de coleta e análise de dados. Esse documento serve para assegurar aos usuários, colaboradores e parceiros, enquanto titulares dos dados, que seus dados pessoais estão sendo tratados com respeito e de acordo com as Lei Geral de Proteção de Dados (LGPD).
+&nbsp;&nbsp;&nbsp;&nbsp;A Política de Privacidade é um documento essencial no contexto de colaboração entre o IPTecos — o Grupo 03 do 4º módulo de 2024 da Turma 12 de alunos do Inteli — e o Instituto de Pesquisas Tecnológicas (IPT), dada a necessidade de coleta e análise de dados. Esse documento assegura aos usuários, colaboradores e parceiros, enquanto titulares dos dados, que seus dados pessoais estão sendo tratados com respeito e de acordo com a Lei Geral de Proteção de Dados (LGPD).  
 
-#### 3.1.6.1 Informações gerais sobre a empresa / organização
+#### 3.1.6.1 Informações gerais sobre a empresa / organização  
 
-&nbsp;&nbsp;&nbsp;&nbsp;O Instituto de Tecnologia e Liderança (Inteli), pessoa jurídica de direito privado, está localizada na Av. Prof. Almeida Prado, 520 - Butantã, São Paulo - SP, 05508-070, e inscrita no CNPJ/MF sob o nº 28.226.170/0001-08. O INTELI, em parceria com o IPT, valoriza a privacidade e segurança dos dados no projeto desenvolvido pelo time IPTecos, garantindo que o tratamento de dados pessoais seja realizado com respeito e em conformidade com a LGPD. Esse compromisso com a segurança dos dados é um dos princípios que guiam nossas práticas de coleta, armazenamento e processamento no projeto. A equipe IPTecos valoriza a privacidade e a segurança dos dados de todos os parceiros, colaboradores e usuários relacionados ao projeto desenvolvido.
+&nbsp;&nbsp;&nbsp;&nbsp;O Instituto de Tecnologia e Liderança (Inteli), pessoa jurídica de direito privado, está localizado na Av. Prof. Almeida Prado, 520 - Butantã, São Paulo - SP, 05508-070, e inscrito no CNPJ/MF sob o nº 28.226.170/0001-08.  
+&nbsp;&nbsp;&nbsp;&nbsp;Em parceria com o Instituto de Pesquisas Tecnológicas (IPT), o Inteli reforça seu compromisso com a proteção de dados pessoais. A colaboração com o time IPTecos no projeto de monitoramento e análise utiliza a plataforma Ubidots para coletar e tratar dados de forma responsável, garantindo total conformidade com a legislação vigente.  
 
-#### 3.1.6.2 Informações sobre o tratamento de dados
+#### 3.1.6.2 Informações sobre o tratamento de dados  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Os dados pessoais coletados serão tratados com o objetivo de gerenciar o relacionamento com o usuário, melhorar a experiência na plataforma e garantir a segurança dessa aplicação. Além disso, os dados coletados via sensores conforme descrito no RF1 (Requisitos funcionais os quais estão descritos na seção 3.3.1).
+&nbsp;&nbsp;&nbsp;&nbsp;O tratamento de dados coletados pela Ubidots tem como principal objetivo proporcionar funcionalidades avançadas no monitoramento e análise, garantindo a segurança da plataforma e a personalização de serviços. Esses dados são tratados de acordo com os seguintes princípios:  
+- **Finalidade**: O tratamento dos dados tem propósitos claros e legítimos, como melhoria da experiência do usuário, monitoramento de dispositivos conectados e otimização de processos.  
+- **Adequação**: Os dados tratados estão alinhados às necessidades do projeto.  
+- **Segurança**: Todas as medidas de proteção de dados são aplicadas para mitigar riscos de vazamentos ou acessos indevidos.  
 
-#### 3.1.6.3 Quais são os dados coletados
+#### 3.1.6.3 Quais são os dados coletados  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Foram coletados dados como nome, *e-mail*, cargo no IPT, além de dados não fornecidos diretamente pelo usuário, como IP e localização. Além disso, dados de sensores, incluindo temperatura, pressão e vibração, também foram coletados.
+&nbsp;&nbsp;&nbsp;&nbsp;Os dados coletados incluem informações fornecidas diretamente pelos usuários, como nome e e-mail, e informações técnicas geradas durante a interação com a plataforma, como endereço IP, localização aproximada, tipo de dispositivo e logs de sistema.  
+&nbsp;&nbsp;&nbsp;&nbsp;Além disso, a plataforma Ubidots registra dados provenientes de dispositivos IoT, como temperatura, pressão e vibração, para análise em tempo real e aplicação em estudos avançados de engenharia.  
 
-#### 3.1.6.4 Onde os dados são coletados 
+#### 3.1.6.4 Onde os dados são coletados  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Os dados são coletados através da plataforma *web* desenvolvida, bem como diretamente dos sensores conectados ao sistema produzido.
+&nbsp;&nbsp;&nbsp;&nbsp;Os dados são coletados por meio da integração com a plataforma Ubidots. Esta plataforma atua como um ponto central de coleta, unificando dados provenientes de dispositivos IoT conectados e informações inseridas diretamente pelos usuários.  
 
-#### 3.1.6.5 Para quais finalidades os dados serão utilizadas
+#### 3.1.6.5 Para quais finalidades os dados serão utilizados  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Os dados são utilizados para proteção da plataforma *web*, identificação do usuário, monitoramento e análise de condições ambientais através dos sensores.
+&nbsp;&nbsp;&nbsp;&nbsp;Os dados coletados têm múltiplas finalidades, incluindo:  
+1. **Monitoramento e análise**: Auxiliar no acompanhamento em tempo real das condições ambientais ou operacionais registradas pelos dispositivos IoT.  
+2. **Melhoria da experiência do usuário**: Personalizar a interação com a plataforma e apresentar insights mais relevantes.  
+3. **Segurança e auditoria**: Proteger a integridade dos dados e garantir o cumprimento das obrigações legais.  
 
-#### 3.1.6.6 Onde os dados ficam armazenados 
+#### 3.1.6.6 Onde os dados ficam armazenados  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Os dados ficam armazenados na nuvem e em servidores locais, para processamento imediato dos dados coletados pelos sensores.
+&nbsp;&nbsp;&nbsp;&nbsp;Os dados são armazenados nos servidores na nuvem da Ubidots, localizados em provedores de alta confiabilidade, como IBM Cloud. Estes servidores seguem rigorosos padrões internacionais de segurança, com auditorias regulares para proteger as informações contra ataques cibernéticos e acessos não autorizados.  
 
-#### 3.1.6.7 Qual o período de armazenamento dos dados (retenção)
+#### 3.1.6.7 Qual o período de armazenamento dos dados (retenção)  
 
-&nbsp;&nbsp;&nbsp;&nbsp;O período de armazenamento dos dados é de 3 meses, podendo variar conforme a necessidade e sempre com avisos prévios.
+&nbsp;&nbsp;&nbsp;&nbsp;O período padrão de retenção dos dados é de três meses, a menos que haja uma necessidade específica do projeto ou exigências regulatórias. Caso o período seja alterado, os titulares dos dados serão notificados com antecedência.  
 
-#### 3.1.6.8 Uso de *cookies* e/ou tecnologias semelhantes
+#### 3.1.6.8 Uso de *cookies* e/ou tecnologias semelhantes  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Não são utilizados *cookies* ou tecnologias semelhantes na plataforma *web* desenvolvida.
+&nbsp;&nbsp;&nbsp;&nbsp;A Ubidots utiliza *cookies* para gerenciar sessões, armazenar preferências e otimizar o desempenho da plataforma. Os *cookies* são necessários para o funcionamento eficiente da interface e podem ser gerenciados ou desativados pelos usuários através das configurações de seus navegadores.  
 
-#### 3.1.6.9 Com quem esses dados são compartilhados (parceiros, fornecedores, subcontratados)
+#### 3.1.6.9 Com quem esses dados são compartilhados (parceiros, fornecedores, subcontratados)  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Os dados são compartilhados com o IPT, possivelmente com a empresa provedora do servidor *cloud*, e com dispositivos conectados à rede IoT, seguindo as diretrizes de segurança e privacidade.
+&nbsp;&nbsp;&nbsp;&nbsp;Os dados são compartilhados com o IPT, além de parceiros essenciais, como a própria Ubidots e provedores de serviços de nuvem. Todos os parceiros seguem os padrões de privacidade e segurança estipulados pela LGPD.  
 
-#### 3.1.6.10 Informações sobre medidas de segurança adotadas pela empresa
+#### 3.1.6.10 Informações sobre medidas de segurança adotadas pela empresa  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Serão adotadas medidas técnicas e organizacionais adequadas para proteger os dados pessoais, conforme previsto na LGPD, incluindo criptografia e protocolos de segurança para a transmissão de dados entre sensores e nossa plataforma.
+&nbsp;&nbsp;&nbsp;&nbsp;São implementadas medidas avançadas para proteger os dados, incluindo:  
+- Criptografia de ponta a ponta na transmissão de informações.  
+- Controle rigoroso de acesso aos dados.  
+- Monitoramento contínuo de vulnerabilidades e incidentes de segurança.  
 
-#### 3.1.6.11 Orientações sobre como a empresa/organização atende aos direitos dos usuários
+#### 3.1.6.11 Orientações sobre como a empresa/organização atende aos direitos dos usuários  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Os usuários podem exercer seus direitos entrando em contato conosco através do e-mail parcerias@inteli.edu.br. O time IPTecos garante a transparência e o acesso aos dados pessoais, bem como a correção e eliminação dos mesmos quando solicitado.
+&nbsp;&nbsp;&nbsp;&nbsp;Os usuários podem exercer seus direitos, como acesso, retificação e exclusão de dados, entrando em contato pelo e-mail [parcerias@inteli.edu.br](mailto:parcerias@inteli.edu.br). O time IPTecos assegura que todas as solicitações serão processadas dentro do prazo estipulado pela legislação.  
 
-#### 3.1.6.12 Informações sobre como o titular de dados pode solicitar e exercer os seus direitos
+#### 3.1.6.12 Informações sobre como o titular de dados pode solicitar e exercer os seus direitos  
 
-&nbsp;&nbsp;&nbsp;&nbsp;O titular dos dados pode solicitar acesso, correção, eliminação, entre os outros direitos previtos pela LGPD, entrando em contato através do e-mail parcerias@inteli.edu.br. É garantido pelo time IPTecos a resposta de todas as solicitações em um prazo razoável e conforme a legislação aplicável.
+&nbsp;&nbsp;&nbsp;&nbsp;Os titulares de dados podem exercer seus direitos previstos na LGPD, como:  
+1. Solicitar a exclusão de dados pessoais.  
+2. Corrigir informações incorretas ou desatualizadas.  
+3. Obter uma cópia de todos os dados tratados.  
 
-#### 3.1.6.13 Informações de contato do Data Protection Officer (DPO) ou encarregado de proteção de dados da organização
+&nbsp;&nbsp;&nbsp;&nbsp;Para isso, basta entrar em contato pelo e-mail [parcerias@inteli.edu.br](mailto:parcerias@inteli.edu.br).  
 
-&nbsp;&nbsp;&nbsp;&nbsp;O IPTecos está comprometido com a transparência e a proteção dos dados pessoais de seus usuários, clientes, parceiros e fornecedores. Todos os processos de tratamento de dados pessoais são realizados em conformidade com a Lei Geral de Proteção de Dados (LGPD), sendo supervisionados pelo Encarregado de Proteção de Dados (Data Protection Officer - DPO) do INTELI. O DPO é responsável por assegurar o cumprimento das normas de proteção de dados e atua como ponto de contato entre o IPTecos, os titulares dos dados e a Autoridade Nacional de Proteção de Dados (ANPD).
+#### 3.1.6.13 Informações de contato do Data Protection Officer (DPO) ou encarregado de proteção de dados da organização  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Para qualquer questão relacionada à proteção de dados, o titular pode entrar em contato com o DPO por meio do e-mail parcerias@inteli.edu.br, especificando o motivo da solicitação e fornecendo informações que permitam a identificação dos dados nos sistemas. As respostas serão encaminhadas em até 15 dias úteis.
+&nbsp;&nbsp;&nbsp;&nbsp;O Encarregado de Proteção de Dados (DPO) é responsável por supervisionar todas as práticas relacionadas ao tratamento de dados pessoais no projeto. O contato com o DPO pode ser realizado pelo e-mail [dpo@inteli.edu.br](mailto:dpo@inteli.edu.br), especificando o motivo da solicitação e fornecendo informações necessárias para identificação no sistema.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Por fim, reforçamos nosso compromisso com a privacidade e segurança dos dados pessoais coletados. O time IPTecos permanece à disposição para esclarecer dúvidas e atender às solicitações dos titulares de dados, visando garantir a conformidade com a LGPD e a proteção dos direitos dos usuários.
+&nbsp;&nbsp;&nbsp;&nbsp;O time IPTecos reforça seu compromisso com a transparência e a segurança, garantindo que todas as práticas estão alinhadas à LGPD e respeitando os direitos dos titulares.  
 
 ### 3.1.7. Bill of Material (BOM)
 
