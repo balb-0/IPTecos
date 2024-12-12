@@ -664,29 +664,25 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 &nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, são apresentados os principais aspectos técnicos do desenvolvimento da solução proposta, abrangendo desde os requisitos funcionais e não funcionais até a definição das arquiteturas em diferentes níveis de detalhamento.
 
 
-### 3.3.1. Requisitos Funcionais
+### 3.3.1. Requisitos Funcionais  
+&nbsp;&nbsp;&nbsp;&nbsp;Os requisitos funcionais definidos para o sistema de monitoramento de equipamentos atendem diretamente às necessidades do parceiro (IPT) e garantem a segurança e eficiência operacionais. Cada requisito foi elaborado considerando não apenas a funcionalidade básica, como monitoramento em tempo real e geração de alertas, mas também protocolos de segurança que detalham ações específicas em situações críticas e controle rigoroso de acesso. Assim, os requisitos funcionais são detalhados na tabela abaixo.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Os requisitos funcionais definidos para o sistema de monitoramento de equipamentos atendem diretamente às necessidades do parceiro (IPT) e garantem a segurança e eficiência operacionais. Cada requisito foi elaborado considerando não apenas a funcionalidade básica, como monitoramento em tempo real e geração de alertas, mas também protocolos de segurança que detalham ações específicas em situações críticas e controle rigoroso de acesso, assim os requisitos funcionais são detalhados na tabela abaixo.
+<div align="center">  
+<sub>Tabela X - Requisitos Funcionais</sub> <br>  
 
-<div align="center">
-<sub>Tabela X - Requisitos Funcionais </sub><br>
+| **RF#** | **Descrição** | **Regra de Negócio** | **Ações Previstas** |  
+|----------|---------------|----------------------|--------------------|  
+| RF01 | O sistema deve monitorar e exibir a temperatura dos equipamentos em tempo real. | O dispositivo deve realizar leituras contínuas da temperatura usando o sensor DS18B20, com uma frequência de 1 segundo enquanto o equipamento estiver ligado. | Exibir temperatura em tempo real no dashboard, atualizando a cada segundo. O operador deve ser notificado caso o dispositivo perca a leitura de temperatura. |  
+| RF02 | O sistema deve gerar alertas visuais e sonoros quando a temperatura ultrapassar o limite de 70°C. | Quando a temperatura ultrapassar 70°C, o dispositivo deve acionar um alerta sonoro e/ou visual que permanecerá ativo até que a temperatura retorne a níveis seguros. | Exibir aviso visual e ativar alarme sonoro ao atingir o limite. Enviar notificação para o operador e, se a temperatura permanecer crítica por 10 minutos, iniciar protocolo de desligamento automático (opção de cancelamento disponível ao operador). |  
+| RF03 | O sistema deve registrar e armazenar os dados de operação, como temperatura e número de ciclos. | A cada 10 segundos, o dispositivo deve registrar a temperatura e o número de ciclos. Os dados devem ser armazenados localmente e enviados ao servidor quando a rede estiver disponível. | Caso haja falha de rede, os dados serão mantidos localmente e enviados posteriormente. Logs de leitura devem ser armazenados com data e hora para auditoria. |  
+| RF04 | O dashboard deve apresentar os dados de operação de forma gráfica, incluindo curvas de temperatura e alertas críticos. | O dashboard deve oferecer gráficos que permitam ao operador acompanhar o histórico e o status atual dos equipamentos, com destaque para eventos de alerta e status de segurança. | O histórico de temperatura e alertas deve ser visualizado graficamente no dashboard. Alterações de estado, como ativação de alertas, são registradas e exibidas com destaque. |  
+| RF05 | O sistema deve permitir que técnicos autorizados configurem o limite de temperatura de operação. | Técnicos com permissões adequadas devem poder ajustar o limite padrão de 70°C, conforme as especificações de segurança. Esse ajuste deve ser registrado para garantir rastreabilidade. | Apenas técnicos e supervisores podem modificar limites de temperatura. Alterações são registradas no sistema com data, hora e usuário responsável. 
 
-| **RF#** | **Descrição** | **Regra de Negócio** | **Ações Previstas** |
-|----------|--------------|----------------------|----------------------|
-| **RF01** | O sistema deve monitorar e exibir a temperatura dos equipamentos em tempo real. | O dispositivo deve realizar leituras contínuas da temperatura usando o sensor DS18B20, com uma frequência de 1 segundo enquanto o equipamento estiver ligado. | Exibir temperatura em tempo real no dashboard, atualizando a cada segundo. O operador deve ser notificado caso o dispositivo perca a leitura de temperatura. |
-| **RF02** | O sistema deve gerar alertas visuais e sonoros quando a temperatura ultrapassar o limite de 70°C. | Quando a temperatura ultrapassar 70°C, o dispositivo deve acionar um alerta sonoro e/ou visual que permanecerá ativo até que a temperatura retorne a níveis seguros. | Exibir aviso visual e ativar alarme sonoro ao atingir o limite. Enviar notificação para o operador e, se a temperatura permanecer crítica por 10 minutos, iniciar protocolo de desligamento automático (opção de cancelamento disponível ao operador). |
-| **RF03** | O sistema deve registrar e armazenar os dados de operação, como temperatura e número de ciclos, para geração de relatórios. | A cada 10 segundos, o dispositivo deve registrar a temperatura e o número de ciclos. Os dados devem ser armazenados localmente e enviados ao servidor quando a rede estiver disponível. | Caso haja falha de rede, os dados serão mantidos localmente e enviados posteriormente. Logs de leitura devem ser armazenados com data e hora para auditoria. |
-| **RF04** | O dashboard deve apresentar os dados de operação de forma gráfica, incluindo curvas de temperatura e alertas críticos. | O dashboard deve oferecer gráficos que permitam ao operador acompanhar o histórico e o status atual dos equipamentos, com destaque para eventos de alerta e status de segurança. | O histórico de temperatura e alertas deve ser visualizado graficamente no dashboard. Alterações de estado, como ativação de alertas, são registradas e exibidas com destaque. |
-| **RF05** | O sistema deve permitir a exportação de relatórios de desempenho dos equipamentos em formato CSV. | Relatórios de desempenho devem ser gerados automaticamente e estar disponíveis para exportação por usuários autorizados, facilitando a análise de histórico e auditoria de uso. | Apenas técnicos e supervisores podem exportar relatórios. Cada exportação é registrada, incluindo usuário, data e hora. |
-| **RF06** | O sistema deve permitir que técnicos autorizados configurem o limite de temperatura de operação. | Técnicos com permissões adequadas devem poder ajustar o limite padrão de 70°C, conforme as especificações de segurança. Esse ajuste deve ser registrado para garantir rastreabilidade. | Apenas técnicos e supervisores podem modificar limites de temperatura. Alterações são registradas no sistema com data, hora e usuário responsável. |
+<br>  
+<sup>Fonte: Material produzido pelos autores (2024)</sup>  
+</div>  
 
-<br>
-<sup>Fonte: Material produzido pelos autores (2024)</sup>
-</div>
-
-
-&nbsp;&nbsp;&nbsp;&nbsp;Essas especificações asseguram que o sistema fornecerá informações precisas e oportunas para os operadores, ao mesmo tempo em que mantém os dados protegidos e a operação dos equipamentos monitorada sob condições seguras. A implementação adequada desses requisitos contribuirá para um ambiente de trabalho mais seguro e facilitará a análise de dados e auditorias futuras, além de garantir a continuidade e integridade dos processos de monitoramento e manutenção.
-
+&nbsp;&nbsp;&nbsp;&nbsp;Essas especificações asseguram que o sistema fornecerá informações precisas e oportunas para os operadores, ao mesmo tempo em que mantém os dados protegidos e a operação dos equipamentos monitorada sob condições seguras. A implementação adequada desses requisitos contribuirá para um ambiente de trabalho mais seguro e facilitará a análise de dados e auditorias futuras, além de garantir a continuidade e integridade dos processos de monitoramento e manutenção.  
 
 ### 3.3.2. Requisitos Não Funcionais (sprint 2)	
 
