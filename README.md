@@ -62,16 +62,16 @@ Posicione aqui um link para o Manual de Instruções. (Link do Template: https:/
 
 ## 🗃 Histórico de lançamentos
 
-* 0.5.0 - XX/XX/2023
-    * 
-* 0.4.0 - XX/XX/2023
-    * 
-* 0.3.0 - XX/XX/2023
-    * 
-* 0.2.0 - XX/XX/2023
-    * 
-* 0.1.0 - XX/XX/2023
-    *
+* 0.1.0 - 25/10/2024
+     
+* 0.2.0 - 08/11/2024
+     
+* 0.3.0 - 22/11/2024
+     
+* 0.4.0 - 06/12/2024
+     
+* 0.5.0 - 19/12/2024
+    
 
 ## 📋 Licença/License
 
