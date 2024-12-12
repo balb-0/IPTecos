@@ -55,9 +55,9 @@ Dentre os arquivos e pastas presentes na raiz do projeto, definem-se:
 
 ## 🔧 Instalação
 
-Acrescentar as informações necessárias sobre pré-requisitos (IDEs, serviços etc.) e instalação básica do projeto, descrevendo as versões utilizadas.
+Link para o manual de instruções:
 
-Posicione aqui um link para o Manual de Instruções. (Link do Template: https://docs.google.com/document/d/1HqNJ_Ex2HnDIw98rVrJIXhpvu9lmujeO/edit) (Sprint 4)
+<a href="https://docs.google.com/document/d/1r6gb7Dz9eBAgVkeG_7OBHcM1a3CfNbho/edit" target='_blank'>https://docs.google.com/document/d/1r6gb7Dz9eBAgVkeG_7OBHcM1a3CfNbho/edit</a>
 
 
 ## 🗃 Histórico de lançamentos
