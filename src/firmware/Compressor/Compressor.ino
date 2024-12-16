@@ -1,15 +1,15 @@
 // Importação das bibliotecas necessárias
-#include <BME280I2C.h>
-#include <Wire.h>
-#include <WiFi.h>
-#include <LiquidCrystal_I2C.h>
-#include "UbidotsEsp32Mqtt.h"
+#include <BME280I2C.h>            // Biblioteca para controle do BME280
+#include <Wire.h>                 // Biblioteca para manipulação de outputs e inputs pelo microcontrolador
+#include <WiFi.h>                 // Biblioteca para conexão via WiFi
+#include <LiquidCrystal_I2C.h>    // Biblioteca para manipulação do display LCD
+#include "UbidotsEsp32Mqtt.h"     // Biblioteca para conexão com o Ubidots
 
 // Constantes para o endereço e registros do acelerômetro MMA8452
-#define MMA8452_ADDRESS 0x1C
-#define REG_CTRL_REG1 0x2A
-#define REG_XYZ_DATA_CFG 0x0E
-#define REG_OUT_X_MSB 0x01
+#define MMA8452_ADDRESS 0x1C  // Endereço I2C do acelerômetro
+#define REG_CTRL_REG1 0x2A    // Endereço do registro CTRL_REG1 do acelerômetro
+#define REG_XYZ_DATA_CFG 0x0E // Endereço do registro XYZ_DATA_CFG do acelerômetro
+#define REG_OUT_X_MSB 0x01    // Endereço do registro OUT_X_MSB do acelerômetro
 
 // Configurações de informações da plataforma Ubidots
 const char *TOKEN_UBIDOTS_G03 = "BBUS-nQhubeoMQ6ywNUlkcqtCTRno5uqSVo";  // Token do grupo
@@ -31,8 +31,8 @@ LiquidCrystal_I2C displayLCD(0x27, 16, 2);
 
 // Função de callback necessária para receber variáveis do Ubidots
 void _callback(char *topic, byte *payload, unsigned int length) {
-  int state = atoi((char *)payload);
-  botaoUbidots = (state == 1);
+  int state = atoi((char *)payload); // Variável para recebimento do estado do botão no Ubidots
+  botaoUbidots = (state == 1);       // Verificação de se o estado do botão é "pressionado"
   Serial.println(botaoUbidots ? "Botão Ubidots pressionado" : "Botão Ubidots desativado");
 }
 
@@ -45,26 +45,27 @@ private:
 public:
   // Conecta ao Wi-Fi e inicializa o Ubidots
   void iniciar() {
-    ubidots.connectToWifi(SSID_WIFI, SENHA_WIFI);
-    ubidots.setCallback(_callback);
-    ubidots.setup();
-    ubidots.reconnect();
-    ubidots.subscribeLastValue(DISPOSITIVO, BOTAO_UBIDOTS);
+    ubidots.connectToWifi(SSID_WIFI, SENHA_WIFI);           // Conecta ao Wi-Fi usando o nome e a senha
+    ubidots.setCallback(_callback);                         // Prepara o recebimento de variáveis
+    ubidots.setup();                                        // Inicia as operações do Ubidots referentes ao microcontrolador
+    ubidots.reconnect();                                    // Reconecta ao servidor via broker MQTT, caso já não esteja conectado
+    ubidots.subscribeLastValue(DISPOSITIVO, BOTAO_UBIDOTS); // Recebe o valor inicial para o estado do botão no dashboard
   }
 
   // Mantém a conexão entre o dispositivo e o Ubidots
   void conectar() {
+    // Verifica se o dispositivo não está conectado ao Ubidots
     if (!ubidots.connected()) {
-      ubidots.reconnect();
-      ubidots.subscribeLastValue(DISPOSITIVO, BOTAO_UBIDOTS);
+      ubidots.reconnect();                                    // Reconecta ao Ubidots
+      ubidots.subscribeLastValue(DISPOSITIVO, BOTAO_UBIDOTS); // Mantém atualizado o valor para o estado do botão no dashboard
     }
-    ubidots.loop();
+    ubidots.loop(); // Continua as operações do Ubidots
   }
 
   // Publica um valor para uma variável registrada e rotulada no Ubidots
   void publicar(const char *labelVariavel, float valorVariavel) {
-    ubidots.add(labelVariavel, valorVariavel);
-    ubidots.publish(DISPOSITIVO);
+    ubidots.add(labelVariavel, valorVariavel); // Atribui um valor a uma variável que existe np servidor Ubidots
+    ubidots.publish(DISPOSITIVO);              // Publica esse valor para essa variável
   }
 };
 
@@ -79,8 +80,8 @@ private:
 
   // Lê os dados do acelerômetro
   void _medirAceleracao(float &x, float &y, float &z) {
-    Wire.beginTransmission(MMA8452_ADDRESS);
-    Wire.write(REG_OUT_X_MSB);
+    Wire.beginTransmission(MMA8452_ADDRESS); // Inicia uma transmissão para o endereço do acelerômetro
+    Wire.write(REG_OUT_X_MSB); // Inicializa o endereço do registro OUT_X_MSB 
     Wire.endTransmission(false);
     Wire.requestFrom(MMA8452_ADDRESS, 6);
 

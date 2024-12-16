@@ -139,7 +139,11 @@ class DispositivoPrensa {
     const unsigned long _tempoLimiteUsoOleo = 30000;
     const unsigned long _tempoExibicaoLCD = 2000;
     bool _mostrarTempoUsoOleo = true;
-    bool _estadoPrensa;
+    bool _estadoPrensa = true;
+
+    unsigned long tempoUltimaMedidaDistancia = 0;
+    unsigned long tempoUltimaVerificacao = 0;
+    float ultimaDistancia = 0;
 
     // Atualiza todos os LEDs conforme a funcionalidade
     void _atualizarLEDs() {
@@ -180,6 +184,30 @@ class DispositivoPrensa {
       }
     }
 
+    void _verificarEstadoPrensa() {
+      unsigned long tempoAtual = millis(); // Captura o tempo atual
+      float distancia = sensor.medirDistancia(); // Mede a distância atual do pistão
+
+      // Atualiza a última distância medida a cada 3 segundos
+      if (tempoAtual - tempoUltimaMedidaDistancia >= 3000) {
+        tempoUltimaMedidaDistancia = tempoAtual;
+        ultimaDistancia = distancia;
+      }
+
+      // Verifica o estado da prensa e movimentação do pistão
+      if (_estadoPrensa) {
+        if (ultimaDistancia == distancia && tempoAtual - tempoUltimaVerificacao >= 30000) {
+          tempoUltimaVerificacao = tempoAtual;
+          _estadoPrensa = false; // Desliga a prensa
+        }
+      } else {
+        // Se a prensa estiver desligada, verifica se há movimento no pistão
+        if (fabs(distancia - ultimaDistancia) > 2) { // Diferença maior que 2 indica movimento
+          _estadoPrensa = true; // Liga a prensa
+        }
+      }
+    }
+
   public:
     // Construtor da classe
     DispositivoPrensa(int pinEcho, int pinTrig, uint8_t pinLEDVerde, uint8_t pinLEDVermelho, uint8_t pinLEDAmarelo, uint8_t pinBotao)
@@ -204,7 +232,7 @@ class DispositivoPrensa {
     void operar() {
       unsigned long tempoAtual = millis();
       float distancia = sensor.medirDistancia();
-      _estadoPrensa = distancia <= 50;
+
       ubidots.conectar();
 
       // Lógica para alternar o display
@@ -234,6 +262,8 @@ class DispositivoPrensa {
         ubidots.publicar(ALERTA_TROCA_OLEO, 0);
       }
 
+      _verificarEstadoPrensa();
+
       // Calcula tempos
       _calcularTempoUsoOleo();
       _calcularTempoTotal();
@@ -253,7 +283,7 @@ class DispositivoPrensa {
 
 
 // Instância da classe do dispositivo IoT
-DispositivoPrensa dispositivo(18, 17, 25, 26, 14, 34);
+DispositivoPrensa dispositivo(26, 33, 23, 19, 5, 12);
 
 void setup() {
   // Inicia o dispositivo
