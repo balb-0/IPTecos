@@ -33,7 +33,7 @@
 
 ## 1.1 Objetivos
 
-&nbsp;&nbsp;&nbsp;&nbsp;O objetivo geral do IPT é criar um dispositivo de baixo custo capaz de monitorar, de forma contínua e independente da alocação de recursos, as condições dos equipamentos do Laboratório de Processos Metalúrgicos. Os objetivos específicos são: identificar os parâmetros críticos de monitoramento, como temperatura e horas de operação, desenvolver um dispositivo de baixo custo, implementar um sistema de alertas para notificar as equipes de manutenção sobre intervenções necessárias e avaliar a eficiência do dispositivo.
+&nbsp;&nbsp;&nbsp;&nbsp;O objetivo geral do projeto com o IPT é criar dispositivos de baixo custo capaz de monitorar, de forma contínua e independente da alocação de recursos, as condições dos equipamentos do Laboratório de Processos Metalúrgicos (Prensa e compressor). Os objetivos específicos são: identificar os parâmetros críticos de monitoramento, como temperatura, horas de operação, ciclos de funcionamento e necessidade de troca de óleo. Além de implementar um sistema de alertas para notificar as equipes de manutenção sobre intervenções necessárias e avaliar a eficiência do dispositivo.
 
 ## 1.2 Proposta da solução
 
@@ -41,13 +41,13 @@
 
 ## 1.3 Justificativa
 
-&nbsp;&nbsp;&nbsp;&nbsp;Nossa solução propõe um sistema integrado de monitoramento em tempo real dos equipamentos do IPT, permitindo acompanhar variáveis como temperatura e ciclos de operação. Isso facilita a detecção rápida de falhas e a redução de inatividade, melhorando a eficiência operacional. O sistema otimiza a gestão de manutenção, reduzindo custos e evitando paradas prolongadas, garantindo maior estabilidade e continuidade na produção. Um diferencial da nossa solução é o fato de estar diretamente integrada com o sistema do IPT facilitando significativamente a implementação real do projeto.
+&nbsp;&nbsp;&nbsp;&nbsp;Nossa solução propõe um sistema integrado de monitoramento em tempo real dos equipamentos do IPT, permitindo acompanhar variáveis como temperatura, ciclos de operação, tempo de funcionamento e necessidade de troca de óleo. Isso facilita a detecção rápida de falhas e a redução de inatividade, melhorando a eficiência operacional. O sistema otimiza a gestão de manutenção, reduzindo custos e evitando paradas prolongadas, garantindo maior estabilidade e continuidade na produção. Um diferencial da nossa solução é o fato de ser facilmente integrada com o sistema do IPT facilitando significativamente a implementação real do projeto.
 
 # <a name="c2"></a>2. Metodologia (sprint 3)
 &nbsp;&nbsp;&nbsp;&nbsp;A metodologia RM-ODP (Reference Model for Open Distributed Processing) é uma referência amplamente usada no desenvolvimento de sistemas distribuídos. Ela organiza o processo em diferentes perspectivas, ou "visões", que ajudam a tratar questões complexas de forma mais clara e estruturada. Para o projeto IoT desenvolvido no IPT, utilizamos as etapas dessa metodologia para garantir que o sistema atenda aos objetivos da organização e funcione de maneira eficiente e confiável.
 
 <div align="center">
-<sub>Figura X - Metodologia</sub><br>
+<sub>Figura 1 - Metodologia</sub><br>
 <img src="../assets/metodologia.png" width="80%" ><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -88,7 +88,7 @@ Por fim, escolhemos as ferramentas e tecnologias que seriam usadas para implemen
 &nbsp;&nbsp;&nbsp;&nbsp;Para melhor compreensão do contexto da indúdria foi realizada uma análise das 5 forças de Porter:</p>
 
 <div align="center">
-<sub><a name="f"></a>Figura X - 5 forças de porter IPT</sub>
+<sub><a name="f"></a>Figura 2 - 5 forças de porter IPT</sub>
 <img src="../assets/5_forcas_IPT.png" width="100%" alt="Foto 5 forças de porter IPT"/>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -111,7 +111,7 @@ Por fim, escolhemos as ferramentas e tecnologias que seriam usadas para implemen
 &nbsp;&nbsp;&nbsp;&nbsp;A matriz SWOT é uma ferramenta de análises de mercado utilizada para identificar e analisar as forças (Strengths), fraquezas (Weaknesses), oportunidades (Opportunities) e ameaças (Threats) de uma empresa ou projeto. O objetivo dessa análise é oferecer uma visão clara e agrangente das condições internas e externas que podem impactar no desenvolvimento de um projeto e no desempenho da empresa, o que ajuda na formulação de estratégias eficientes para alcançar os objetivos empresariais.
 
 <div align="center">
-<sub>Figura X - Matriz Swot</sub><br>
+<sub>Figura 3 - Matriz Swot</sub><br>
 <img src="../assets/matriz_swot.png" width="80%" ><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -161,23 +161,24 @@ Por fim, escolhemos as ferramentas e tecnologias que seriam usadas para implemen
    - Com o avanço das tecnologias e o aumento da complexidade dos projetos, a disponibilidade de profissionais qualificados se torna cada vez mais limitada. A dificuldade em atrair e reter talentos pode impactar negativamente o desempenho dos projetos, colocando o IPT em uma posição de vulnerabilidade frente à alta demanda por especialistas no mercado.
 
 
-### 3.1.3. Descrição da Solução a ser Desenvolvida (sprint 1)	
+### 3.1.3. Descrição da Solução a ser Desenvolvida
+
+&nbsp;&nbsp;&nbsp;&nbsp;Esta seção visa discorrer sobre diferentes aspectos referentes à solução a ser desenvolvida — um dispositivo IoT (_Internet of Things_) para monitoramentos de máquinas do Instituto de Pesquisas Tecnológicas — como a justificativa, ou seja, o problema a ser resolvido, o modo de utilização, os benefícios trazidos por ela, além do critério de sucesso aplicado.
 
 #### 3.1.3.1 Qual é o problema a ser resolvido
 &nbsp;&nbsp;&nbsp;&nbsp;O problema identificado é a falta de um sistema automatizado para o monitoramento contínuo dos equipamentos no laboratório de processos metalúrgicos. Essa ausência resulta em altos custos operacionais, desgaste prematuro dos equipamentos e frequentes interrupções no funcionamento, devido à supervisão inadequada das condições operacionais.
 
 #### 3.1.3.2 Qual a solução proposta (visão de negócios)
-&nbsp;&nbsp;&nbsp;&nbsp;A solução proposta envolve o desenvolvimento de um dispositivo de baixo custo, capaz de monitorar de forma automatizada as condições operacionais dos equipamentos, independentemente de estarem em uso. Este sistema visa monitorar variáveis críticas, como temperatura, vibração e tempo de uso, permitindo a detecção de falhas ou a necessidade de manutenção preventiva, antes que os problemas causem falhas maiores ou paradas inesperadas.
+&nbsp;&nbsp;&nbsp;&nbsp;A solução proposta envolve o desenvolvimento de um dispositivo de baixo custo, capaz de monitorar de forma automatizada as condições operacionais dos equipamentos (prensa e compressor), independentemente de estarem em uso. Este sistema visa monitorar variáveis críticas, como temperatura, vibração e tempo de uso, permitindo a detecção de falhas ou a necessidade de manutenção preventiva, antes que os problemas causem falhas maiores ou paradas inesperadas.
 
 #### 3.1.3.3 Como a solução proposta deverá ser utilizada
 &nbsp;&nbsp;&nbsp;&nbsp;A solução será implementada como um sistema de monitoramento integrado aos equipamentos,a partir de um dispositivo IoT, funcionando de maneira contínua e coletando dados em tempo real, como a medição do tempo de uso de cada máquina e do tempo entre as  trocas de óleo. Também serão usados sensores de monitoramento de temperatura, vibração(acelerômetro) e movimentação(sensor Ultrasônico)  para registar e enviar as informações para uma central de controle, onde alertas e relatórios de manutenção serão gerados automaticamente. O sistema deverá ser instalado pelos próprios engenheiros do IPT e  ser de fácil integração com os sistemas já existentes, com uma interface amigável para o acompanhamento pelos técnicos e engenheiros.
-
 
 #### 3.1.3.4 Quais os benefícios trazidos pela solução proposta
 &nbsp;&nbsp;&nbsp;&nbsp;Os benefícios esperados da solução proposta são diversos. Em primeiro lugar, haverá uma significativa redução dos custos operacionais, já que o monitoramento automatizado permitirá a realização de manutenções preventivas, evitando falhas inesperadas e, consequentemente, prolongando a vida útil dos equipamentos. Além disso, a eficiência operacional será aumentada, pois o monitoramento contínuo garantirá maior disponibilidade dos equipamentos, reduzindo o tempo de inatividade. Outro benefício importante é a melhoria na tomada de decisões, que será baseada em dados coletados em tempo real sobre o estado dos equipamentos, o que possibilitará uma gestão mais eficaz dos recursos. Por fim, a solução também contribuirá para aumentar a segurança no ambiente de trabalho, ao detectar falhas antecipadamente, prevenindo acidentes e garantindo a segurança dos operadores.
 
 #### 3.1.3.5 Qual será o critério de sucesso e qual medida será utilizada para o avaliar
-&nbsp;&nbsp;&nbsp;&nbsp;O sucesso do projeto será alcançado se a solução proposta monitorar continuamente os equipamentos do laboratório de processos metalúrgicos, resolvendo eficazmente problemas de manutenção e disponibilidade. Para medir esse sucesso, serão utilizados indicadores como MTBF (Mean Time Between Failures - Tempo Médio Entre Falhas) e MTTR (Mean Time To Repair - Tempo Médio de Reparação). O MTBF indica o tempo médio entre duas falhas consecutivas, e seu aumento refletirá maior confiabilidade e menos interrupções dos equipamentos. Já o MTTR representa o tempo médio para reparar um equipamento após uma falha, e sua redução demonstrará maior eficiência na manutenção, minimizando o tempo de inatividade.
+&nbsp;&nbsp;&nbsp;&nbsp;O sucesso do projeto será alcançado se a solução proposta monitorar continuamente os equipamentos do laboratório de processos metalúrgicos, resolvendo eficazmente problemas de manutenção e disponibilidade. Para medir esse sucesso, serão utilizados indicadores como MTBF (_Mean Time Between Failures_ - Tempo Médio Entre Falhas) e MTTR (_Mean Time To Repair_ - Tempo Médio de Reparação). O MTBF indica o tempo médio entre duas falhas consecutivas, e seu aumento refletirá maior confiabilidade e menos interrupções dos equipamentos. Já o MTTR representa o tempo médio para reparar um equipamento após uma falha, e sua redução demonstrará maior eficiência na manutenção, minimizando o tempo de inatividade.
 
 Além desses, outros indicadores de sucesso incluem a satisfação dos operadores e técnicos, a redução de falhas e interrupções frequentes, a melhoria da eficiência operacional com maior disponibilidade dos equipamentos, o prolongamento da vida útil dos equipamentos por meio de manutenção preventiva e o aumento da segurança no ambiente de trabalho ao detectar falhas antecipadamente. A implementação bem-sucedida será confirmada pela capacidade da solução em prevenir erros, aumentar a eficiência e garantir a disponibilidade contínua dos equipamentos para os projetos e ensaios no laboratório. As métricas MTBF e MTTR serão essenciais para quantificar esses benefícios e monitorar o desempenho do sistema de monitoramento ao longo do tempo.
 
@@ -191,7 +192,7 @@ Além desses, outros indicadores de sucesso incluem a satisfação dos operadore
 
 &nbsp;&nbsp;&nbsp;&nbsp;O objetivo do Value Proposition Canvas é garantir que a solução desenvolvida esteja diretamente conectada às dores e necessidades do cliente, oferecendo um valor claro e relevante. Ele ajuda a identificar se a proposta de valor realmente faz sentido para o cliente, focado em entregar uma solução que resolva seus problemas e maximize os benefícios desejados.
 <div align="center">
-<sub>Figura X - Value Proposition Canvas</sub><br>
+<sub>Figura 4 - Value Proposition Canvas</sub><br>
 <img src="../assets/ValuePropositionCanvas.png" width="80%" ><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -254,7 +255,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 #### Matriz de Riscos
 
 <div align="center">
-<sub>Figura X - Matriz de Riscos </sub><br>
+<sub>Figura 5 - Matriz de Riscos </sub><br>
 <img src="../assets/matriz_de_riscos.png" width="90%" ><br>
 <sup>Fonte: Os autores (2024)</sup>
 </div>
@@ -292,7 +293,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 <br>
 
 <div align="center">
-<sub>Figura X - Matriz de Oportunidades </sub><br>
+<sub>Figura 6 - Matriz de Oportunidades </sub><br>
 <img src="../assets/matriz_de_oportunidades.png" width="90%" ><br>
 <sup>Fonte: Os autores (2024)</sup>
 </div>
@@ -318,72 +319,86 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 &nbsp;&nbsp;&nbsp;&nbsp;Por fim, a análise completa dos possíveis riscos que podem influenciar o desenvolvimento da solução IoT é facilitada pela Matriz de Riscos. Ao identificar os riscos com base em seu impacto e probabilidade de ocorrência, é possível estabelecer uma ordem de prioridades para as ameaças. Além disso, a Matriz de Riscos também permite identificar e explorar oportunidades que podem potencialmente beneficiar o projeto. Assim, além de prever ameaças, a matriz também serve como um guia para aproveitar ao máximo as condições favoráveis, contribuindo para o alcance dos objetivos e o sucesso do projeto.
 
 
-### 3.1.6. Política de Privacidade de acordo com a LGPD
+### 3.1.6. Política de Privacidade de acordo com a LGPD  
 
-&nbsp;&nbsp;&nbsp;&nbsp;A Política de Privacidade é um documento importante no contexto de colaboração entre o IPTecos — o Grupo 03 do 4º módulo de 2024 da Turma 12 de alunos do Inteli — e o Instituto de Pesquisas Tecnológicas (IPT) dada a necessidade de coleta e análise de dados. Esse documento serve para assegurar aos usuários, colaboradores e parceiros, enquanto titulares dos dados, que seus dados pessoais estão sendo tratados com respeito e de acordo com as Lei Geral de Proteção de Dados (LGPD).
+&nbsp;&nbsp;&nbsp;&nbsp;A Política de Privacidade é um documento essencial no contexto de colaboração entre o IPTecos — o Grupo 03 do 4º módulo de 2024 da Turma 12 de alunos do Inteli — e o Instituto de Pesquisas Tecnológicas (IPT), dada a necessidade de coleta e análise de dados. Esse documento assegura aos usuários, colaboradores e parceiros, enquanto titulares dos dados, que seus dados pessoais estão sendo tratados com respeito e de acordo com a Lei Geral de Proteção de Dados (LGPD).  
 
-#### 3.1.6.1 Informações gerais sobre a empresa / organização
+#### 3.1.6.1 Informações gerais sobre a empresa / organização  
 
-&nbsp;&nbsp;&nbsp;&nbsp;O Instituto de Tecnologia e Liderança (Inteli), pessoa jurídica de direito privado, está localizada na Av. Prof. Almeida Prado, 520 - Butantã, São Paulo - SP, 05508-070, e inscrita no CNPJ/MF sob o nº 28.226.170/0001-08. O INTELI, em parceria com o IPT, valoriza a privacidade e segurança dos dados no projeto desenvolvido pelo time IPTecos, garantindo que o tratamento de dados pessoais seja realizado com respeito e em conformidade com a LGPD. Esse compromisso com a segurança dos dados é um dos princípios que guiam nossas práticas de coleta, armazenamento e processamento no projeto. A equipe IPTecos valoriza a privacidade e a segurança dos dados de todos os parceiros, colaboradores e usuários relacionados ao projeto desenvolvido.
+&nbsp;&nbsp;&nbsp;&nbsp;O Instituto de Tecnologia e Liderança (Inteli), pessoa jurídica de direito privado, está localizado na Av. Prof. Almeida Prado, 520 - Butantã, São Paulo - SP, 05508-070, e inscrito no CNPJ/MF sob o nº 28.226.170/0001-08.  
+&nbsp;&nbsp;&nbsp;&nbsp;Em parceria com o Instituto de Pesquisas Tecnológicas (IPT), o Inteli reforça seu compromisso com a proteção de dados pessoais. A colaboração com o time IPTecos no projeto de monitoramento e análise utiliza a plataforma Ubidots para coletar e tratar dados de forma responsável, garantindo total conformidade com a legislação vigente.  
 
-#### 3.1.6.2 Informações sobre o tratamento de dados
+#### 3.1.6.2 Informações sobre o tratamento de dados  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Os dados pessoais coletados serão tratados com o objetivo de gerenciar o relacionamento com o usuário, melhorar a experiência na plataforma e garantir a segurança dessa aplicação. Além disso, os dados coletados via sensores conforme descrito no RF1 (Requisitos funcionais os quais estão descritos na seção 3.3.1).
+&nbsp;&nbsp;&nbsp;&nbsp;O tratamento de dados coletados pela Ubidots tem como principal objetivo proporcionar funcionalidades avançadas no monitoramento e análise, garantindo a segurança da plataforma e a personalização de serviços. Esses dados são tratados de acordo com os seguintes princípios:  
+- **Finalidade**: O tratamento dos dados tem propósitos claros e legítimos, como melhoria da experiência do usuário, monitoramento de dispositivos conectados e otimização de processos.  
+- **Adequação**: Os dados tratados estão alinhados às necessidades do projeto.  
+- **Segurança**: Todas as medidas de proteção de dados são aplicadas para mitigar riscos de vazamentos ou acessos indevidos.  
 
-#### 3.1.6.3 Quais são os dados coletados
+#### 3.1.6.3 Quais são os dados coletados  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Foram coletados dados como nome, *e-mail*, cargo no IPT, além de dados não fornecidos diretamente pelo usuário, como IP e localização. Além disso, dados de sensores, incluindo temperatura, pressão e vibração, também foram coletados.
+&nbsp;&nbsp;&nbsp;&nbsp;Os dados coletados incluem informações fornecidas diretamente pelos usuários, como nome e e-mail, e informações técnicas geradas durante a interação com a plataforma, como endereço IP, localização aproximada, tipo de dispositivo e logs de sistema.  
+&nbsp;&nbsp;&nbsp;&nbsp;Além disso, a plataforma Ubidots registra dados provenientes de dispositivos IoT, como temperatura, pressão e vibração, para análise em tempo real e aplicação em estudos avançados de engenharia.  
 
-#### 3.1.6.4 Onde os dados são coletados 
+#### 3.1.6.4 Onde os dados são coletados  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Os dados são coletados através da plataforma *web* desenvolvida, bem como diretamente dos sensores conectados ao sistema produzido.
+&nbsp;&nbsp;&nbsp;&nbsp;Os dados são coletados por meio da integração com a plataforma Ubidots. Esta plataforma atua como um ponto central de coleta, unificando dados provenientes de dispositivos IoT conectados e informações inseridas diretamente pelos usuários.  
 
-#### 3.1.6.5 Para quais finalidades os dados serão utilizadas
+#### 3.1.6.5 Para quais finalidades os dados serão utilizados  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Os dados são utilizados para proteção da plataforma *web*, identificação do usuário, monitoramento e análise de condições ambientais através dos sensores.
+&nbsp;&nbsp;&nbsp;&nbsp;Os dados coletados têm múltiplas finalidades, incluindo:  
+1. **Monitoramento e análise**: Auxiliar no acompanhamento em tempo real das condições ambientais ou operacionais registradas pelos dispositivos IoT.  
+2. **Melhoria da experiência do usuário**: Personalizar a interação com a plataforma e apresentar insights mais relevantes.  
+3. **Segurança e auditoria**: Proteger a integridade dos dados e garantir o cumprimento das obrigações legais.  
 
-#### 3.1.6.6 Onde os dados ficam armazenados 
+#### 3.1.6.6 Onde os dados ficam armazenados  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Os dados ficam armazenados na nuvem e em servidores locais, para processamento imediato dos dados coletados pelos sensores.
+&nbsp;&nbsp;&nbsp;&nbsp;Os dados são armazenados nos servidores na nuvem da Ubidots, localizados em provedores de alta confiabilidade, como IBM Cloud. Estes servidores seguem rigorosos padrões internacionais de segurança, com auditorias regulares para proteger as informações contra ataques cibernéticos e acessos não autorizados.  
 
-#### 3.1.6.7 Qual o período de armazenamento dos dados (retenção)
+#### 3.1.6.7 Qual o período de armazenamento dos dados (retenção)  
 
-&nbsp;&nbsp;&nbsp;&nbsp;O período de armazenamento dos dados é de 3 meses, podendo variar conforme a necessidade e sempre com avisos prévios.
+&nbsp;&nbsp;&nbsp;&nbsp;O período padrão de retenção dos dados é de três meses, a menos que haja uma necessidade específica do projeto ou exigências regulatórias. Caso o período seja alterado, os titulares dos dados serão notificados com antecedência.  
 
-#### 3.1.6.8 Uso de *cookies* e/ou tecnologias semelhantes
+#### 3.1.6.8 Uso de *cookies* e/ou tecnologias semelhantes  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Não são utilizados *cookies* ou tecnologias semelhantes na plataforma *web* desenvolvida.
+&nbsp;&nbsp;&nbsp;&nbsp;A Ubidots utiliza *cookies* para gerenciar sessões, armazenar preferências e otimizar o desempenho da plataforma. Os *cookies* são necessários para o funcionamento eficiente da interface e podem ser gerenciados ou desativados pelos usuários através das configurações de seus navegadores.  
 
-#### 3.1.6.9 Com quem esses dados são compartilhados (parceiros, fornecedores, subcontratados)
+#### 3.1.6.9 Com quem esses dados são compartilhados (parceiros, fornecedores, subcontratados)  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Os dados são compartilhados com o IPT, possivelmente com a empresa provedora do servidor *cloud*, e com dispositivos conectados à rede IoT, seguindo as diretrizes de segurança e privacidade.
+&nbsp;&nbsp;&nbsp;&nbsp;Os dados são compartilhados com o IPT, além de parceiros essenciais, como a própria Ubidots e provedores de serviços de nuvem. Todos os parceiros seguem os padrões de privacidade e segurança estipulados pela LGPD.  
 
-#### 3.1.6.10 Informações sobre medidas de segurança adotadas pela empresa
+#### 3.1.6.10 Informações sobre medidas de segurança adotadas pela empresa  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Serão adotadas medidas técnicas e organizacionais adequadas para proteger os dados pessoais, conforme previsto na LGPD, incluindo criptografia e protocolos de segurança para a transmissão de dados entre sensores e nossa plataforma.
+&nbsp;&nbsp;&nbsp;&nbsp;São implementadas medidas avançadas para proteger os dados, incluindo:  
+- Criptografia de ponta a ponta na transmissão de informações.  
+- Controle rigoroso de acesso aos dados.  
+- Monitoramento contínuo de vulnerabilidades e incidentes de segurança.  
 
-#### 3.1.6.11 Orientações sobre como a empresa/organização atende aos direitos dos usuários
+#### 3.1.6.11 Orientações sobre como a empresa/organização atende aos direitos dos usuários  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Os usuários podem exercer seus direitos entrando em contato conosco através do e-mail parcerias@inteli.edu.br. O time IPTecos garante a transparência e o acesso aos dados pessoais, bem como a correção e eliminação dos mesmos quando solicitado.
+&nbsp;&nbsp;&nbsp;&nbsp;Os usuários podem exercer seus direitos, como acesso, retificação e exclusão de dados, entrando em contato pelo e-mail [parcerias@inteli.edu.br](mailto:parcerias@inteli.edu.br). O time IPTecos assegura que todas as solicitações serão processadas dentro do prazo estipulado pela legislação.  
 
-#### 3.1.6.12 Informações sobre como o titular de dados pode solicitar e exercer os seus direitos
+#### 3.1.6.12 Informações sobre como o titular de dados pode solicitar e exercer os seus direitos  
 
-&nbsp;&nbsp;&nbsp;&nbsp;O titular dos dados pode solicitar acesso, correção, eliminação, entre os outros direitos previtos pela LGPD, entrando em contato através do e-mail parcerias@inteli.edu.br. É garantido pelo time IPTecos a resposta de todas as solicitações em um prazo razoável e conforme a legislação aplicável.
+&nbsp;&nbsp;&nbsp;&nbsp;Os titulares de dados podem exercer seus direitos previstos na LGPD, como:  
+1. Solicitar a exclusão de dados pessoais.  
+2. Corrigir informações incorretas ou desatualizadas.  
+3. Obter uma cópia de todos os dados tratados.  
 
-#### 3.1.6.13 Informações de contato do Data Protection Officer (DPO) ou encarregado de proteção de dados da organização
+&nbsp;&nbsp;&nbsp;&nbsp;Para isso, basta entrar em contato pelo e-mail [parcerias@inteli.edu.br](mailto:parcerias@inteli.edu.br).  
 
-&nbsp;&nbsp;&nbsp;&nbsp;O IPTecos está comprometido com a transparência e a proteção dos dados pessoais de seus usuários, clientes, parceiros e fornecedores. Todos os processos de tratamento de dados pessoais são realizados em conformidade com a Lei Geral de Proteção de Dados (LGPD), sendo supervisionados pelo Encarregado de Proteção de Dados (Data Protection Officer - DPO) do INTELI. O DPO é responsável por assegurar o cumprimento das normas de proteção de dados e atua como ponto de contato entre o IPTecos, os titulares dos dados e a Autoridade Nacional de Proteção de Dados (ANPD).
+#### 3.1.6.13 Informações de contato do Data Protection Officer (DPO) ou encarregado de proteção de dados da organização  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Para qualquer questão relacionada à proteção de dados, o titular pode entrar em contato com o DPO por meio do e-mail parcerias@inteli.edu.br, especificando o motivo da solicitação e fornecendo informações que permitam a identificação dos dados nos sistemas. As respostas serão encaminhadas em até 15 dias úteis.
+&nbsp;&nbsp;&nbsp;&nbsp;O Encarregado de Proteção de Dados (DPO) é responsável por supervisionar todas as práticas relacionadas ao tratamento de dados pessoais no projeto. O contato com o DPO pode ser realizado pelo e-mail [dpo@inteli.edu.br](mailto:dpo@inteli.edu.br), especificando o motivo da solicitação e fornecendo informações necessárias para identificação no sistema.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Por fim, reforçamos nosso compromisso com a privacidade e segurança dos dados pessoais coletados. O time IPTecos permanece à disposição para esclarecer dúvidas e atender às solicitações dos titulares de dados, visando garantir a conformidade com a LGPD e a proteção dos direitos dos usuários.
+&nbsp;&nbsp;&nbsp;&nbsp;O time IPTecos reforça seu compromisso com a transparência e a segurança, garantindo que todas as práticas estão alinhadas à LGPD e respeitando os direitos dos titulares.  
 
 ### 3.1.7. Bill of Material (BOM)
 
 &nbsp;&nbsp;&nbsp;&nbsp;O Bill of material (_BOM_) é um processo utilizado por empresas para estimar o valor do desenvolvimento de um produto. Isso auxilia a empresa a garantir uma previsibilidade de custos de produção, os possíveis fornecedores e como gerir os gastos da produção sem que ultrapassem, de forma prejudicial, os valores estimados. A seguir, está listado o _BOM_ inicial do projeto, tendo em vista cada o valor unitário. Assim, a figura evicendia todos os materiais necessários para desenvolver o protótipo da solução IoT para o IPT.
 
 <div align="center">
-<sub>Figura X - Bill of Material - Compressor (BOM) </sub><br>
+<sub>Figura 7 - Bill of Material - Compressor (BOM) </sub><br>
 <img src="../assets/bom_compressor.jpg" width="80%" ><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -440,7 +455,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 
 <div align="center">
-<sub>Figura X - Bill of Material - Prensa (BOM) </sub><br>
+<sub>Figura 8 - Bill of Material - Prensa (BOM) </sub><br>
 <img src="../assets/bom_prensa.png" width="80%" ><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -494,7 +509,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 &nbsp;&nbsp;&nbsp;&nbsp;Com isso, nós desenvolvemos duas personas para a problemática trazida pelo IPT, pautando as informações delas no TAPI, na apresentação institucional e no *kickoff*.
 
 <div align="center">
-<sub><a name="f"></a>Figura X- Persona 1 - Alana</sub></br>
+<sub><a name="f"></a>Figura 9 - Persona 1 - Alana</sub></br>
 <img src="../assets/Persona_Alana_Martisn.png" width="70%" alt="Foto Persona Alana"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -503,7 +518,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 &nbsp;&nbsp;&nbsp;&nbsp;A imagem acima apresenta a persona Alana Martins, uma engenheira mineral brasileira de 29 anos, doutorada, casada e atuante como pesquisadora. Alana combina um perfil racional e criativo, o que a torna habilidosa na resolução de problemas técnicos e na busca por soluções inovadoras, especialmente em áreas como IoT e computação. Comunicativa e colaborativa, ela valoriza o trabalho em equipe, mas se mostra impaciente com processos que retardem os resultados, principalmente em projetos complexos. Seu principal objetivo é garantir a integridade e o funcionamento contínuo das máquinas de laboratório, com um foco específico em manutenção preventiva e monitoramento em tempo real. Fora do ambiente de trabalho, Alana busca equilíbrio entre vida pessoal e profissional, dedicando-se a hobbies como leitura de ficção científica, ioga e jogos de tabuleiro. Para facilitar seu trabalho, ela precisa de um sistema de monitoramento que forneça dados em tempo real e um dashboard intuitivo. Ela também enxerga oportunidades para integrar dados de IoT com outros setores, o que poderia ampliar seu conhecimento e contribuir com novas descobertas.
 
 <div align="center">
-<sub><a name="f"></a>Figura X- Persona 2 - Pablo</sub></br>
+<sub><a name="f"></a>Figura 10 - Persona 2 - Pablo</sub></br>
 <img src="../assets/persona_pablo_maia.png" width="70%" alt="Foto Persona Alana"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -514,14 +529,14 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 &nbsp;&nbsp;&nbsp;&nbsp;Para um entender de forma mais profunda o comportamento, as necessidades, os pensamentos e os sentimentos da persona, foi desenvolvido um mapa de empatia. Esse mapa serve para desenvolvimento do projeto com o pensamento no lugar do usuário, permitindo que se compreenda melhor como ele enxerga o mundo, quais são suas dores, expectativas e motivações.</br>
 
 <div align="center">
-<sub><a name="f"></a>Figura X- Mapa de empatia - Alana</sub></br>
+<sub><a name="f"></a>Figura 11 - Mapa de empatia - Alana</sub></br>
 <img src="../assets/Alana_MapEmpatia.png" width="70%" alt="Mapa Empatia Alana"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 <p>
 
 <div align="center">
-<sub><a name="f"></a>Figura X- Mapa de empatia - Pablo</sub></br>
+<sub><a name="f"></a>Figura 12 - Mapa de empatia - Pablo</sub></br>
 <img src="../assets/mapa_de_empatia_pablo_maia.png" width="70%" alt="Mapa Empatia Pablo"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -536,7 +551,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 &nbsp;&nbsp;&nbsp;&nbsp;Alana Martins é uma pesquisadora do IPT, responsável por monitorar o funcionamento de um compressor, garantindo que ele opere de maneira contínua e sem falhas. Ela precisa verificar regularmente o desempenho do equipamento e quando necessário, agendar revisões preventivas. Alana espera contar com um sistema que permita o monitoramento constante do compressor, tornando o processo mais ágil e confiável, e reduzindo as chances de falhas inesperadas. Seu objetivo é ter uma solução eficiente que ofereça informações em tempo real, permita ajustes rápidos e facilite a manutenção preventiva.
 
 <div align="center">
-<sub>Figura X - Jornada do usuário - Persona 1 </sub><br>
+<sub>Figura 13 - Jornada do usuário - Persona 1 </sub><br>
 <img src="../assets/jornada_do_usuario_alana.jpg" width="70%" alt="Mapa Jornada Alana"><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -574,7 +589,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 &nbsp;&nbsp;&nbsp;&nbsp;Pablo Maia é um profissional que precisa monitorar o estado das máquinas no laboratório para garantir que estejam operando corretamente. Ele deseja um sistema que permita acessar rapidamente informações sobre o funcionamento das máquinas, identificando indicadores e recebendo alertas de manutenção. Pablo espera que o sistema seja fácil de usar e intuitivo, permitindo que ele compreenda o estado de cada máquina com agilidade e receba notificações sempre que houver necessidade de manutenção. Sua prioridade é uma solução eficiente que o ajude a agir rapidamente para evitar problemas maiores e garanta a operação contínua das máquinas.
 
 <div align="center">
-<sub><a name="f"></a>Figura X - Mapa de jornada - Pablo</sub></br>
+<sub><a name="f"></a>Figura 14 - Mapa de jornada - Pablo</sub></br>
 <img src="..\assets\jornada_do_usuario_pablo.png" width="70%" alt="Mapa Jornada Pablo"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -626,7 +641,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 
 
 <div align="center">
-<sub><a name="f"></a>Figura X - Storyboard - Alana Martins</sub></br>
+<sub><a name="f"></a>Figura 15 - Storyboard - Alana Martins</sub></br>
 <img src="../assets/storyboard_alana.png" width="70%" alt="Storyboard Alana"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -640,7 +655,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 - **6.**&nbsp; Alana volta ao seu trabalho.
 
 <div align="center">
-<sub><a name="f"></a>Figura X - Storyboard - Pablo Maia</sub></br>
+<sub><a name="f"></a>Figura 16 - Storyboard - Pablo Maia</sub></br>
 <img src="../assets/storyboard_pablo.png" width="70%" alt="Storyboard Pablo"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -670,6 +685,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 <div align="center">  
 <sub>Tabela X - Requisitos Funcionais</sub> <br>  
 
+
 | **RF#** | **Descrição** | **Regra de Negócio** | **Ações Previstas** |  
 |----------|---------------|----------------------|--------------------|  
 | RF01 | O sistema deve monitorar e exibir a temperatura dos equipamentos em tempo real. | O dispositivo deve realizar leituras contínuas da temperatura usando o sensor DS18B20, com uma frequência de 1 segundo enquanto o equipamento estiver ligado. | Exibir temperatura em tempo real no dashboard, atualizando a cada segundo. O operador deve ser notificado caso o dispositivo perca a leitura de temperatura. |  
@@ -684,43 +700,46 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 
 &nbsp;&nbsp;&nbsp;&nbsp;Essas especificações asseguram que o sistema fornecerá informações precisas e oportunas para os operadores, ao mesmo tempo em que mantém os dados protegidos e a operação dos equipamentos monitorada sob condições seguras. A implementação adequada desses requisitos contribuirá para um ambiente de trabalho mais seguro e facilitará a análise de dados e auditorias futuras, além de garantir a continuidade e integridade dos processos de monitoramento e manutenção.  
 
-### 3.3.2. Requisitos Não Funcionais (sprint 2)	
 
-&nbsp;&nbsp;&nbsp;&nbsp;Os requisitos não funcionais são restrições aplicadas aos requisitos funcionais, ou seja, são limitações sobre os serviços ou funções oferecidos pelo sistema, incluindo restrições de tempo e processos de desenvolvimento, geralmente impostas por normas. Nos requisitos abaixo, utilizamos a norma ISO 25010, que define a qualidade essencial para todos os sistemas. Essa norma especifica oito características necessárias para um software de qualidade:
+### 3.3.2. Requisitos Não Funcionais
 
-- **Adequação Funcional**: Funcionalidades oferecidas pelo software que permitem ao usuário realizar suas tarefas.
-- **Eficiência**: Capacidade do software de fornecer recursos adequados para assegurar um desempenho apropriado.
-- **Compatibilidade**: Capacidade do produto de compartilhar informações com outros produtos, sistemas ou componentes.
-- **Usabilidade**: Refere-se à acessibilidade do software, considerando aspectos como compreensão, aprendizado e uso, de modo que o usuário atinja seus objetivos com eficiência e satisfação.
-- **Confiabilidade**: Refere-se à capacidade do software de evitar falhas e manter-se em funcionamento mesmo quando estas ocorrem, dentro de um período de tempo determinado.
-- **Segurança**: Capacidade do produto de proteger informações, garantindo um nível adequado de segurança.
-- **Manutenibilidade**: Relaciona-se à facilidade com que o produto pode ser aprimorado, adaptado ou corrigido de forma eficiente.
-- **Portabilidade**: Grau de eficiência com que o software pode ser transferido de um hardware, software ou sistema para outro.
+&nbsp;&nbsp;&nbsp;&nbsp;Os requisitos não funcionais são restrições aplicadas aos requisitos funcionais, ou seja, são limitações sobre os serviços ou funções oferecidos pelo sistema, incluindo restrições de tempo e processos de desenvolvimento, geralmente impostas por normas. Nos requisitos abaixo, utilizamos a norma ISO 25010, que define a qualidade essencial para todos os sistemas. Essa norma especifica oito características necessárias para um software de qualidade:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Nesse contexto, o grupo definiu os requisitos não funcionais do dispositivo *IoT*:
+- **Adequação Funcional**: Funcionalidades oferecidas pelo software que permitem ao usuário realizar suas tarefas.  
+- **Eficiência**: Capacidade do software de fornecer recursos adequados para assegurar um desempenho apropriado.  
+- **Compatibilidade**: Capacidade do produto de compartilhar informações com outros produtos, sistemas ou componentes.  
+- **Usabilidade**: Refere-se à acessibilidade do software, considerando aspectos como compreensão, aprendizado e uso, de modo que o usuário atinja seus objetivos com eficiência e satisfação.  
+- **Confiabilidade**: Refere-se à capacidade do software de evitar falhas e manter-se em funcionamento mesmo quando estas ocorrem, dentro de um período de tempo determinado.  
+- **Segurança**: Capacidade do produto de proteger informações, garantindo um nível adequado de segurança.  
+- **Manutenibilidade**: Relaciona-se à facilidade com que o produto pode ser aprimorado, adaptado ou corrigido de forma eficiente.  
+- **Portabilidade**: Grau de eficiência com que o software pode ser transferido de um hardware, software ou sistema para outro.  
 
-<div align="center">
-<sub>Tabela X - Requisitos não funcionais </sub> <br>
+&nbsp;&nbsp;&nbsp;&nbsp;Nesse contexto, o grupo definiu os requisitos não funcionais do dispositivo *IoT*:  
 
-| **RNF#** | **Descrição** | **Aspecto de qualidade** | **Teste**
-|----------|---------------|-----------------------------|----------|
-|RNF01|O manual de instrução deve fornecer imagens claras, visando a acessibilidade e maior entendimento para o parceiro de projeto| Usabilidade | Mostrar o manual para os usuários e avaliar se eles conseguem compreender a forma correta de se utilizar o equipamento.
-| RNF02| A solução deve ser intuitiva, permitindo que os usuários entendam como é feito o monitoramento das máquinas. Assim, facilitando o aprendizado, a acessibilidade e o *User Experience* da interface | Usabilidade |Observar como um novo usuário se comporta e o quão intuitivo é o uso do aparelho.
-| RNF03 | Os dados coletados devem ser mantidos confidenciais e protegidos contra acesso não autorizado e o cuidado com as permissões necessárias para os usuários | Segurança | Realizar testes de invasão para identificar vulnerabilidades de segurança e garantir que os dados sejam mantidos confidenciais.
-| RNF04 | Código-fonte documentado e comentado | Manutenibilidade | Realizar testes do código e identificar possíveis erros na hora de rodar o código
-| RNF05 | O sistema deve estar disponível para monitoramento contínuo durante 99,5% do tempo | Confiabilidade | Monitorar o sistema durante um período de tempo prolongado e registrar os tempos de inatividade
-<br>
-<sup>Fonte: Material produzido pelos autores (2024)</sup>
-</div>
+<div align="center">  
+<sub>Tabela X - Requisitos não funcionais </sub> <br>  
 
-&nbsp;&nbsp;&nbsp;&nbsp; Dessa forma, a definição dos requisitos não funcionais é importante para garantir que nossa solução não apenas funcione, mas também cumpra os padrões de eficiência, compatibilidade, usabilidade, confiabilidade, segurança, manutenibilidade e portabilidade. Esses requisitos são importante para definir a qualidade do sistema, tornando-o mais eficiente.
+| **RNF#** | **Descrição** | **Aspecto de qualidade** | **Teste** |  
+|----------|---------------|-----------------------------|----------|  
+| RNF01 | O manual de instrução deve fornecer imagens claras, visando a acessibilidade e maior entendimento para o parceiro de projeto | Usabilidade | Mostrar o manual para os usuários e avaliar se eles conseguem compreender a forma correta de se utilizar o equipamento. |  
+| RNF02 | A solução deve ser intuitiva, permitindo que os usuários entendam como é feito o monitoramento das máquinas. Assim, facilitando o aprendizado, a acessibilidade e o *User Experience* da interface | Usabilidade | Observar como um novo usuário se comporta e o quão intuitivo é o uso do aparelho. |  
+| RNF03 | O sistema deve garantir integridade e precisão dos dados armazenados | Segurança | Realizar testes para identificar possíveis inconsistências ou erros nos dados durante o processamento e armazenamento. |  
+| RNF04 | Código-fonte documentado e comentado | Manutenibilidade | Realizar testes do código e identificar possíveis erros na hora de rodar o código. |  
+| RNF05 | O sistema deve estar disponível para monitoramento contínuo durante 99,5% do tempo | Confiabilidade | Monitorar o sistema durante um período de tempo prolongado e registrar os tempos de inatividade. |  
+<br>  
+<sup>Fonte: Material produzido pelos autores (2024)</sup>  
+</div>  
+
+&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, a definição dos requisitos não funcionais é importante para garantir que nossa solução não apenas funcione, mas também cumpra os padrões de eficiência, compatibilidade, usabilidade, confiabilidade, segurança, manutenibilidade e portabilidade. Esses requisitos são essenciais para definir a qualidade do sistema, tornando-o mais eficiente.  
+
+
 
 ### 3.3.4. Arquitetura da Solução
 
 &nbsp;&nbsp;&nbsp;&nbsp;A arquitetura de solução define a estrutura e a organização dos componentes de um sistema para atender aos requisitos de um projeto. No contexto atual, em que se desenvolveu dois dispositivo IoT para monitoramento de máquinas, a arquitetura de solução especifica os elementos essenciais para capturar, processar e transmitir dados das máquinas monitoradas até um _dashboard_ remoto. Essa estrutura permite uma comunicação eficiente entre os sensores, microcontroladores e sistemas de comunicação, garantindo que as informações das máquinas sejam coletadas em tempo real, transmitidas via protocolo MQTT e apresentadas ao usuário final em uma interface intuitiva. Dessa forma, a arquitetura visa não só monitorar as condições das máquinas, mas também facilitar intervenções rápidas e embasadas quando necessário.
 
 <div align="center">
-<sub>Figura X - Arquitetura de Solução</sub>
+<sub>Figura 17 - Arquitetura de Solução</sub>
 <img src="../assets/arquitetura.png">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -744,7 +763,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 &nbsp;&nbsp;&nbsp;&nbsp;A arquitetura da solução foi projetada para atender a uma série de requisitos funcionais e não funcionais que garantem o desempenho, a usabilidade e a segurança do sistema de monitoramento. Para detalhar essa relação entre os requisitos e a estrutura técnica, foram criadas tabelas que associam cada componente arquitetural aos objetivos específicos do sistema. Essas tabelas ajudam a evidenciar como cada elemento da arquitetura contribui para alcançar os objetivos do projeto, garantindo tanto a funcionalidade esperada quanto a confiabilidade e a facilidade de uso da solução.
 
 <div align="center">
-<sub>Tabela X - Relação Arquitetura x Requisitos Funcionais</sub>
+<sub>Tabela 3 - Relação Arquitetura x Requisitos Funcionais</sub>
 </div>
 
 | Requisitos Funcionais | Motivação |
@@ -762,7 +781,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 <br>
 
 <div align="center">
-<sub>Tabela X - Relação Arquitetura x Requisitos Não Funcionais</sub>
+<sub>Tabela 4 - Relação Arquitetura x Requisitos Não Funcionais</sub>
 </div>
 
 | Requisitos Não Funcionais | Motivação |
@@ -783,7 +802,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 &nbsp;&nbsp;&nbsp;&nbsp; A arquitetura do protótipo define a estrutura e a organização das tecnologias de um sistema para atender aos requisitos de um projeto. No contexto atual, em que se desenvolveu dois dispositivos IoT para monitoramento de máquinas, a arquitetura do protótipo especifica as tecnologias utilizadas, como os sensores ,microcontroladores e softwares, bem como suas funções dentro do projeto. Construir uma boa arquitetura do protótipo é extremamente importante pois proporciona uma base sólida para o desenvolvimento do projeto, o que por sua vez colabora para que o projeto atenda aos requisitos predefinidos. Dessa forma, a arquitetura do protótipo proporciona uma visão mais clara sobre o projeto IoT desenvolvido para o IPT.
 
 <div align="center">
-<sub>Figura X -  Arquitetura do Protótipo </sub><br>
+<sub>Figura 18 -  Arquitetura do Protótipo </sub><br>
 <img src="../assets/Arquitetura_prototipo.png" width = "100%" alt="Arquitetura do Protótipo" />
 </a><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
@@ -840,12 +859,12 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 ### 3.4.1.Protótipo Inicial do Projeto usando o Simulador Wokwi (sprint 1)
 
-&nbsp;&nbsp;&nbsp;&nbsp;Neste primeiro protótipo, desenvolveu-se o protótipo da solução de monitoramento baseada em IoT proposta. Essa prototipação foi realizada utilizando o ESP32, com a implementação de sensores de temperatura e de distância (ultrassom), por meio do simulador Wokwi, o que permitiu a validação inicial das funcionalidades essenciais do projeto antes da efetiva implementação física. As informações coletadas pelos sensores serão utilizadas para alertar sobre potenciais falhas ou condições adversas nas máquinas monitoradas.
+&nbsp;&nbsp;&nbsp;&nbsp;Neste primeiro protótipo, desenvolveu-se o protótipo da solução de monitoramento baseada em IoT proposta. Essa prototipação foi realizada utilizando o ESP32, com a implementação de sensores de temperatura e de distância (Ultrassônico), por meio do simulador Wokwi, o que permitiu a validação inicial das funcionalidades essenciais do projeto antes da efetiva implementação física. As informações coletadas pelos sensores serão utilizadas para alertar sobre potenciais falhas ou condições adversas nas máquinas monitoradas.
 
 &nbsp;&nbsp;&nbsp;&nbsp;A imagem do protótipo desenvolvido no simulador Wokwi está apresentada a seguir, ilustrando a disposição dos componentes e a arquitetura do sistema. O acesso ao protótipo no simulador Wokwi também pode ser realizado por meio [desse *link*](https://wokwi.com/projects/412588137928217601).
 
 <div align="center">
-<sub>Figura X - Protótipo sprint 1 desenvolvido no Wokwi </sub><br>
+<sub>Figura 19 - Protótipo sprint 1 desenvolvido no Wokwi </sub><br>
 <a href="https://wokwi.com/projects/412588137928217601" target="_blank">
 <img src="../assets/printWokwi_sprint1.png" alt="Protótipo desenvolvido no Wokwi" />
 </a><br>
@@ -855,7 +874,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 &nbsp;&nbsp;&nbsp;&nbsp;A tabela a seguir apresenta uma descrição detalhada dos blocos funcionais do protótipo, especificando os componentes de entrada e saída, as condições de leitura e o comportamento esperado do sistema. O protótipo utiliza um sensor de temperatura DHT22 para monitorar as condições ambientais, LEDs para indicar estados do sistema e um botão de pressão para controle de liga/desliga. A interação entre esses componentes permite tanto a leitura precisa da temperatura quanto a sinalização de falhas, como a incapacidade de leitura, e condições críticas, como temperaturas elevadas.
 
 <div align="center">
-<sub>Tabela X - Blocos funcionais do protótipo da Sprint 1 </sub> <br>
+<sub>Tabela 5 - Blocos funcionais do protótipo da Sprint 1 </sub> <br>
 
 **#** | **Bloco** | **Componente de entrada** | **Leitura da entrada** | **Componente de saída** | **Leitura da saída** | **Descrição**
 |----------|----------|----------|----------|----------|----------|----------|
@@ -924,7 +943,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 &nbsp;&nbsp;&nbsp;&nbsp; O dispositivo abaixo permite ao usuário obeservar,por meio do display lcd,  o estado da prensa, se está ligada ou desligada, bem como o tempo de uso do óleo.
 
 <div align="center">
-<sub>Figura X - Protótipo físico IoT prensa </sub><br>
+<sub>Figura 20 - Protótipo físico IoT prensa </sub><br>
 <img src="../assets/prototipoFisicoPrensa.jpeg" alt="Protótipo físico prensa" width="70%"/>
 </a><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
@@ -934,7 +953,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 &nbsp;&nbsp;&nbsp;&nbsp; O dashboard da prensa permite ao usuário compreender o estado no qual a prensa se encontra, sem precisar se deslocar até o local. Nele é possível observar se a máquina está ligada ou não, e se ele precisa realizar a troca de óleo ou não. O dashboard possibilita também registrar se o óleo foi trocado, resetando o tempo de uso. O dashboard conta também com um gráfico que registra a variação da distância da prensa ao longo do tempo.
 
 <div align="center">
-<sub>Figura X - Dashboard prensa </sub><br>
+<sub>Figura 21 - Dashboard prensa </sub><br>
 <img src="../assets/dashboardPrensa.jpg" alt="Dashboard prensa" width="70%"/>
 </a><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
@@ -951,7 +970,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 &nbsp;&nbsp;&nbsp;&nbsp; O dispositivo IoT abaixo permite ao usuário observar, por meio do display lcd, a temperatura registrada pelo compressor, bem como o tempo de uso do óleo.
 
 <div align="center">
-<sub>Figura X - Protótipo físico IoT compressor </sub><br>
+<sub>Figura 22 - Protótipo físico IoT compressor </sub><br>
 <img src="../assets/prototipoFisicoCompressor.jpeg" alt="Protótipo físico compressor" width="70%"/>
 </a><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
@@ -961,7 +980,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 &nbsp;&nbsp;&nbsp;&nbsp; O dashboard do compressor permite ao usuário compreender o estado no qual a ele se encontra, sem precisar se deslocar até o local. Nele é possível observar se a máquina está ligada ou não e se ele precisa realizar a troca de óleo ou não. O dashboard possibilita também registrar se o óleo foi trocado, resetando o tempo de uso e possui um gráfico da variação da temperuatura ao longo do tempo.
 
 <div align="center">
-<sub>Figura X - Dashboard compressor </sub><br>
+<sub>Figura 23 - Dashboard compressor </sub><br>
 <img src="../assets/dashboardCompressor.jpeg" alt="Dashboard compressor" width="85%"/>
 </a><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
