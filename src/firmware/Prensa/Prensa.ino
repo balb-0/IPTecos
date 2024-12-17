@@ -119,6 +119,14 @@ class DisplayLCD {
       displayLCD.print(" s");
     }
 
+    void exibirTrocaOleo() {
+      displayLCD.clear();
+      displayLCD.setCursor(0, 0);
+      displayLCD.print("Troca de Óleo");
+      displayLCD.setCursor(0, 1);
+      displayLCD.print("Realizada!");
+    }
+
     // Exibe um erro qualquer ao exibir a mensagem
     void exibirErro() {
       displayLCD.clear();
@@ -174,7 +182,7 @@ class DispositivoPrensa {
       _tempoInicial = millis();
       _tempoUsoOleo = 0;
       botaoUbidots = false;
-      Serial.println("Troca de óleo registrada!");
+      display.exibirTrocaOleo();
     }
 
     // Verifica ambos os botões, para o caso de serem apertados

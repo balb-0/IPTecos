@@ -170,10 +170,10 @@ private:
 
 public:
   // Inicia o sensor
-  void iniciar() {
+  bool iniciar() {
     sensor.begin();
     if (!sensor.begin()) {
-      Serial.println("Erro ao iniciar sensor de temperatura!");  // Imprime um erro caso o sensor não inicie
+      return false;  // Imprime um erro caso o sensor não inicie
     }
   }
 
@@ -182,8 +182,7 @@ public:
     // Mede a temperatura
     float temperatura = sensor.temp();
     if (isnan(temperatura)) {
-      Serial.println("Erro ao ler temperatura!");
-      return ultimaTemperatura;
+      return 0;
     }
     ultimaTemperatura = temperatura;
     return temperatura;
@@ -221,11 +220,32 @@ public:
     displayLCD.print(" s");
   }
 
-  // Exibe um erro qualquer
-  void exibirErro() {
+  void exibirTrocaOleo() {
     displayLCD.clear();
-    displayLCD.setCursor(0, 1);
-    displayLCD.print("Erro no sensor!");
+    displayLCD.setCursor(0, 0);
+    displayLCD.print("Troca de Oleo");
+    displayLCD.setCursor(2, 1);
+    displayLCD.print("Realizada!");
+  }
+
+  // Exibe um erro qualquer
+  void exibirErro(uint8_t codigoErro) {
+    switch (codigoErro) {
+      case 1:
+        displayLCD.clear();
+        displayLCD.setCursor(0, 0);
+        displayLCD.print("Erro ao iniciar sensor");
+        displayLCD.setCursor(0, 1);
+        displayLCD.print("de temperatura");
+        break;
+      case 2:
+        displayLCD.clear();
+        displayLCD.setCursor(2, 0);
+        displayLCD.print("Erro ao ler");
+        displayLCD.setCursor(2, 1);
+        displayLCD.print("temperatura");
+        break;
+    }
   }
 };
 
@@ -293,7 +313,7 @@ private:
       _trocouUmaVez = true;
       _trocaOleoNecessaria = false;
       digitalWrite(_pinLEDAmarelo, LOW);
-      Serial.println("Troca de óleo realizada.");
+      display.exibirTrocaOleo();
     }
   }
 
@@ -333,6 +353,11 @@ public:
     // Inicializa os sensores
     sensorVibracao.iniciar();
     sensorTemperatura.iniciar();
+
+    if (!sensorTemperatura.iniciar()) {
+      display.exibirErro(0);
+    };
+
     // Inicializa o display LCD
     display.iniciar();
     // Inicializa o ubidots
@@ -369,7 +394,7 @@ public:
           display.exibirTempoUsoOleo(_tempoUsoOleo);
         }
       } else {
-        display.exibirErro();  // Exibe mensagem de erro caso não seja possível realizar alguma leitura
+        display.exibirErro(1);  // Exibe mensagem de erro caso não seja possível realizar alguma leitura
       }
 
       if (_estadoCompressor) {
@@ -398,10 +423,8 @@ public:
   }
 };
 
-
 // Instância do compressor
-DispositivoCompressor dispositivo(21, 22, 25, 18, 17, 5, 23);
-
+DispositivoCompressor dispositivo(21, 22, 33, 16, 18, 17, 32);
 
 // Inicia o dispositivo
 void setup() {
