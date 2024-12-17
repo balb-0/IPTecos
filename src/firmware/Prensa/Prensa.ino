@@ -119,12 +119,30 @@ class DisplayLCD {
       displayLCD.print(" s");
     }
 
+<<<<<<< Updated upstream
     // Exibe um erro qualquer ao exibir a mensagem
     void exibirErro() {
       displayLCD.clear();
       displayLCD.setCursor(0, 1);
       displayLCD.print("Erro no sensor!");
     }
+=======
+  // Exibe a confirmação de que a troca de óleo foi realizada
+  void exibirTrocaOleo() {
+    displayLCD.clear(); // Limpa o display
+    displayLCD.setCursor(0, 0); // Posiciona o cursor na linha 0, coluna 0
+    displayLCD.print("Troca de Oleo"); // Exibe a mensagem principal
+    displayLCD.setCursor(0, 1); // Posiciona o cursor na linha 1, coluna 0
+    displayLCD.print("Realizada!"); // Exibe a confirmação da ação
+  }
+
+  // Exibe uma mensagem de erro no sensor no display
+  void exibirErro() {
+    displayLCD.clear(); // Limpa o display
+    displayLCD.setCursor(0, 1); // Posiciona o cursor na linha 1, coluna 0
+    displayLCD.print("Erro no sensor!"); // Exibe a mensagem de erro
+  }
+>>>>>>> Stashed changes
 };
 
 // Classe do dispositivo IoT
@@ -141,6 +159,7 @@ class DispositivoPrensa {
     bool _mostrarTempoUsoOleo = true;
     bool _estadoPrensa;
 
+<<<<<<< Updated upstream
     // Atualiza todos os LEDs conforme a funcionalidade
     void _atualizarLEDs() {
       digitalWrite(_pinLEDVermelho, !_estadoPrensa);
@@ -154,6 +173,100 @@ class DispositivoPrensa {
         _tempoUsoOleo = millis() - _tempoInicial;
       }
     }
+=======
+  // Pinos físicos conectados aos LEDs e botão
+  uint8_t _pinLEDVerde, _pinLEDVermelho, _pinLEDAmarelo, _pinBotao;
+
+  // Variáveis de tempo para controle de ciclos e verificações
+  unsigned long _tempoInicial, _tempoUsoOleo, _tempoUltimaAtualizacaoLCD, _tempoUltimaExibicaoDisplay, _tempoTotal;
+  const unsigned long _tempoLimiteUsoOleo = 30000; // Tempo limite de uso do óleo (em ms)
+  const unsigned long _tempoExibicaoLCD = 2000; // Intervalo de atualização do display (em ms)
+  bool _mostrarTempoUsoOleo = true; // Flag para alternar exibição do tempo de uso do óleo
+  bool _estadoPrensa = true; // Estado atual da prensa (ligada/desligada)
+
+  // Variáveis auxiliares para controle de medições
+  unsigned long tempoUltimaMedidaDistancia = 0; // Armazena o tempo da última medição
+  unsigned long tempoUltimaVerificacao = 0; // Armazena o tempo da última verificação do estado
+  float ultimaDistancia = 0; // Última distância medida
+
+  // Atualiza o estado dos LEDs com base no funcionamento da prensa e no uso do óleo
+  void _atualizarLEDs() {
+    digitalWrite(_pinLEDVermelho, !_estadoPrensa); // Acende o LED vermelho se a prensa estiver desligada
+    digitalWrite(_pinLEDVerde, _estadoPrensa); // Acende o LED verde se a prensa estiver ligada
+    digitalWrite(_pinLEDAmarelo, _tempoUsoOleo >= _tempoLimiteUsoOleo); // Acende o LED amarelo se o uso do óleo ultrapassar o limite
+  }
+
+  // Calcula o tempo de uso do óleo enquanto a prensa está ligada
+  void _calcularTempoUsoOleo() {
+    if (_estadoPrensa) {
+      _tempoUsoOleo = millis() - _tempoInicial; // Tempo atual menos o tempo inicial
+    }
+  }
+
+  // Calcula o tempo total em que a prensa permaneceu ligada
+  void _calcularTempoTotal() {
+    static unsigned long _ultimoRegistroTempo = 0; // Armazena o tempo da última verificação
+    if (_estadoPrensa) {
+      unsigned long agora = millis(); // Tempo atual
+      _tempoTotal += (agora - _ultimoRegistroTempo); // Adiciona o tempo decorrido ao total
+    }
+    _ultimoRegistroTempo = millis(); // Atualiza o tempo da última verificação
+  }
+
+  // Registra a troca de óleo e reseta os contadores necessários
+  void _registrarTrocaOleo() {
+    _tempoInicial = millis(); // Atualiza o tempo inicial de uso do óleo
+    _tempoUsoOleo = 0; // Reseta o tempo de uso do óleo
+    botaoUbidots = false; // Reseta o estado do botão
+    display.exibirTrocaOleo(); // Exibe a mensagem de confirmação no display
+  }
+
+  // Verifica o estado do botão físico e virtual, acionando a troca de óleo
+  void _verificarBotao() {
+    if (digitalRead(_pinBotao) == HIGH || botaoUbidots) { // Verifica se o botão físico ou o botão virtual foi pressionado
+      _registrarTrocaOleo(); // Registra a troca de óleo
+    }
+  }
+
+  // Verifica o estado da prensa com base na movimentação do pistão
+  void _verificarEstadoPrensa() {
+      static const float LIMIAR_MOVIMENTO = 2.0; // Limiar de movimento em cm
+      static const int NUM_AMOSTRAS_MEDIA = 5;  // Número de amostras para a média móvel
+      static float ultimasMedidas[NUM_AMOSTRAS_MEDIA] = {0}; // Histórico de medidas
+      static int indiceMedidaAtual = 0; // Índice para armazenar as novas medidas
+
+      unsigned long tempoAtual = millis(); // Captura o tempo atual
+      float distanciaAtual = sensor.medirDistancia(); // Realiza a medição da distância atual
+
+      // Atualiza a janela de média móvel
+      ultimasMedidas[indiceMedidaAtual] = distanciaAtual;
+      indiceMedidaAtual = (indiceMedidaAtual + 1) % NUM_AMOSTRAS_MEDIA; // Atualiza índice circular
+
+      // Calcula a média das últimas medidas
+      float soma = 0;
+      for (int i = 0; i < NUM_AMOSTRAS_MEDIA; i++) {
+          soma += ultimasMedidas[i];
+      }
+      float mediaDistancia = soma / NUM_AMOSTRAS_MEDIA;
+
+      // Verifica se houve movimentação significativa
+      if (_estadoPrensa) {
+          // Desliga se a distância média permanecer inalterada por tempo prolongado
+          if (fabs(mediaDistancia - ultimaDistancia) < LIMIAR_MOVIMENTO &&
+              tempoAtual - tempoUltimaVerificacao >= 30000) {
+              tempoUltimaVerificacao = tempoAtual;
+              _estadoPrensa = false; // Desliga a prensa por inatividade
+          }
+      } else {
+          // Religa se houver movimentação consistente do pistão
+          if (fabs(mediaDistancia - ultimaDistancia) >= LIMIAR_MOVIMENTO) {
+              _estadoPrensa = true; // Religa a prensa
+          }
+      }
+
+      ultimaDistancia = mediaDistancia; // Atualiza a última distância média
+  }
+>>>>>>> Stashed changes
 
     // Calcula o tempo total em que a prensa esteve ligada
     void _calcularTempoTotal() {
@@ -249,6 +362,38 @@ class DispositivoPrensa {
       Serial.print(_tempoTotal / 1000);
       Serial.println(" segundos");
     }
+<<<<<<< Updated upstream
+=======
+
+    // Publica as variáveis para a plataforma Ubidots
+    ubidots.publicar(DISTANCIA, distancia); // Publica a distância medida
+    ubidots.publicar(ESTADO_PRENSA, _estadoPrensa); // Publica o estado da prensa (ligada/desligada)
+
+    // Publica alerta de troca de óleo caso o tempo de uso atinja o limite
+    if (_tempoUsoOleo >= _tempoLimiteUsoOleo) {
+      ubidots.publicar(ALERTA_TROCA_OLEO, 1); // Publica alerta de troca de óleo
+    } else {
+      ubidots.publicar(ALERTA_TROCA_OLEO, 0); // Publica valor normal (sem alerta)
+    }
+
+    _verificarEstadoPrensa(); // Verifica o estado da prensa e movimentação do pistão
+
+    // Atualiza os contadores de tempo
+    _calcularTempoUsoOleo(); // Calcula o tempo de uso do óleo
+    _calcularTempoTotal(); // Calcula o tempo total em que a prensa esteve ligada
+
+    _verificarBotao(); // Verifica se o botão físico ou virtual foi pressionado
+
+    _atualizarLEDs(); // Atualiza o estado dos LEDs conforme a lógica definida
+
+    // Exibe o tempo total de funcionamento da prensa no monitor serial
+    Serial.print("Tempo total ligado: ");
+    Serial.print(_tempoTotal / 1000); // Converte o tempo total para segundos
+    Serial.println(" segundos");
+
+    ubidots.publicar(_tempoTotal, tempo_total_operacao_g03)
+  }
+>>>>>>> Stashed changes
 };
 
 

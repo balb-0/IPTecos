@@ -1252,6 +1252,8 @@ Concluindo, essa seção demonstrou, por meio de diagramas UML e procedimentos d
 _Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
 Também inclua figuras da versão final do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
 
+
+
 ### 3.4.6. Testes de Usabilidade 
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os testes de usabilidade foram realizados no INTELI, localizado em São Paulo, SP, no dia 2 de dezembro de 2024. O objetivo principal foi validar a funcionalidade da aplicação IoT para monitoramento de vibração, contemplando dois cenários de uso: o monitoramento de vibração em um compressor e em uma prensa. O público presente incluiu orientadores, professores e alunos das turmas 11 e 12, que participaram ativamente do processo, oferecendo observações e feedback durante o experimento.  
