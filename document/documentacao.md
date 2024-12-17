@@ -703,36 +703,39 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 &nbsp;&nbsp;&nbsp;&nbsp;Essas especificações asseguram que o sistema fornecerá informações precisas e oportunas para os operadores, ao mesmo tempo em que mantém os dados protegidos e a operação dos equipamentos monitorada sob condições seguras. A implementação adequada desses requisitos contribuirá para um ambiente de trabalho mais seguro e facilitará a análise de dados e auditorias futuras, além de garantir a continuidade e integridade dos processos de monitoramento e manutenção.
 
 
-### 3.3.2. Requisitos Não Funcionais (sprint 2)	
 
-&nbsp;&nbsp;&nbsp;&nbsp;Os requisitos não funcionais são restrições aplicadas aos requisitos funcionais, ou seja, são limitações sobre os serviços ou funções oferecidos pelo sistema, incluindo restrições de tempo e processos de desenvolvimento, geralmente impostas por normas. Nos requisitos abaixo, utilizamos a norma ISO 25010, que define a qualidade essencial para todos os sistemas. Essa norma especifica oito características necessárias para um software de qualidade:
+### 3.3.2. Requisitos Não Funcionais
 
-- **Adequação Funcional**: Funcionalidades oferecidas pelo software que permitem ao usuário realizar suas tarefas.
-- **Eficiência**: Capacidade do software de fornecer recursos adequados para assegurar um desempenho apropriado.
-- **Compatibilidade**: Capacidade do produto de compartilhar informações com outros produtos, sistemas ou componentes.
-- **Usabilidade**: Refere-se à acessibilidade do software, considerando aspectos como compreensão, aprendizado e uso, de modo que o usuário atinja seus objetivos com eficiência e satisfação.
-- **Confiabilidade**: Refere-se à capacidade do software de evitar falhas e manter-se em funcionamento mesmo quando estas ocorrem, dentro de um período de tempo determinado.
-- **Segurança**: Capacidade do produto de proteger informações, garantindo um nível adequado de segurança.
-- **Manutenibilidade**: Relaciona-se à facilidade com que o produto pode ser aprimorado, adaptado ou corrigido de forma eficiente.
-- **Portabilidade**: Grau de eficiência com que o software pode ser transferido de um hardware, software ou sistema para outro.
+&nbsp;&nbsp;&nbsp;&nbsp;Os requisitos não funcionais são restrições aplicadas aos requisitos funcionais, ou seja, são limitações sobre os serviços ou funções oferecidos pelo sistema, incluindo restrições de tempo e processos de desenvolvimento, geralmente impostas por normas. Nos requisitos abaixo, utilizamos a norma ISO 25010, que define a qualidade essencial para todos os sistemas. Essa norma especifica oito características necessárias para um software de qualidade:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Nesse contexto, o grupo definiu os requisitos não funcionais do dispositivo *IoT*:
+- **Adequação Funcional**: Funcionalidades oferecidas pelo software que permitem ao usuário realizar suas tarefas.  
+- **Eficiência**: Capacidade do software de fornecer recursos adequados para assegurar um desempenho apropriado.  
+- **Compatibilidade**: Capacidade do produto de compartilhar informações com outros produtos, sistemas ou componentes.  
+- **Usabilidade**: Refere-se à acessibilidade do software, considerando aspectos como compreensão, aprendizado e uso, de modo que o usuário atinja seus objetivos com eficiência e satisfação.  
+- **Confiabilidade**: Refere-se à capacidade do software de evitar falhas e manter-se em funcionamento mesmo quando estas ocorrem, dentro de um período de tempo determinado.  
+- **Segurança**: Capacidade do produto de proteger informações, garantindo um nível adequado de segurança.  
+- **Manutenibilidade**: Relaciona-se à facilidade com que o produto pode ser aprimorado, adaptado ou corrigido de forma eficiente.  
+- **Portabilidade**: Grau de eficiência com que o software pode ser transferido de um hardware, software ou sistema para outro.  
 
-<div align="center">
-<sub>Tabela 2 - Requisitos não funcionais </sub> <br>
+&nbsp;&nbsp;&nbsp;&nbsp;Nesse contexto, o grupo definiu os requisitos não funcionais do dispositivo *IoT*:  
 
-| **RNF#** | **Descrição** | **Aspecto de qualidade** | **Teste**
-|----------|---------------|-----------------------------|----------|
-|RNF01|O manual de instrução deve fornecer imagens claras, visando a acessibilidade e maior entendimento para o parceiro de projeto| Usabilidade | Mostrar o manual para os usuários e avaliar se eles conseguem compreender a forma correta de se utilizar o equipamento.
-| RNF02| A solução deve ser intuitiva, permitindo que os usuários entendam como é feito o monitoramento das máquinas. Assim, facilitando o aprendizado, a acessibilidade e o *User Experience* da interface | Usabilidade |Observar como um novo usuário se comporta e o quão intuitivo é o uso do aparelho.
-| RNF03 | Os dados coletados devem ser mantidos confidenciais e protegidos contra acesso não autorizado e o cuidado com as permissões necessárias para os usuários | Segurança | Realizar testes de invasão para identificar vulnerabilidades de segurança e garantir que os dados sejam mantidos confidenciais.
-| RNF04 | Código-fonte documentado e comentado | Manutenibilidade | Realizar testes do código e identificar possíveis erros na hora de rodar o código
-| RNF05 | O sistema deve estar disponível para monitoramento contínuo durante 99,5% do tempo | Confiabilidade | Monitorar o sistema durante um período de tempo prolongado e registrar os tempos de inatividade
-<br>
-<sup>Fonte: Material produzido pelos autores (2024)</sup>
-</div>
+<div align="center">  
+<sub>Tabela X - Requisitos não funcionais </sub> <br>  
 
-&nbsp;&nbsp;&nbsp;&nbsp; Dessa forma, a definição dos requisitos não funcionais é importante para garantir que nossa solução não apenas funcione, mas também cumpra os padrões de eficiência, compatibilidade, usabilidade, confiabilidade, segurança, manutenibilidade e portabilidade. Esses requisitos são importante para definir a qualidade do sistema, tornando-o mais eficiente.
+| **RNF#** | **Descrição** | **Aspecto de qualidade** | **Teste** |  
+|----------|---------------|-----------------------------|----------|  
+| RNF01 | O manual de instrução deve fornecer imagens claras, visando a acessibilidade e maior entendimento para o parceiro de projeto | Usabilidade | Mostrar o manual para os usuários e avaliar se eles conseguem compreender a forma correta de se utilizar o equipamento. |  
+| RNF02 | A solução deve ser intuitiva, permitindo que os usuários entendam como é feito o monitoramento das máquinas. Assim, facilitando o aprendizado, a acessibilidade e o *User Experience* da interface | Usabilidade | Observar como um novo usuário se comporta e o quão intuitivo é o uso do aparelho. |  
+| RNF03 | O sistema deve garantir integridade e precisão dos dados armazenados | Segurança | Realizar testes para identificar possíveis inconsistências ou erros nos dados durante o processamento e armazenamento. |  
+| RNF04 | Código-fonte documentado e comentado | Manutenibilidade | Realizar testes do código e identificar possíveis erros na hora de rodar o código. |  
+| RNF05 | O sistema deve estar disponível para monitoramento contínuo durante 99,5% do tempo | Confiabilidade | Monitorar o sistema durante um período de tempo prolongado e registrar os tempos de inatividade. |  
+<br>  
+<sup>Fonte: Material produzido pelos autores (2024)</sup>  
+</div>  
+
+&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, a definição dos requisitos não funcionais é importante para garantir que nossa solução não apenas funcione, mas também cumpra os padrões de eficiência, compatibilidade, usabilidade, confiabilidade, segurança, manutenibilidade e portabilidade. Esses requisitos são essenciais para definir a qualidade do sistema, tornando-o mais eficiente.  
+
+
 
 ### 3.3.4. Arquitetura da Solução
 
