@@ -766,14 +766,15 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 <sub>Tabela 3 - Relação Arquitetura x Requisitos Funcionais</sub>
 </div>
 
-| Requisitos Funcionais | Motivação |
-|-----------------------|-----------|
-| **RF01**              | A arquitetura possui sensores de temperatura que realizam leituras em tempo real e enviam os dados para um servidor via MQTT, com exibição através do Ubidots. Isso possibilita a visualização contínua da temperatura no dashboard, atendendo ao requisito de monitoramento em tempo real. |
-| **RF02**              | A arquitetura inclui dispositivos de saída (LEDs) que podem ser ativados quando a temperatura ultrapassa um limite definido, possibilitando alertas visuais conforme necessário. |
-| **RF03**              | A arquitetura é composta por microcontroladores conectados a uma camada de comunicação MQTT e banco de dados Ubidots, permitindo que os dados coletados sejam armazenados e posteriormente enviados ao servidor, atendendo ao requisito de registro e armazenamento dos dados de operação. |
-| **RF04**              | A solução inclui um _dashboard_ que permite a visualização dos dados de operação de forma gráfica e com destaque para alertas, atendendo ao requisito de apresentar o _status_ dos equipamentos. |
-| **RF05**              | O Ubidots oferece a possibilidade de exportação de dados, que pode ser configurada para gerar relatórios de desempenho em formato CSV, satisfazendo o requisito de exportação de relatórios. |
-| **RF06**              | A arquitetura prevê o uso de um _dashboard_ para monitoramento e controle, no qual técnicos autorizados podem ajustar o limite de temperatura e registrar essas mudanças para garantir a rastreabilidade, atendendo ao requisito de configuração de limites por usuários autorizados. |
+
+| **Requisitos Funcionais** | **Motivação** |
+|----------------------------|---------------|
+| **RF01** | A arquitetura possui sensores de temperatura que realizam leituras em tempo real e enviam os dados para um servidor via MQTT, com exibição através do Ubidots. Isso possibilita a visualização contínua da temperatura no dashboard, atendendo ao requisito de monitoramento em tempo real. |
+| **RF02** | A arquitetura inclui dispositivos de saída (LEDs) que podem ser ativados quando a temperatura ultrapassa um limite definido, possibilitando alertas visuais conforme necessário. |
+| **RF03** | A arquitetura é composta por microcontroladores conectados a uma camada de comunicação MQTT e banco de dados Ubidots, permitindo que os dados coletados sejam armazenados e posteriormente enviados ao servidor, atendendo ao requisito de registro e armazenamento dos dados de operação. |
+| **RF04** | A solução inclui um dashboard que permite a visualização dos dados de operação de forma gráfica e com destaque para alertas, atendendo ao requisito de apresentar o status dos equipamentos. |
+| **RF05** | A arquitetura prevê o uso de um dashboard para monitoramento e controle, no qual técnicos autorizados podem ajustar o limite de temperatura e registrar essas mudanças para garantir a rastreabilidade, atendendo ao requisito de configuração de limites por usuários autorizados. |
+
 <div align="center">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
