@@ -33,7 +33,7 @@
 
 ## 1.1 Objetivos
 
-&nbsp;&nbsp;&nbsp;&nbsp;O objetivo geral do IPT é criar um dispositivo de baixo custo capaz de monitorar, de forma contínua e independente da alocação de recursos, as condições dos equipamentos do Laboratório de Processos Metalúrgicos. Os objetivos específicos são: identificar os parâmetros críticos de monitoramento, como temperatura e horas de operação, desenvolver um dispositivo de baixo custo, implementar um sistema de alertas para notificar as equipes de manutenção sobre intervenções necessárias e avaliar a eficiência do dispositivo.
+&nbsp;&nbsp;&nbsp;&nbsp;O objetivo geral do projeto com o IPT é criar dispositivos de baixo custo capaz de monitorar, de forma contínua e independente da alocação de recursos, as condições dos equipamentos do Laboratório de Processos Metalúrgicos (Prensa e compressor). Os objetivos específicos são: identificar os parâmetros críticos de monitoramento, como temperatura, horas de operação, ciclos de funcionamento e necessidade de troca de óleo. Além de implementar um sistema de alertas para notificar as equipes de manutenção sobre intervenções necessárias e avaliar a eficiência do dispositivo.
 
 ## 1.2 Proposta da solução
 
@@ -41,13 +41,13 @@
 
 ## 1.3 Justificativa
 
-&nbsp;&nbsp;&nbsp;&nbsp;Nossa solução propõe um sistema integrado de monitoramento em tempo real dos equipamentos do IPT, permitindo acompanhar variáveis como temperatura e ciclos de operação. Isso facilita a detecção rápida de falhas e a redução de inatividade, melhorando a eficiência operacional. O sistema otimiza a gestão de manutenção, reduzindo custos e evitando paradas prolongadas, garantindo maior estabilidade e continuidade na produção. Um diferencial da nossa solução é o fato de estar diretamente integrada com o sistema do IPT facilitando significativamente a implementação real do projeto.
+&nbsp;&nbsp;&nbsp;&nbsp;Nossa solução propõe um sistema integrado de monitoramento em tempo real dos equipamentos do IPT, permitindo acompanhar variáveis como temperatura, ciclos de operação, tempo de funcionamento e necessidade de troca de óleo. Isso facilita a detecção rápida de falhas e a redução de inatividade, melhorando a eficiência operacional. O sistema otimiza a gestão de manutenção, reduzindo custos e evitando paradas prolongadas, garantindo maior estabilidade e continuidade na produção. Um diferencial da nossa solução é o fato de ser facilmente integrada com o sistema do IPT facilitando significativamente a implementação real do projeto.
 
 # <a name="c2"></a>2. Metodologia (sprint 3)
 &nbsp;&nbsp;&nbsp;&nbsp;A metodologia RM-ODP (Reference Model for Open Distributed Processing) é uma referência amplamente usada no desenvolvimento de sistemas distribuídos. Ela organiza o processo em diferentes perspectivas, ou "visões", que ajudam a tratar questões complexas de forma mais clara e estruturada. Para o projeto IoT desenvolvido no IPT, utilizamos as etapas dessa metodologia para garantir que o sistema atenda aos objetivos da organização e funcione de maneira eficiente e confiável.
 
 <div align="center">
-<sub>Figura X - Metodologia</sub><br>
+<sub>Figura 1 - Metodologia</sub><br>
 <img src="../assets/metodologia.png" width="80%" ><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -88,7 +88,7 @@ Por fim, escolhemos as ferramentas e tecnologias que seriam usadas para implemen
 &nbsp;&nbsp;&nbsp;&nbsp;Para melhor compreensão do contexto da indúdria foi realizada uma análise das 5 forças de Porter:</p>
 
 <div align="center">
-<sub><a name="f"></a>Figura X - 5 forças de porter IPT</sub>
+<sub><a name="f"></a>Figura 2 - 5 forças de porter IPT</sub>
 <img src="../assets/5_forcas_IPT.png" width="100%" alt="Foto 5 forças de porter IPT"/>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -111,7 +111,7 @@ Por fim, escolhemos as ferramentas e tecnologias que seriam usadas para implemen
 &nbsp;&nbsp;&nbsp;&nbsp;A matriz SWOT é uma ferramenta de análises de mercado utilizada para identificar e analisar as forças (Strengths), fraquezas (Weaknesses), oportunidades (Opportunities) e ameaças (Threats) de uma empresa ou projeto. O objetivo dessa análise é oferecer uma visão clara e agrangente das condições internas e externas que podem impactar no desenvolvimento de um projeto e no desempenho da empresa, o que ajuda na formulação de estratégias eficientes para alcançar os objetivos empresariais.
 
 <div align="center">
-<sub>Figura X - Matriz Swot</sub><br>
+<sub>Figura 3 - Matriz Swot</sub><br>
 <img src="../assets/matriz_swot.png" width="80%" ><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -192,7 +192,7 @@ Além desses, outros indicadores de sucesso incluem a satisfação dos operadore
 
 &nbsp;&nbsp;&nbsp;&nbsp;O objetivo do Value Proposition Canvas é garantir que a solução desenvolvida esteja diretamente conectada às dores e necessidades do cliente, oferecendo um valor claro e relevante. Ele ajuda a identificar se a proposta de valor realmente faz sentido para o cliente, focado em entregar uma solução que resolva seus problemas e maximize os benefícios desejados.
 <div align="center">
-<sub>Figura X - Value Proposition Canvas</sub><br>
+<sub>Figura 4 - Value Proposition Canvas</sub><br>
 <img src="../assets/ValuePropositionCanvas.png" width="80%" ><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -255,7 +255,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 #### Matriz de Riscos
 
 <div align="center">
-<sub>Figura X - Matriz de Riscos </sub><br>
+<sub>Figura 5 - Matriz de Riscos </sub><br>
 <img src="../assets/matriz_de_riscos.png" width="90%" ><br>
 <sup>Fonte: Os autores (2024)</sup>
 </div>
@@ -293,7 +293,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 <br>
 
 <div align="center">
-<sub>Figura X - Matriz de Oportunidades </sub><br>
+<sub>Figura 6 - Matriz de Oportunidades </sub><br>
 <img src="../assets/matriz_de_oportunidades.png" width="90%" ><br>
 <sup>Fonte: Os autores (2024)</sup>
 </div>
@@ -384,7 +384,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 &nbsp;&nbsp;&nbsp;&nbsp;O Bill of material (_BOM_) é um processo utilizado por empresas para estimar o valor do desenvolvimento de um produto. Isso auxilia a empresa a garantir uma previsibilidade de custos de produção, os possíveis fornecedores e como gerir os gastos da produção sem que ultrapassem, de forma prejudicial, os valores estimados. A seguir, está listado o _BOM_ inicial do projeto, tendo em vista cada o valor unitário. Assim, a figura evicendia todos os materiais necessários para desenvolver o protótipo da solução IoT para o IPT.
 
 <div align="center">
-<sub>Figura X - Bill of Material - Compressor (BOM) </sub><br>
+<sub>Figura 7 - Bill of Material - Compressor (BOM) </sub><br>
 <img src="../assets/bom_compressor.jpg" width="80%" ><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -441,7 +441,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 
 <div align="center">
-<sub>Figura X - Bill of Material - Prensa (BOM) </sub><br>
+<sub>Figura 8 - Bill of Material - Prensa (BOM) </sub><br>
 <img src="../assets/bom_prensa.png" width="80%" ><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -495,7 +495,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 &nbsp;&nbsp;&nbsp;&nbsp;Com isso, nós desenvolvemos duas personas para a problemática trazida pelo IPT, pautando as informações delas no TAPI, na apresentação institucional e no *kickoff*.
 
 <div align="center">
-<sub><a name="f"></a>Figura X- Persona 1 - Alana</sub></br>
+<sub><a name="f"></a>Figura 9 - Persona 1 - Alana</sub></br>
 <img src="../assets/Persona_Alana_Martisn.png" width="70%" alt="Foto Persona Alana"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -504,7 +504,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 &nbsp;&nbsp;&nbsp;&nbsp;A imagem acima apresenta a persona Alana Martins, uma engenheira mineral brasileira de 29 anos, doutorada, casada e atuante como pesquisadora. Alana combina um perfil racional e criativo, o que a torna habilidosa na resolução de problemas técnicos e na busca por soluções inovadoras, especialmente em áreas como IoT e computação. Comunicativa e colaborativa, ela valoriza o trabalho em equipe, mas se mostra impaciente com processos que retardem os resultados, principalmente em projetos complexos. Seu principal objetivo é garantir a integridade e o funcionamento contínuo das máquinas de laboratório, com um foco específico em manutenção preventiva e monitoramento em tempo real. Fora do ambiente de trabalho, Alana busca equilíbrio entre vida pessoal e profissional, dedicando-se a hobbies como leitura de ficção científica, ioga e jogos de tabuleiro. Para facilitar seu trabalho, ela precisa de um sistema de monitoramento que forneça dados em tempo real e um dashboard intuitivo. Ela também enxerga oportunidades para integrar dados de IoT com outros setores, o que poderia ampliar seu conhecimento e contribuir com novas descobertas.
 
 <div align="center">
-<sub><a name="f"></a>Figura X- Persona 2 - Pablo</sub></br>
+<sub><a name="f"></a>Figura 10 - Persona 2 - Pablo</sub></br>
 <img src="../assets/persona_pablo_maia.png" width="70%" alt="Foto Persona Alana"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -515,14 +515,14 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 &nbsp;&nbsp;&nbsp;&nbsp;Para um entender de forma mais profunda o comportamento, as necessidades, os pensamentos e os sentimentos da persona, foi desenvolvido um mapa de empatia. Esse mapa serve para desenvolvimento do projeto com o pensamento no lugar do usuário, permitindo que se compreenda melhor como ele enxerga o mundo, quais são suas dores, expectativas e motivações.</br>
 
 <div align="center">
-<sub><a name="f"></a>Figura X- Mapa de empatia - Alana</sub></br>
+<sub><a name="f"></a>Figura 11 - Mapa de empatia - Alana</sub></br>
 <img src="../assets/Alana_MapEmpatia.png" width="70%" alt="Mapa Empatia Alana"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 <p>
 
 <div align="center">
-<sub><a name="f"></a>Figura X- Mapa de empatia - Pablo</sub></br>
+<sub><a name="f"></a>Figura 12 - Mapa de empatia - Pablo</sub></br>
 <img src="../assets/mapa_de_empatia_pablo_maia.png" width="70%" alt="Mapa Empatia Pablo"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -537,7 +537,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 &nbsp;&nbsp;&nbsp;&nbsp;Alana Martins é uma pesquisadora do IPT, responsável por monitorar o funcionamento de um compressor, garantindo que ele opere de maneira contínua e sem falhas. Ela precisa verificar regularmente o desempenho do equipamento e quando necessário, agendar revisões preventivas. Alana espera contar com um sistema que permita o monitoramento constante do compressor, tornando o processo mais ágil e confiável, e reduzindo as chances de falhas inesperadas. Seu objetivo é ter uma solução eficiente que ofereça informações em tempo real, permita ajustes rápidos e facilite a manutenção preventiva.
 
 <div align="center">
-<sub>Figura X - Jornada do usuário - Persona 1 </sub><br>
+<sub>Figura 13 - Jornada do usuário - Persona 1 </sub><br>
 <img src="../assets/jornada_do_usuario_alana.jpg" width="70%" alt="Mapa Jornada Alana"><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -575,7 +575,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 &nbsp;&nbsp;&nbsp;&nbsp;Pablo Maia é um profissional que precisa monitorar o estado das máquinas no laboratório para garantir que estejam operando corretamente. Ele deseja um sistema que permita acessar rapidamente informações sobre o funcionamento das máquinas, identificando indicadores e recebendo alertas de manutenção. Pablo espera que o sistema seja fácil de usar e intuitivo, permitindo que ele compreenda o estado de cada máquina com agilidade e receba notificações sempre que houver necessidade de manutenção. Sua prioridade é uma solução eficiente que o ajude a agir rapidamente para evitar problemas maiores e garanta a operação contínua das máquinas.
 
 <div align="center">
-<sub><a name="f"></a>Figura X - Mapa de jornada - Pablo</sub></br>
+<sub><a name="f"></a>Figura 14 - Mapa de jornada - Pablo</sub></br>
 <img src="..\assets\jornada_do_usuario_pablo.png" width="70%" alt="Mapa Jornada Pablo"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -627,7 +627,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 
 
 <div align="center">
-<sub><a name="f"></a>Figura X - Storyboard - Alana Martins</sub></br>
+<sub><a name="f"></a>Figura 15 - Storyboard - Alana Martins</sub></br>
 <img src="../assets/storyboard_alana.png" width="70%" alt="Storyboard Alana"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -641,7 +641,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 - **6.**&nbsp; Alana volta ao seu trabalho.
 
 <div align="center">
-<sub><a name="f"></a>Figura X - Storyboard - Pablo Maia</sub></br>
+<sub><a name="f"></a>Figura 16 - Storyboard - Pablo Maia</sub></br>
 <img src="../assets/storyboard_pablo.png" width="70%" alt="Storyboard Pablo"/></br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -670,7 +670,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 &nbsp;&nbsp;&nbsp;&nbsp;Os requisitos funcionais definidos para o sistema de monitoramento de equipamentos atendem diretamente às necessidades do parceiro (IPT) e garantem a segurança e eficiência operacionais. Cada requisito foi elaborado considerando não apenas a funcionalidade básica, como monitoramento em tempo real e geração de alertas, mas também protocolos de segurança que detalham ações específicas em situações críticas e controle rigoroso de acesso, assim os requisitos funcionais são detalhados na tabela abaixo.
 
 <div align="center">
-<sub>Tabela X - Requisitos Funcionais </sub><br>
+<sub>Tabela 1 - Requisitos Funcionais </sub><br>
 
 | **RF#** | **Descrição** | **Regra de Negócio** | **Ações Previstas** |
 |----------|--------------|----------------------|----------------------|
@@ -705,7 +705,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 &nbsp;&nbsp;&nbsp;&nbsp;Nesse contexto, o grupo definiu os requisitos não funcionais do dispositivo *IoT*:
 
 <div align="center">
-<sub>Tabela X - Requisitos não funcionais </sub> <br>
+<sub>Tabela 2 - Requisitos não funcionais </sub> <br>
 
 | **RNF#** | **Descrição** | **Aspecto de qualidade** | **Teste**
 |----------|---------------|-----------------------------|----------|
@@ -725,7 +725,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 &nbsp;&nbsp;&nbsp;&nbsp;A arquitetura de solução define a estrutura e a organização dos componentes de um sistema para atender aos requisitos de um projeto. No contexto atual, em que se desenvolveu dois dispositivo IoT para monitoramento de máquinas, a arquitetura de solução especifica os elementos essenciais para capturar, processar e transmitir dados das máquinas monitoradas até um _dashboard_ remoto. Essa estrutura permite uma comunicação eficiente entre os sensores, microcontroladores e sistemas de comunicação, garantindo que as informações das máquinas sejam coletadas em tempo real, transmitidas via protocolo MQTT e apresentadas ao usuário final em uma interface intuitiva. Dessa forma, a arquitetura visa não só monitorar as condições das máquinas, mas também facilitar intervenções rápidas e embasadas quando necessário.
 
 <div align="center">
-<sub>Figura X - Arquitetura de Solução</sub>
+<sub>Figura 17 - Arquitetura de Solução</sub>
 <img src="../assets/arquitetura.png">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -749,7 +749,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 &nbsp;&nbsp;&nbsp;&nbsp;A arquitetura da solução foi projetada para atender a uma série de requisitos funcionais e não funcionais que garantem o desempenho, a usabilidade e a segurança do sistema de monitoramento. Para detalhar essa relação entre os requisitos e a estrutura técnica, foram criadas tabelas que associam cada componente arquitetural aos objetivos específicos do sistema. Essas tabelas ajudam a evidenciar como cada elemento da arquitetura contribui para alcançar os objetivos do projeto, garantindo tanto a funcionalidade esperada quanto a confiabilidade e a facilidade de uso da solução.
 
 <div align="center">
-<sub>Tabela X - Relação Arquitetura x Requisitos Funcionais</sub>
+<sub>Tabela 3 - Relação Arquitetura x Requisitos Funcionais</sub>
 </div>
 
 | Requisitos Funcionais | Motivação |
@@ -767,7 +767,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 <br>
 
 <div align="center">
-<sub>Tabela X - Relação Arquitetura x Requisitos Não Funcionais</sub>
+<sub>Tabela 4 - Relação Arquitetura x Requisitos Não Funcionais</sub>
 </div>
 
 | Requisitos Não Funcionais | Motivação |
@@ -788,7 +788,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 &nbsp;&nbsp;&nbsp;&nbsp; A arquitetura do protótipo define a estrutura e a organização das tecnologias de um sistema para atender aos requisitos de um projeto. No contexto atual, em que se desenvolveu dois dispositivos IoT para monitoramento de máquinas, a arquitetura do protótipo especifica as tecnologias utilizadas, como os sensores ,microcontroladores e softwares, bem como suas funções dentro do projeto. Construir uma boa arquitetura do protótipo é extremamente importante pois proporciona uma base sólida para o desenvolvimento do projeto, o que por sua vez colabora para que o projeto atenda aos requisitos predefinidos. Dessa forma, a arquitetura do protótipo proporciona uma visão mais clara sobre o projeto IoT desenvolvido para o IPT.
 
 <div align="center">
-<sub>Figura X -  Arquitetura do Protótipo </sub><br>
+<sub>Figura 18 -  Arquitetura do Protótipo </sub><br>
 <img src="../assets/Arquitetura_prototipo.png" width = "100%" alt="Arquitetura do Protótipo" />
 </a><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
@@ -845,12 +845,12 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 ### 3.4.1.Protótipo Inicial do Projeto usando o Simulador Wokwi (sprint 1)
 
-&nbsp;&nbsp;&nbsp;&nbsp;Neste primeiro protótipo, desenvolveu-se o protótipo da solução de monitoramento baseada em IoT proposta. Essa prototipação foi realizada utilizando o ESP32, com a implementação de sensores de temperatura e de distância (ultrassom), por meio do simulador Wokwi, o que permitiu a validação inicial das funcionalidades essenciais do projeto antes da efetiva implementação física. As informações coletadas pelos sensores serão utilizadas para alertar sobre potenciais falhas ou condições adversas nas máquinas monitoradas.
+&nbsp;&nbsp;&nbsp;&nbsp;Neste primeiro protótipo, desenvolveu-se o protótipo da solução de monitoramento baseada em IoT proposta. Essa prototipação foi realizada utilizando o ESP32, com a implementação de sensores de temperatura e de distância (Ultrassônico), por meio do simulador Wokwi, o que permitiu a validação inicial das funcionalidades essenciais do projeto antes da efetiva implementação física. As informações coletadas pelos sensores serão utilizadas para alertar sobre potenciais falhas ou condições adversas nas máquinas monitoradas.
 
 &nbsp;&nbsp;&nbsp;&nbsp;A imagem do protótipo desenvolvido no simulador Wokwi está apresentada a seguir, ilustrando a disposição dos componentes e a arquitetura do sistema. O acesso ao protótipo no simulador Wokwi também pode ser realizado por meio [desse *link*](https://wokwi.com/projects/412588137928217601).
 
 <div align="center">
-<sub>Figura X - Protótipo sprint 1 desenvolvido no Wokwi </sub><br>
+<sub>Figura 19 - Protótipo sprint 1 desenvolvido no Wokwi </sub><br>
 <a href="https://wokwi.com/projects/412588137928217601" target="_blank">
 <img src="../assets/printWokwi_sprint1.png" alt="Protótipo desenvolvido no Wokwi" />
 </a><br>
@@ -860,7 +860,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 &nbsp;&nbsp;&nbsp;&nbsp;A tabela a seguir apresenta uma descrição detalhada dos blocos funcionais do protótipo, especificando os componentes de entrada e saída, as condições de leitura e o comportamento esperado do sistema. O protótipo utiliza um sensor de temperatura DHT22 para monitorar as condições ambientais, LEDs para indicar estados do sistema e um botão de pressão para controle de liga/desliga. A interação entre esses componentes permite tanto a leitura precisa da temperatura quanto a sinalização de falhas, como a incapacidade de leitura, e condições críticas, como temperaturas elevadas.
 
 <div align="center">
-<sub>Tabela X - Blocos funcionais do protótipo da Sprint 1 </sub> <br>
+<sub>Tabela 5 - Blocos funcionais do protótipo da Sprint 1 </sub> <br>
 
 **#** | **Bloco** | **Componente de entrada** | **Leitura da entrada** | **Componente de saída** | **Leitura da saída** | **Descrição**
 |----------|----------|----------|----------|----------|----------|----------|
@@ -929,7 +929,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 &nbsp;&nbsp;&nbsp;&nbsp; O dispositivo abaixo permite ao usuário obeservar,por meio do display lcd,  o estado da prensa, se está ligada ou desligada, bem como o tempo de uso do óleo.
 
 <div align="center">
-<sub>Figura X - Protótipo físico IoT prensa </sub><br>
+<sub>Figura 20 - Protótipo físico IoT prensa </sub><br>
 <img src="../assets/prototipoFisicoPrensa.jpeg" alt="Protótipo físico prensa" width="70%"/>
 </a><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
@@ -939,7 +939,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 &nbsp;&nbsp;&nbsp;&nbsp; O dashboard da prensa permite ao usuário compreender o estado no qual a prensa se encontra, sem precisar se deslocar até o local. Nele é possível observar se a máquina está ligada ou não, e se ele precisa realizar a troca de óleo ou não. O dashboard possibilita também registrar se o óleo foi trocado, resetando o tempo de uso. O dashboard conta também com um gráfico que registra a variação da distância da prensa ao longo do tempo.
 
 <div align="center">
-<sub>Figura X - Dashboard prensa </sub><br>
+<sub>Figura 21 - Dashboard prensa </sub><br>
 <img src="../assets/dashboardPrensa.jpg" alt="Dashboard prensa" width="70%"/>
 </a><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
@@ -956,7 +956,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 &nbsp;&nbsp;&nbsp;&nbsp; O dispositivo IoT abaixo permite ao usuário observar, por meio do display lcd, a temperatura registrada pelo compressor, bem como o tempo de uso do óleo.
 
 <div align="center">
-<sub>Figura X - Protótipo físico IoT compressor </sub><br>
+<sub>Figura 22 - Protótipo físico IoT compressor </sub><br>
 <img src="../assets/prototipoFisicoCompressor.jpeg" alt="Protótipo físico compressor" width="70%"/>
 </a><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
@@ -966,7 +966,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 &nbsp;&nbsp;&nbsp;&nbsp; O dashboard do compressor permite ao usuário compreender o estado no qual a ele se encontra, sem precisar se deslocar até o local. Nele é possível observar se a máquina está ligada ou não e se ele precisa realizar a troca de óleo ou não. O dashboard possibilita também registrar se o óleo foi trocado, resetando o tempo de uso e possui um gráfico da variação da temperuatura ao longo do tempo.
 
 <div align="center">
-<sub>Figura X - Dashboard compressor </sub><br>
+<sub>Figura 23 - Dashboard compressor </sub><br>
 <img src="../assets/dashboardCompressor.jpeg" alt="Dashboard compressor" width="85%"/>
 </a><br>
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
