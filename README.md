@@ -38,6 +38,8 @@ A solução será implementada como um sistema integrado aos equipamentos, funci
 
 
 <a href="https://youtu.be/6CThEFOIjOc" target='_blank'>Link para o vídeo demonstrativo do compressor</a>
+<br>
+<a href="https://www.youtube.com/watch?v=k-xJdSaFIAo" target='_blank'>Link para o vídeo demonstrativo da prensa</a>
 
 
 ## 📁 Estrutura de pastas
