@@ -1282,11 +1282,13 @@ Concluindo, essa seção demonstrou, por meio de diagramas UML e procedimentos d
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os processos descritos abrangem funcionalidades do monitoramento da prensa. O primeiro caso verifica se o dispositivo IoT está ligado, garantindo que o monitoramento possa ser iniciado. Em seguida, há um processo para checar o estado de funcionamento da prensa (ligada ou desligada), permitindo que o operador acompanhe o status em tempo real. Outra funcionalidade importante é a verificação do tempo total que a prensa permaneceu ligada, fornecendo métricas úteis para avaliação do uso e planejamento de manutenções. Além disso, o dispositivo IoT é capaz de notificar o operador tanto por meio do _dashboard_ Ubidots quanto por meio de serviço SMS sobre a necessidade de troca de óleo, com base no tempo de uso acumulado. Essa funcionalidade tem o objetivo de prolongar a vida útil do equipamento e manter sua eficiência. Por fim, há um processo para reiniciar o tempo de uso do óleo após a realização da troca, por meio de um botão específico também localizado no _dashboard_. 
 
+<div align="center">
+<sub>Figura X - Protótipo Final Dispositivo Prensa</sub>
+<img src="../assets/prototipo_final_prensa.jpg">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
 &nbsp;&nbsp;&nbsp;&nbsp;A tabela apresentada reúne os principais processos relacionados ao dispositivo IoT da prensa, proporcionando uma visão clara a respeito das funcionalidades implementadas. Os diagramas UML e vídeos de demonstração complementam a documentação, permitindo uma compreensão detalhada do funcionamento de cada processo.
-
-&nbsp;&nbsp;&nbsp;&nbsp;Com a documentação detalhada dos processos associados aos protótipos finais dos dispositivos IoT para a prensa e o compressor de ar, é possível demonstrar a funcionalidade de cada sistema. A integração entre casos de teste, diagramas UML e vídeos de demonstração permite uma visão abrangente das capacidades implementadas, destacando a eficácia das soluções propostas para atender às necessidades de monitoramento e manutenção das máquinas. Nesse sentido, é possível observar a aplicabilidade prática dos dispositivos, o que proporciona um suporte importante para futuras implementações e aprimoramentos tecnológicos no contexto da supervisão industrial inteligente.
-
-### 3.4.6. Testes de Usabilidade 
 
 #### 3.4.5.2 Protótipo Final do Dispositivo de Monitoramento do Compressor
 
@@ -1302,7 +1304,18 @@ Concluindo, essa seção demonstrou, por meio de diagramas UML e procedimentos d
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os processos documentados abrangem funcionalidades necessárias ao monitoramento do compressor de ar. O primeiro caso verifica se o dispositivo IoT inicializa corretamente, assegurando que o sistema está pronto para operação. Em seguida, há uma funcionalidade que avalia o sensor de vibração, registrando leituras precisas dos valores nos eixos X, Y e Z, o que é fundamental para monitorar o desempenho do compressor. Outra funcionalidade destacada é a verificação do tempo total que o compressor permaneceu ligado, proporcionando métricas úteis para o gerenciamento de uso. Além disso, o dispositivo inclui um sensor de temperatura para monitorar variações térmicas, permitindo a identificação de possíveis anomalias. Complementando esse recurso, há um sistema de alerta de hiperaquecimento que notifica o operador tanto via _dashboard_ Ubidots quanto via serviço SMS sempre que a temperatura ultrapassa limites seguros, evitando danos ao equipamento. Esses processos foram desenvolvidos para oferecer um monitoramento eficiente e integrado, alinhado às necessidades operacionais do compressor de ar.
 
+<div align="center">
+<sub>Figura X - Protótipo Final Dispositivo Compressor</sub>
+<img src="../assets/prototipo_final_compressor (1).jpg">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
 &nbsp;&nbsp;&nbsp;&nbsp;A tabela apresentada resume os processos essenciais do dispositivo IoT para o compressor de ar, destacando as principais funcionalidades e suas aplicações práticas. Os diagramas UML e vídeos de demonstração fornecem suporte visual e prático à documentação, facilitando a compreensão detalhada do sistema e reforçando sua eficiência no monitoramento e manutenção do equipamento.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Com a documentação detalhada dos processos associados aos protótipos finais dos dispositivos IoT para a prensa e o compressor de ar, é possível demonstrar a funcionalidade de cada sistema. A integração entre casos de teste, diagramas UML e vídeos de demonstração permite uma visão abrangente das capacidades implementadas, destacando a eficácia das soluções propostas para atender às necessidades de monitoramento e manutenção das máquinas. Nesse sentido, é possível observar a aplicabilidade prática dos dispositivos, o que proporciona um suporte importante para futuras implementações e aprimoramentos tecnológicos no contexto da supervisão industrial inteligente.
+
+### 3.4.6. Testes de Usabilidade 
+
 
 ### 3.4.6. Testes de Usabilidade
 
