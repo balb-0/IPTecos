@@ -6,7 +6,7 @@
 
 <br>
 
-# Nome do projeto
+# IPTecos
 
 ## IPTecos
 
@@ -37,8 +37,9 @@
 A solução será implementada como um sistema integrado aos equipamentos, funcionando continuamente e coletando dados em tempo real. Esses dados serão transmitidos para uma central de controle, gerando automaticamente alertas e relatórios de manutenção. O sistema terá uma interface amigável para facilitar o acompanhamento pelos técnicos e engenheiros.
 
 
-
-Inclua um link para o vídeo de demonstração do funcionamento de seu projeto (sprint 5)
+<a href="https://youtu.be/6CThEFOIjOc" target='_blank'>Link para o vídeo demonstrativo do compressor</a>
+<br>
+<a href="https://www.youtube.com/watch?v=k-xJdSaFIAo" target='_blank'>Link para o vídeo demonstrativo da prensa</a>
 
 
 ## 📁 Estrutura de pastas
@@ -55,24 +56,23 @@ Dentre os arquivos e pastas presentes na raiz do projeto, definem-se:
 
 ## 🔧 Instalação
 
-Acrescentar as informações necessárias sobre pré-requisitos (IDEs, serviços etc.) e instalação básica do projeto, descrevendo as versões utilizadas.
-
-Posicione aqui um link para o Manual de Instruções. (Link do Template: https://docs.google.com/document/d/1HqNJ_Ex2HnDIw98rVrJIXhpvu9lmujeO/edit) (Sprint 4)
+Link para o manual de instruções:
+<a href="https://drive.google.com/file/d/1WWY6nKuDHp_B_RLZCVzt6AWH0VJqaaJ-/view?usp=sharing" target='_blank'>Manual de Instruções</a>.
 
 
 ## 🗃 Histórico de lançamentos
 
-* 0.5.0 - XX/XX/2023
-    * 
-* 0.4.0 - XX/XX/2023
-    * 
-* 0.3.0 - XX/XX/2023
-    * 
-* 0.2.0 - XX/XX/2023
-    * 
-* 0.1.0 - XX/XX/2023
-    *
+* 0.1.0 - 25/10/2024
+     
+* 0.2.0 - 08/11/2024
+     
+* 0.3.0 - 22/11/2024
+     
+* 0.4.0 - 06/12/2024
+     
+* 0.5.0 - 19/12/2024
+    
 
 ## 📋 Licença/License
 
-<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"><p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="https://github.com/Inteli-College/2024-2B-T12-IN04-G03.git">IPTecos</a> by <a href="https://www.inteli.edu.br/">Inteli</a> is licensed under <a href="http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">Attribution 4.0 International</a>.</p>
+<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"><p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="https://github.com/Inteli-College/2024-2B-T12-IN04-G03.git">IPTecos</a> by <a href="https://www.inteli.edu.br/">Inteli, </a><a href="https://www.linkedin.com/in/gabriel-nascimento-563382243/">Gabriel Santos do Nascimento, </a><a href="https://www.linkedin.com/in/joao-carbone/">João Pedro Ferreira Carbone, </a><a href="https://www.linkedin.com/in/jo%C3%A3o-v-wandermurem/">João victor Wandermurem de Oliveira, </a><a href="https://www.linkedin.com/in/marlos-do-carmo-guedes-366987250/">Marlos do Carmo Guedes, </a><a href="https://www.linkedin.com/in/miguelclaret/">Miguel da Silva Claret, </a><a href="https://www.linkedin.com/in/ricardo-de-toledo-planas-365b932ba/">Ricardo de Toledo Planas, </a><a href="https://www.linkedin.com/in/vitor-balbo/">Vitor Margarido Balbo</a> is licensed under <a href="http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">Attribution 4.0 International</a>.</p>
