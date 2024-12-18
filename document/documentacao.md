@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/e2f9d292-102d-416a-934f-9f4a74e5e570)# Documentação IoTDoc - Módulo 4 - Inteli
+# Documentação IoTDoc - Módulo 4 - Inteli
 
 ## IPTecos
 
