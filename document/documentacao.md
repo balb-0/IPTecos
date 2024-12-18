@@ -858,12 +858,58 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 
 ### 3.3.6. Arquitetura Refinada da Solução
 
-_Descreva a revisão da arquitetura técnica da solução de forma detalhada (visão de arquitetura). <br>
+A arquitetura da solução é composta por dispositivos IoT, uma camada de comunicação baseada em **MQTT** e um sistema de armazenamento e visualização **Ubidots**. Essa arquitetura foi ajustada e refinada a partir das sessões anteriores, com o objetivo de suportar de maneira sólida os requisitos funcionais e não funcionais estabelecidos.
 
-Justifique como a arquitetura suporta os requisitos funcionais e não funcionais. <br>
 
-A revisão deverá incluir comentários sobre cada ponto levantado, mostrando como os ajustes foram realizados, além da descrição da arquitetura revisada._
+### **Descrição Detalhada da Arquitetura**
+A arquitetura da solução, realizada na sessão 3.3.3, no geral manteve-se inalterada, com alterações somente no **dashboard** para melhor visualização do usuário. Abaixo um resumo da arquitetura:
 
+- **Sensores de entrada**: Sensores de temperatura, vibração e distância, configurados para detectar variações em tempo real.  
+- **Microcontroladores ESP**: Servem como o núcleo de processamento, conectando sensores e dispositivos de saída ao sistema de comunicação wi-fi.  
+- **Dispositivos de saída**: LEDs e displays LCD indicam visualmente os estados das máquinas e os dados coletados.  
+- **Camada de comunicação**: Transmite os dados coletados via protocolo **MQTT** para um servidor web hospedado no Ubidots.  
+- **Dashboard**: Disponibiliza os dados coletados em uma interface intuitiva, com recursos visuais, alertas de manutenção e botões para registro de troca de óleo.  
+
+A comunicação ocorre de maneira **bidirecional**, permitindo que dados sejam enviados dos condicionadores para o servidor, enquanto comandos específicos podem ser encaminhados de volta para os dispositivos físicos. Esse ciclo fechado garante um monitoramento contínuo e a possibilidade de interação remota com as máquinas.
+
+---
+
+### **Alterações Implementadas**
+---
+**Protótipo Físico - Compressor**  
+- **Cabo de rede**: Foi inserido um cabo de rede na case conectado ao acelerômetro e sensor de temperatura a fim de manter uma melhor organização e proteção aos cabos e ao protótipo.  
+- **Novas Cases**: Foram adicionadas novas cases tanto para o acelerômetro quanto para o sensor de temperatura para preservar a sua vida útil. Além do mais, a case principal sofreu uma alteração para comportar o LCD de maneira mais estável.
+
+**Dashboard**  
+- Foram inseridos tanto o **tempo de uso do óleo** quanto o **tempo de uso do compressor** em minutos, para que o usuário possa ter uma visão mais detalhada da situação da máquina.  
+- Adicionado também um **termômetro** para visualização da temperatura atual do compressor e um **mapa de calor** para observar a variação de temperatura ao longo do tempo.
+---
+**Protótipo Físico - Prensa**  
+- **Case**: Para a versão final do protótipo, houve a criação de uma case física para o sistema da prensa.  
+
+**Dashboard**  
+- Foi adicionado somente o **tempo de uso da prensa** em minutos para melhor visualização.
+
+---
+
+### **Como a Arquitetura Suporta os Requisitos Funcionais e Não Funcionais**
+A tabela a seguir destaca a relação entre os requisitos funcionais, não funcionais e os componentes da arquitetura:
+
+| **Requisitos Funcionais** | **Componentes Técnicos Associados** | **Requisitos Não Funcionais Relacionados** | **Justificativa** |
+|---------------------------|-------------------------------------|------------------------------------------|------------------|
+| **RF01**: Sensores realizam leituras em tempo real e enviam os dados ao servidor MQTT para visualização no Ubidots. | Sensores, microcontroladores, protocolo MQTT, Ubidots (dashboard). | **RNF02**: Interface intuitiva do dashboard Ubidots facilita a visualização dos dados em tempo real. **RNF05**: Configuração para monitoramento contínuo via MQTT e Ubidots garante alta disponibilidade. | A funcionalidade de monitoramento em tempo real depende da disponibilidade contínua e da facilidade de uso do dashboard, garantindo que os dados possam ser visualizados e interpretados rapidamente. |
+| **RF02**: Dispositivos de saída (LEDs) alertam quando a temperatura ultrapassa o limite definido. | LEDs, microcontroladores, sensores. | **RNF05**: Disponibilidade do sistema garante que alertas visuais funcionem continuamente. | A confiabilidade do monitoramento contínuo (RNF05) garante que alertas críticos (RF02) sejam exibidos em tempo real, evitando falhas no controle operacional. |
+| **RF03**: Registro e armazenamento dos dados no banco Ubidots por meio de microcontroladores e MQTT. | Banco de dados Ubidots, microcontroladores, protocolo MQTT. | **RNF03**: Segurança do banco de dados Ubidots protege as informações coletadas. | O armazenamento eficiente e seguro (RNF03) garante que os dados coletados e transmitidos (RF03) estejam protegidos contra acessos não autorizados. |
+| **RF04**: Visualização gráfica do status das máquinas, incluindo alertas no dashboard Ubidots. | Dashboard Ubidots, protocolo MQTT. | **RNF02**: A interface intuitiva melhora a experiência do usuário na visualização dos dados. **RNF01**: O dashboard inclui um manual de instruções para fácil compreensão do sistema. | A interface intuitiva (RNF02) e o manual de instruções (RNF01) complementam a funcionalidade de apresentação dos dados (RF04), facilitando a interpretação e a utilização do dashboard. |
+| **RF05**: Configuração de limites e rastreabilidade das mudanças feitas no dashboard. | Dashboard Ubidots, protocolo MQTT, banco de dados. | **RNF03**: Armazenamento seguro garante proteção das informações e mudanças registradas. **RNF04**: Código-fonte documentado facilita atualizações futuras. | O armazenamento seguro (RNF03) permite rastrear as configurações realizadas, enquanto o firmware bem documentado (RNF04) assegura a manutenção dessa funcionalidade no futuro. |
+
+---
+### **Conclusão da Revisão da Arquitetura**
+A revisão da arquitetura técnica da solução evidencia a integração eficiente entre hardware, software e comunicação para monitoramento de equipamentos industriais. Os ajustes realizados, como a melhora no dashboard e na case que armazenará o protótipo físico servem para aumentar a qualidade do protótipo e assegurar que cumpram os requisitos do projeto.
+
+Além disso, a arquitetura revisada atende de maneira direta e estruturada aos requisitos funcionais e não funcionais, garantindo um sistema de monitoramento robusto, seguro e fácil de usar.  
+
+Essa abordagem proporciona não apenas a coleta e visualização dos dados em tempo real mas também recursos práticos de interação física e remota entregando uma solução completa para o acompanhamento e manutenção preditiva dos equipamentos.
 
 ## 3.4. Resultados	
 
