@@ -1,10 +1,15 @@
-# Documentação IoTDoc - Módulo 4 - Inteli
+![image](https://github.com/user-attachments/assets/e2f9d292-102d-416a-934f-9f4a74e5e570)# Documentação IoTDoc - Módulo 4 - Inteli
 
-**_Os trechos em itálico servem apenas como guia para o preenchimento da seção. Por esse motivo, não devem fazer parte da documentação final_**
+## IPTecos
 
-## Nome do Grupo
-
-#### Nomes dos integrantes do grupo
+#### Membros do Grupo
+- <a href="https://www.linkedin.com/in/gabriel-nascimento-563382243/">Gabriel Santos do Nascimento</a>
+  <a href="https://www.linkedin.com/in/joao-carbone/">João Pedro Ferreira Carbone</a>
+- <a href="https://www.linkedin.com/in/jo%C3%A3o-v-wandermurem/">João victor Wandermurem de Oliveira</a> 
+- <a href="https://www.linkedin.com/in/marlos-do-carmo-guedes-366987250/">Marlos do Carmo Guedes</a>
+- <a href="https://www.linkedin.com/in/miguelclaret/">Miguel da Silva Claret</a> 
+- <a href="https://www.linkedin.com/in/ricardo-de-toledo-planas-365b932ba/">Ricardo de Toledo Planas</a>
+- <a href="https://www.linkedin.com/in/vitor-balbo/">Vitor Margarido Balbo</a>
 
 <img src="../assets/inteli.png">
 
@@ -23,10 +28,10 @@
 <br>
 
 
-# <a name="c1"></a>1. Introdução (sprint 1)
+# <a name="c1"></a>1. Introdução
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;O Instituto de Pesquisa e Tecnologia (IPT) é uma organização de grande porte, localizada em São Paulo, e conta com laboratórios na cidade de São Paulo, Franca e São José dos Campos[[1]](#6-referências) que atua na área de pesquisa científica e desenvolvimento tecnológico. Com um forte posicionamento no mercado nacional, o instituto se destaca por sua contribuição significativa para o avanço tecnológico em diversos setores, fornecendo soluções inovadoras e suporte técnico de alta qualidade.
+&nbsp;&nbsp;&nbsp;&nbsp;O Instituto de Pesquisa e Tecnologia (IPT) é uma organização de grande porte, localizada em São Paulo, e conta com laboratórios na cidade de São Paulo, Franca e São José dos Campos que atua na área de pesquisa científica e desenvolvimento tecnológico. Com um forte posicionamento no mercado nacional, o instituto se destaca por sua contribuição significativa para o avanço tecnológico em diversos setores, fornecendo soluções inovadoras e suporte técnico de alta qualidade. (Wikipedia, 2024)<sup>[3](#foot3)</sup>.
  
 &nbsp;&nbsp;&nbsp;&nbsp;Atualmente, o laboratório de processos metalúrgicos do IPT enfrenta o desafio da ausência de um sistema automatizado de monitoramento contínuo para seus mais de 500 equipamentos, que operam sob demanda. Essa falta de automação na supervisão das variáveis de manutenção dificulta o controle efetivo do estado dos equipamentos, resultando em custos mais altos de operação, menor vida útil e uma disponibilidade reduzida dos recursos para projetos e ensaios, impactando diretamente a eficiência do laboratório.
 
@@ -45,8 +50,8 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;Nossa solução propõe um sistema integrado de monitoramento em tempo real dos equipamentos do IPT, permitindo acompanhar variáveis como temperatura, ciclos de operação, tempo de funcionamento e necessidade de troca de óleo. Isso facilita a detecção rápida de falhas e a redução de inatividade, melhorando a eficiência operacional. O sistema otimiza a gestão de manutenção, reduzindo custos e evitando paradas prolongadas, garantindo maior estabilidade e continuidade na produção. Um diferencial da nossa solução é o fato de ser facilmente integrada com o sistema do IPT facilitando significativamente a implementação real do projeto.
 
-# <a name="c2"></a>2. Metodologia (sprint 3)
-&nbsp;&nbsp;&nbsp;&nbsp;A metodologia RM-ODP (Reference Model for Open Distributed Processing) é uma referência amplamente usada no desenvolvimento de sistemas distribuídos. Ela organiza o processo em diferentes perspectivas, ou "visões", que ajudam a tratar questões complexas de forma mais clara e estruturada. Para o projeto IoT desenvolvido no IPT, utilizamos as etapas dessa metodologia para garantir que o sistema atenda aos objetivos da organização e funcione de maneira eficiente e confiável.
+# <a name="c2"></a>2. Metodologia
+&nbsp;&nbsp;&nbsp;&nbsp;A metodologia RM-ODP (Reference Model for Open Distributed Processing) é uma referência amplamente usada no desenvolvimento de sistemas distribuídos. Ela organiza o processo em diferentes perspectivas, ou "visões", que ajudam a tratar questões complexas de forma mais clara e estruturada. Para o projeto IoT desenvolvido no IPT, utilizamos as etapas dessa metodologia para garantir que o sistema atenda aos objetivos da organização e funcione de maneira eficiente e confiável ((Victor Hayashi, 2024)<sup>[4](#foot4)</sup>). (Figura X).
 
 <div align="center">
 <sub>Figura 1 - Metodologia</sub><br>
@@ -75,16 +80,16 @@ Por fim, escolhemos as ferramentas e tecnologias que seriam usadas para implemen
 
 ## 3.1. Domínio de Fundamentos de Negócio
 
-### 3.1.1. Contexto da Indústria (sprint 1)	
+### 3.1.1. Contexto da Indústria
 
 &nbsp;&nbsp;&nbsp;&nbsp;O Instituto de Pesquisas Tecnológicas (IPT) é vinculado ao Governo do Estado de São Paulo que colabora para o desenvolvimento nacional na criação de soluções tecnológicas para setores da economia, governos e sociedade em apoio à superação de desafios complexos. O IPT atua principalmente em áreas como: pesquisa, desenvolvimento e inovação, serviços tecnológicos, serviços metrológicos e educação em tecnologia.</p>
-&nbsp;&nbsp;&nbsp;&nbsp;O diferencial do IPT está na sua capacidade de oferecer soluções de inovação aberta, apoiando seus clientes na criação de redes de parceiros para projetos de pesquisa, desenvolvimento e inovação (PD&I), conectando-os a instituições científicas, startups e empresas. O instituto também desenvolve tecnologias para processos e produtos, desde a escala de bancada até a escala piloto, além de oferecer suporte para a obtenção de recursos de fomento junto a agências federais e estaduais, como Finep, BNDES e FAPESP. O IPT também é credenciado pela Embrapii nos temas de Materiais Avançados e Processos Biotecnológicos.</p>
+&nbsp;&nbsp;&nbsp;&nbsp;O diferencial do IPT está na sua capacidade de oferecer soluções de inovação aberta, apoiando seus clientes na criação de redes de parceiros para projetos de pesquisa, desenvolvimento e inovação (PD&I), conectando-os a instituições científicas, startups e empresas. O instituto também desenvolve tecnologias para processos e produtos, desde a escala de bancada até a escala piloto, além de oferecer suporte para a obtenção de recursos de fomento junto a agências federais e estaduais, como Finep, BNDES e FAPESP. O IPT também é credenciado pela Embrapii nos temas de Materiais Avançados e Processos Biotecnológicos. (Wikipedia, 2024)<sup>[3](#foot3)</sup>.</p>
 &nbsp;&nbsp;&nbsp;&nbsp;O IPT adota uma abordagem multidisciplinar em seus serviços tecnológicos, combinando diferentes áreas de conhecimento para oferecer consultoria e avaliações técnicas com isenção e rigor. Suas atividades incluem a realização de ensaios e análises em diferentes escalas, desde microscópica até equipamentos de grande porte, desenvolvendo métodos sob medida de acordo com a demanda dos clientes. Essa flexibilidade permite ao IPT desenvolver soluções tecnológicas completas e suporte para projetos em diferentes estágios, desde a concepção até a implementação, sempre alinhado às necessidades específicas de seus parceiros e clientes.</p>
 &nbsp;&nbsp;&nbsp;&nbsp;Quanto à concorrência, destaca-se outros institutos de pesquisa, universidades, e centros de inovação que também atuam no desenvolvimento tecnológico e prestação de serviços técnicos. Entre esses concorrentes estão instituições como o Instituto Nacional de Tecnologia (INT), a Embrapa (Empresa Brasileira de Pesquisa Agropecuária), o SENAI-CIMATEC, e universidades que possuem núcleos de pesquisa tecnológica, como USP, UNICAMP, e UFRJ.</p>
 &nbsp;&nbsp;&nbsp;&nbsp;O Instituto Nacional de Tecnologia (INT), ligado ao Ministério da Ciência, Tecnologia e Inovações, atua em várias áreas industriais, oferecendo soluções tecnológicas em setores como energia, materiais e meio ambiente. Assim como o IPT, o INT oferece serviços de inovação e desenvolvimento tecnológico, além de consultorias especializadas, o que cria uma competição direta em mercados como o de inovação aberta e transferência de tecnologia. A Embrapa, com foco na pesquisa agropecuária, é uma referência em soluções tecnológicas para o agronegócio. Embora o IPT não tenha um foco na agricultura, a Embrapa compete em áreas correlatas, como biotecnologia e desenvolvimento de materiais aplicados à agricultura, criando uma sobreposição em projetos interdisciplinares que envolvem essas áreas.</p>
 &nbsp;&nbsp;&nbsp;&nbsp;O SENAI-CIMATEC é uma das principais instituições de ensino e pesquisa aplicada do país, com forte atuação em tecnologia industrial, como automação, robótica, manufatura e energias renováveis. Por ter uma relação próxima com a indústria, o SENAI-CIMATEC disputa com o IPT projetos que envolvem inovação industrial e consultoria para o setor produtivo, impactando diretamente o mercado em que o IPT opera. Universidades com núcleos de pesquisa tecnológica, como USP, UNICAMP e UFRJ, também são concorrentes relevantes, pois desenvolvem projetos de pesquisa aplicada em diversas áreas, além de terem infraestrutura de laboratórios e pesquisadores capacitados. Esses núcleos de pesquisa universitários oferecem serviços similares ao IPT, como desenvolvimento de novas tecnologias, ensaios laboratoriais e consultoria para empresas, o que pressiona a competitividade do IPT em projetos de inovação acadêmico-empresarial.</p>
 &nbsp;&nbsp;&nbsp;&nbsp;Tendo em vista isso, o mercado no qual o IPT está inserido demonstra-se extremamente concorrido e cada vez mais focado em inovação aberta, digitalização e sustentabilidade.Ao mesmo tempo, o mercado está migrando para modelos de colaboração com empresas, startups e universidades em ecossistemas de inovação cada vez mais valorizados. Para manter sua relevância, o IPT precisa se adaptar às tecnologias emergentes, como inteligência artificial, big data e internet das coisas (IoT), além de priorizar soluções voltadas para sustentabilidade e eficiência energética. Logo, investir na expansão de parcerias, no desenvolvimento de novas tecnologias e na capacitação de profissionais, para manter sua relevância e competitividade frente a instituições de peso como INT, Embrapa, SENAI-CIMATEC e as principais universidades brasileiras torna-se essencial para esse mercado.</p>
-&nbsp;&nbsp;&nbsp;&nbsp;Para melhor compreensão do contexto da indúdria foi realizada uma análise das 5 forças de Porter:</p>
+&nbsp;&nbsp;&nbsp;&nbsp;Para melhor compreensão do contexto da indúdria foi realizada uma análise das 5 forças de Porter (Figura X):</p>
 
 <div align="center">
 <sub><a name="f"></a>Figura 2 - 5 forças de porter IPT</sub>
@@ -105,9 +110,8 @@ Por fim, escolhemos as ferramentas e tecnologias que seriam usadas para implemen
 
 &nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, o IPT atua em um mercado caracterizado por uma alta rivalidade, porém com baixa ameaça de substitutos, baixa possibilidade de novos entrantes e pouco poder de barganha dos clientes, o que fortalece sua posição competitiva. No entanto, o poder moderado dos fornecedores junto a essa alta rivalidade no mercado exige que o IPT continue investindo em inovação e na manutenção de sua infraestrutura tecnológica para sustentar sua vantagem competitiva. Essas forças combinadas indicam que o IPT está bem posicionado no mercado, mas deve continuar atento às mudanças externas.
 
-### 3.1.2. Análise SWOT (sprint 1)
-
-&nbsp;&nbsp;&nbsp;&nbsp;A matriz SWOT é uma ferramenta de análise de mercado utilizada para identificar e analisar as forças (Strengths), fraquezas (Weaknesses), oportunidades (Opportunities) e ameaças (Threats) de uma empresa ou projeto. O objetivo dessa análise é oferecer uma visão clara e abrangente das condições internas e externas que podem impactar no desenvolvimento de um projeto e no desempenho da empresa. Com isso a matriz ajuda na formulação de estratégias eficientes para alcançar os objetivos empresariais.
+### 3.1.2. Análise SWOT
+&nbsp;&nbsp;&nbsp;&nbsp;A matriz SWOT é uma ferramenta de análise de mercado utilizada para identificar e analisar as forças (Strengths), fraquezas (Weaknesses), oportunidades (Opportunities) e ameaças (Threats) de uma empresa ou projeto. O objetivo dessa análise é oferecer uma visão clara e abrangente das condições internas e externas que podem impactar no desenvolvimento de um projeto e no desempenho da empresa. Com isso a matriz ajuda na formulação de estratégias eficientes para alcançar os objetivos empresariais (Alicia Raeburn, 2024)<sup>[6](#foot6)</sup>. (Figura X).
 
 <div align="center">
 <sub>Figura 3 - Matriz Swot</sub><br>
@@ -179,17 +183,17 @@ Por fim, escolhemos as ferramentas e tecnologias que seriam usadas para implemen
 #### 3.1.3.5 Qual será o critério de sucesso e qual medida será utilizada para o avaliar
 &nbsp;&nbsp;&nbsp;&nbsp;O sucesso do projeto será alcançado se a solução proposta monitorar continuamente os equipamentos do laboratório de processos metalúrgicos, resolvendo eficazmente problemas de manutenção e disponibilidade. Para medir esse sucesso, serão utilizados indicadores como MTBF (_Mean Time Between Failures_ - Tempo Médio Entre Falhas) e MTTR (_Mean Time To Repair_ - Tempo Médio de Reparação). O MTBF indica o tempo médio entre duas falhas consecutivas, e seu aumento refletirá maior confiabilidade e menos interrupções dos equipamentos. Já o MTTR representa o tempo médio para reparar um equipamento após uma falha, e sua redução demonstrará maior eficiência na manutenção, minimizando o tempo de inatividade.
 
-Além desses, outros indicadores de sucesso incluem a satisfação dos operadores e técnicos, a redução de falhas e interrupções frequentes, a melhoria da eficiência operacional com maior disponibilidade dos equipamentos, o prolongamento da vida útil dos equipamentos por meio de manutenção preventiva e o aumento da segurança no ambiente de trabalho ao detectar falhas antecipadamente. A implementação bem-sucedida será confirmada pela capacidade da solução em prevenir erros, aumentar a eficiência e garantir a disponibilidade contínua dos equipamentos para os projetos e ensaios no laboratório. As métricas MTBF e MTTR serão essenciais para quantificar esses benefícios e monitorar o desempenho do sistema de monitoramento ao longo do tempo.
+&nbsp;&nbsp;&nbsp;&nbsp;Além desses, outros indicadores de sucesso incluem a satisfação dos operadores e técnicos, a redução de falhas e interrupções frequentes, a melhoria da eficiência operacional com maior disponibilidade dos equipamentos, o prolongamento da vida útil dos equipamentos por meio de manutenção preventiva e o aumento da segurança no ambiente de trabalho ao detectar falhas antecipadamente. A implementação bem-sucedida será confirmada pela capacidade da solução em prevenir erros, aumentar a eficiência e garantir a disponibilidade contínua dos equipamentos para os projetos e ensaios no laboratório. As métricas MTBF e MTTR serão essenciais para quantificar esses benefícios e monitorar o desempenho do sistema de monitoramento ao longo do tempo.
 
-### 3.1.4. Value Proposition Canvas (sprint 1)	
+### 3.1.4. Value Proposition Canvas
 
-&nbsp;&nbsp;&nbsp;&nbsp;O Value Proposition Canvas é uma ferramenta visual utilizada para ajudar a desenvolver e alinhar a proposta de valor de um produto ou serviço às necessidades dos clientes. Ele é dividido em duas áreas principais: o Perfil do Cliente e o Mapa de Valor.
+&nbsp;&nbsp;&nbsp;&nbsp;O Value Proposition Canvas é uma ferramenta visual utilizada para ajudar a desenvolver e alinhar a proposta de valor de um produto ou serviço às necessidades dos clientes. Ele é dividido em duas áreas principais: o Perfil do Cliente e o Mapa de Valor. (Amanda Rushiken, 2023)<sup>[8](#foot8)</sup>.
 
 &nbsp;&nbsp;&nbsp;&nbsp;No Perfil do Cliente, são analisadas as tarefas que o cliente precisa realizar (jobs), os problemas ou desafios que ele enfrenta (pains) e os benefícios ou resultados que ele deseja alcançar (gains). Isso ajuda a entender com maior profundidade o que realmente importa para o cliente e quais são suas principais preocupações e desejos.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Já o Mapa de Valor descreve como o produto ou serviço(Products & services) atende a essas necessidades. Aqui são detalhados os produtos e serviços oferecidos, como eles ajudam a resolver os problemas do cliente (Pain relievers) e como eles criam valor adicional, gerando benefícios que o cliente valoriza (Gain creators).
 
-&nbsp;&nbsp;&nbsp;&nbsp;O objetivo do Value Proposition Canvas é garantir que a solução desenvolvida esteja diretamente conectada às dores e necessidades do cliente, oferecendo um valor claro e relevante. Ele ajuda a identificar se a proposta de valor realmente faz sentido para o cliente, focado em entregar uma solução que resolva seus problemas e maximize os benefícios desejados.
+&nbsp;&nbsp;&nbsp;&nbsp;O objetivo do Value Proposition Canvas é garantir que a solução desenvolvida esteja diretamente conectada às dores e necessidades do cliente, oferecendo um valor claro e relevante. Ele ajuda a identificar se a proposta de valor realmente faz sentido para o cliente, focado em entregar uma solução que resolva seus problemas e maximize os benefícios desejados. (Figura X).
 <div align="center">
 <sub>Figura 4 - Value Proposition Canvas</sub><br>
 <img src="../assets/ValuePropositionCanvas.png" width="80%" ><br>
@@ -245,11 +249,11 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 &nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, a aplicação do Value Proposition Canvas ao contexto de monitoramento de equipamentos laboratoriais por meio de IoT é fundamental para alinhar a proposta de valor às reais necessidades do cliente. Ao identificar as dores e desafios, como a falta de monitoramento contínuo e o risco de falhas inesperadas, o Canvas permite o desenvolvimento de uma solução que não só alivia esses problemas, mas também cria valor tangível para o cliente, como a redução de custos operacionais, aumento da eficiência e prolongamento da vida útil dos equipamentos. A implementação de uma solução IoT acessível e autônoma, que oferece monitoramento contínuo e facilita o planejamento proativo da manutenção, transforma a maneira como os laboratórios gerenciam seus ativos, garantindo maior produtividade e eficiência.
     
 
-### 3.1.5. Matriz de Riscos (sprint 1)	
+### 3.1.5. Matriz de Riscos
 
-&nbsp;&nbsp;&nbsp;&nbsp;A Matriz de Risco é uma ferramenta utilizada para analisar e avaliar os potenciais riscos de um projeto. Esses riscos são organizados e classificados em uma matriz que analisa a probabilidade de ocorrência do risco e o impacto caso ele se concretize. Com isso, é possível realizar a análise de quais riscos devem ser priorizados, a partir do encontro entre a probabilidade e o impacto, permitindo assim uma melhor gestão do projeto.
+&nbsp;&nbsp;&nbsp;&nbsp;A Matriz de Risco é uma ferramenta utilizada para analisar e avaliar os potenciais riscos de um projeto. Esses riscos são organizados e classificados em uma matriz que analisa a probabilidade de ocorrência do risco e o impacto caso ele se concretize. Com isso, é possível realizar a análise de quais riscos devem ser priorizados, a partir do encontro entre a probabilidade e o impacto, permitindo assim uma melhor gestão do projeto. (Napoleão, 2019)<sup>[1](#foot1)</sup>.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Agora a Matriz de Oportunidades é uma ferramenta utilizada para identificar e avaliar as potenciais oportunidades de um projeto ou iniciativa. Essas oportunidades são organizadas e classificadas em uma matriz que considera a probabilidade de sua ocorrência e o impacto positivo que podem gerar, caso sejam aproveitadas, permitindo a visualização clara de quais delas têm o maior potencial de benefício para o projeto. A matriz auxilia na priorização das oportunidades que devem ser exploradas, contribuindo para uma gestão mais proativa e estratégica do projeto.
+&nbsp;&nbsp;&nbsp;&nbsp;Agora a Matriz de Oportunidades é uma ferramenta utilizada para identificar e avaliar as potenciais oportunidades de um projeto ou iniciativa. Essas oportunidades são organizadas e classificadas em uma matriz que considera a probabilidade de sua ocorrência e o impacto positivo que podem gerar, caso sejam aproveitadas, permitindo a visualização clara de quais delas têm o maior potencial de benefício para o projeto. A matriz auxilia na priorização das oportunidades que devem ser exploradas, contribuindo para uma gestão mais proativa e estratégica do projeto. (Roberta de Lucca, 2024)<sup>[7](#foot7)</sup>. (Figura X e Y)
 
 #### Matriz de Riscos
 
@@ -320,7 +324,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 ### 3.1.6. Política de Privacidade de acordo com a LGPD  
 
-&nbsp;&nbsp;&nbsp;&nbsp;A Política de Privacidade é um documento essencial no contexto de colaboração entre o IPTecos — o Grupo 03 do 4º módulo de 2024 da Turma 12 de alunos do Inteli — e o Instituto de Pesquisas Tecnológicas (IPT), dada a necessidade de coleta e análise de dados. Esse documento assegura aos usuários, colaboradores e parceiros, enquanto titulares dos dados, que seus dados pessoais estão sendo tratados com respeito e de acordo com a Lei Geral de Proteção de Dados (LGPD).  
+&nbsp;&nbsp;&nbsp;&nbsp;A Política de Privacidade é um documento essencial no contexto de colaboração entre o IPTecos — o Grupo 03 do 4º módulo de 2024 da Turma 12 de alunos do Inteli — e o Instituto de Pesquisas Tecnológicas (IPT), dada a necessidade de coleta e análise de dados. Esse documento assegura aos usuários, colaboradores e parceiros, enquanto titulares dos dados, que seus dados pessoais estão sendo tratados com respeito e de acordo com a Lei Geral de Proteção de Dados (LGPD). (Kore, 2024)<sup>[5](#foot5)</sup>
 
 #### 3.1.6.1 Informações gerais sobre a empresa / organização  
 
@@ -394,7 +398,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 ### 3.1.7. Bill of Material (BOM)
 
-&nbsp;&nbsp;&nbsp;&nbsp;O Bill of material (_BOM_) é um processo utilizado por empresas para estimar o valor do desenvolvimento de um produto. Isso auxilia a empresa a garantir uma previsibilidade de custos de produção, os possíveis fornecedores e como gerir os gastos da produção sem que ultrapassem, de forma prejudicial, os valores estimados. A seguir, está listado o _BOM_ inicial do projeto, tendo em vista cada o valor unitário. Assim, a figura evicendia todos os materiais necessários para desenvolver o protótipo da solução IoT para o IPT.
+&nbsp;&nbsp;&nbsp;&nbsp;O Bill of material (_BOM_) é um processo utilizado por empresas para estimar o valor do desenvolvimento de um produto. Isso auxilia a empresa a garantir uma previsibilidade de custos de produção, os possíveis fornecedores e como gerir os gastos da produção sem que ultrapassem, de forma prejudicial, os valores estimados. A seguir, está listado o _BOM_ inicial do projeto, tendo em vista cada o valor unitário. Assim, a figura evicendia todos os materiais necessários para desenvolver o protótipo da solução IoT para o IPT. (Figura X).
 
 <div align="center">
 <sub>Figura 7 - Bill of Material - Compressor (BOM) </sub><br>
@@ -450,7 +454,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 &nbsp;&nbsp;&nbsp;&nbsp;A BOM do protótipo de compressor destaca o ESP32 como componente central, que oferece capacidade de conectividade e processamento para o projeto. O sensor térmico (DHT22) e o acelerômetro (WH-616) adicionam funcionalidades críticas para monitoramento e controle das variáveis de temperatura e aceleração, elementos importantes para o desenvolvimento de um compressor inteligente. Esses componentes formam a base para um sistema que pode monitorar em tempo real o desempenho do compressor, identificando possíveis falhas ou variações de funcionamento que necessitem de ajustes. O valor total estimado permite que a equipe tenha uma visão clara do investimento necessário para o protótipo, garantindo que o projeto permaneça dentro do orçamento.
 
-&nbsp;&nbsp;&nbsp;&nbsp;A lista de custos diversos é composta por componentes menores, como LEDs de diferentes cores e resistores, que são fundamentais para a construção de circuitos e indicadores visuais de status do dispositivo. Esses itens, mesmo que sejam de baixo custo, contribuem para a construção do protótipo, já que permitem verificar o estado de operação do compressor em diferentes condições.
+&nbsp;&nbsp;&nbsp;&nbsp;A lista de custos diversos é composta por componentes menores, como LEDs de diferentes cores e resistores, que são fundamentais para a construção de circuitos e indicadores visuais de status do dispositivo. Esses itens, mesmo que sejam de baixo custo, contribuem para a construção do protótipo, já que permitem verificar o estado de operação do compressor em diferentes condições. (Figura X).
 
 
 <div align="center">
@@ -502,10 +506,10 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 ## 3.2. Domínio de Fundamentos de Experiência de Usuário 
 
-### 3.2.1. Personas (sprint 1)	
+### 3.2.1. Personas
 
-&nbsp;&nbsp;&nbsp;&nbsp;Personas são perfis semifictícios que representam os usuários ideais de um produto ou serviço.Ao utilizar personas, as equipes de projeto conseguem direcionar suas soluções de maneira mais eficaz, garantindo que cada funcionalidade atenda diretamente às expectativas e necessidades dos usuários. Isso não apenas facilita o design de experiências mais intuitivas e agradáveis, mas também ajuda a alinhar os esforços das diversas áreas envolvidas no projeto. Dessa forma, as personas se tornam uma ferramenta para identificar problemas, explorar oportunidades e aumentar as chances de sucesso da solução desenvolvida. </br>
-&nbsp;&nbsp;&nbsp;&nbsp;Com isso, nós desenvolvemos duas personas para a problemática trazida pelo IPT, pautando as informações delas no TAPI, na apresentação institucional e no *kickoff*.
+&nbsp;&nbsp;&nbsp;&nbsp;Personas são perfis semifictícios que representam os usuários ideais de um produto ou serviço.Ao utilizar personas, as equipes de projeto conseguem direcionar suas soluções de maneira mais eficaz, garantindo que cada funcionalidade atenda diretamente às expectativas e necessidades dos usuários. Isso não apenas facilita o design de experiências mais intuitivas e agradáveis, mas também ajuda a alinhar os esforços das diversas áreas envolvidas no projeto. Dessa forma, as personas se tornam uma ferramenta para identificar problemas, explorar oportunidades e aumentar as chances de sucesso da solução desenvolvida. (André Siqueira, 2024)<sup>[10](#foot10)</sup>. </br>
+&nbsp;&nbsp;&nbsp;&nbsp;Com isso, nós desenvolvemos duas personas para a problemática trazida pelo IPT, pautando as informações delas no TAPI, na apresentação institucional e no *kickoff*. (Figura X).
 
 <div align="center">
 <sub><a name="f"></a>Figura 9 - Persona 1 - Alana</sub></br>
@@ -514,7 +518,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 </div>
 <p>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A imagem acima apresenta a persona Alana Martins, uma engenheira mineral brasileira de 29 anos, doutorada, casada e atuante como pesquisadora. Alana combina um perfil racional e criativo, o que a torna habilidosa na resolução de problemas técnicos e na busca por soluções inovadoras, especialmente em áreas como IoT e computação. Comunicativa e colaborativa, ela valoriza o trabalho em equipe, mas se mostra impaciente com processos que retardem os resultados, principalmente em projetos complexos. Seu principal objetivo é garantir a integridade e o funcionamento contínuo das máquinas de laboratório, com um foco específico em manutenção preventiva e monitoramento em tempo real. Fora do ambiente de trabalho, Alana busca equilíbrio entre vida pessoal e profissional, dedicando-se a hobbies como leitura de ficção científica, ioga e jogos de tabuleiro. Para facilitar seu trabalho, ela precisa de um sistema de monitoramento que forneça dados em tempo real e um dashboard intuitivo. Ela também enxerga oportunidades para integrar dados de IoT com outros setores, o que poderia ampliar seu conhecimento e contribuir com novas descobertas.
+&nbsp;&nbsp;&nbsp;&nbsp;A imagem acima apresenta a persona Alana Martins, uma engenheira mineral brasileira de 29 anos, doutorada, casada e atuante como pesquisadora. Alana combina um perfil racional e criativo, o que a torna habilidosa na resolução de problemas técnicos e na busca por soluções inovadoras, especialmente em áreas como IoT e computação. Comunicativa e colaborativa, ela valoriza o trabalho em equipe, mas se mostra impaciente com processos que retardem os resultados, principalmente em projetos complexos. Seu principal objetivo é garantir a integridade e o funcionamento contínuo das máquinas de laboratório, com um foco específico em manutenção preventiva e monitoramento em tempo real. Fora do ambiente de trabalho, Alana busca equilíbrio entre vida pessoal e profissional, dedicando-se a hobbies como leitura de ficção científica, ioga e jogos de tabuleiro. Para facilitar seu trabalho, ela precisa de um sistema de monitoramento que forneça dados em tempo real e um dashboard intuitivo. Ela também enxerga oportunidades para integrar dados de IoT com outros setores, o que poderia ampliar seu conhecimento e contribuir com novas descobertas. (Figura X).
 
 <div align="center">
 <sub><a name="f"></a>Figura 10 - Persona 2 - Pablo</sub></br>
@@ -525,7 +529,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 &nbsp;&nbsp;&nbsp;&nbsp;A imagem acima apresenta Pablo Maia, um pesquisador de 37 anos, casado, brasileiro e com sólida formação em Engenharia Mineral. Pablo possui uma carreira consolidada no Instituto de Pesquisa e Tecnologia (IPT), onde demonstra comprometimento e experiência no setor mineral. Com um perfil mais reservado, ele mantém boas relações com os colegas, mas prefere trabalhar de forma independente. Seus objetivos incluem aprimorar a eficiência dos equipamentos do laboratório por meio de inovações tecnológicas e continuar crescendo profissionalmente, assumindo responsabilidades mais altas no IPT. Fora do trabalho, ele valoriza a tranquilidade da vida familiar e dedica seu tempo livre a caminhadas, ciclismo e leitura sobre ciência e tecnologia. Pablo busca ferramentas que facilitem e otimizem seu trabalho, além de oportunidades que sustentem seu desenvolvimento profissional. Ele também identifica o potencial de novas tecnologias para melhorar a eficiência de suas pesquisas e vê na integração com outras áreas uma chance de colaborar em projetos estratégicos.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Para um entender de forma mais profunda o comportamento, as necessidades, os pensamentos e os sentimentos da persona, foi desenvolvido um mapa de empatia. Esse mapa serve para desenvolvimento do projeto com o pensamento no lugar do usuário, permitindo que se compreenda melhor como ele enxerga o mundo, quais são suas dores, expectativas e motivações.</br>
+&nbsp;&nbsp;&nbsp;&nbsp;Para um entender de forma mais profunda o comportamento, as necessidades, os pensamentos e os sentimentos da persona, foi desenvolvido um mapa de empatia. Esse mapa serve para desenvolvimento do projeto com o pensamento no lugar do usuário, permitindo que se compreenda melhor como ele enxerga o mundo, quais são suas dores, expectativas e motivações. (Figura X e Y).</br>
 
 <div align="center">
 <sub><a name="f"></a>Figura 11 - Mapa de empatia - Alana</sub></br>
@@ -543,11 +547,11 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 &nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, as personas desenvolvidas para o projeto do IPT proporcionam uma visão clara e focada dos usuários ideais, permitindo que as soluções sejam criadas de maneira alinhada às suas necessidades. Com base nessas representações, as equipes podem trabalhar de forma mais integrada e eficiente, garantindo que o produto final seja útil, acessível e capaz de resolver os problemas propostos. Através do uso dessas personas, o processo de desenvolvimento se torna mais orientado e preciso, contribuindo para um resultado que não apenas atende, mas supera as expectativas dos usuários. Podemos utilizar as personas como guias para a criação de tasks específicas que atendam diretamente às necessidades e objetivos dos usuários. Por exemplo, uma persona com pouca familiaridade em tecnologia pode orientar a criação de uma task focada na simplificação da interface, tornando o acesso às funcionalidades mais direto. Cada tarefa é associada a um objetivo da persona, facilitando a priorização das atividades. Dividir as tasks em frações menores, garantindo que o desenvolvimento seja direcionado e reflita as expectativas reais dos usuários.
 
-### 3.2.2. Jornada do Usuário e Storyboard (sprint 2)	
+### 3.2.2. Jornada do Usuário e Storyboard
 
-&nbsp;&nbsp;&nbsp;&nbsp;A Jornada do Usuário é uma ferramenta utilizada para compreender detalhadamente as interações e experiências dos usuários ao utilizar o sistema. Esse recurso mapeia as etapas percorridas, desde o primeiro contato até a conclusão de suas ações, destacando pensamentos e sentimentos ao longo do processo. Seu principal objetivo é compreender as necessidades e expectativas dos usuários, facilitando a identificação de áreas de melhoria e novas oportunidades. Foram utilizadas diversas ferramentas para a confecção da jornada do usuário, podemos destacar a discussão em grupo, kick-off com o parceiro e pesquisa em fontes externas.
+&nbsp;&nbsp;&nbsp;&nbsp;A Jornada do Usuário é uma ferramenta utilizada para compreender detalhadamente as interações e experiências dos usuários ao utilizar o sistema. Esse recurso mapeia as etapas percorridas, desde o primeiro contato até a conclusão de suas ações, destacando pensamentos e sentimentos ao longo do processo. Seu principal objetivo é compreender as necessidades e expectativas dos usuários, facilitando a identificação de áreas de melhoria e novas oportunidades. Foram utilizadas diversas ferramentas para a confecção da jornada do usuário, podemos destacar a discussão em grupo, kick-off com o parceiro e pesquisa em fontes externas. (Objectives, 2023)<sup>[9](#foot0)</sup>.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Alana Martins é uma pesquisadora do IPT, responsável por monitorar o funcionamento de um compressor, garantindo que ele opere de maneira contínua e sem falhas. Ela precisa verificar regularmente o desempenho do equipamento e quando necessário, agendar revisões preventivas. Alana espera contar com um sistema que permita o monitoramento constante do compressor, tornando o processo mais ágil e confiável, e reduzindo as chances de falhas inesperadas. Seu objetivo é ter uma solução eficiente que ofereça informações em tempo real, permita ajustes rápidos e facilite a manutenção preventiva.
+&nbsp;&nbsp;&nbsp;&nbsp;Alana Martins é uma pesquisadora do IPT, responsável por monitorar o funcionamento de um compressor, garantindo que ele opere de maneira contínua e sem falhas. Ela precisa verificar regularmente o desempenho do equipamento e quando necessário, agendar revisões preventivas. Alana espera contar com um sistema que permita o monitoramento constante do compressor, tornando o processo mais ágil e confiável, e reduzindo as chances de falhas inesperadas. Seu objetivo é ter uma solução eficiente que ofereça informações em tempo real, permita ajustes rápidos e facilite a manutenção preventiva. (Figura X).
 
 <div align="center">
 <sub>Figura 13 - Jornada do usuário - Persona 1 </sub><br>
@@ -585,7 +589,7 @@ O sistema de monitoramento IoT coleta dados detalhados sobre o uso e o desgaste 
 
 &nbsp;&nbsp;&nbsp;&nbsp;Alana precisa garantir que o IPT e seus equipamentos estejam em pleno funcionamento. O compressor da área de pesquisa precisa de manutenções regulares para evitar que a falta de revisões afete as operações e cause problemas técnicos.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Pablo Maia é um profissional que precisa monitorar o estado das máquinas no laboratório para garantir que estejam operando corretamente. Ele deseja um sistema que permita acessar rapidamente informações sobre o funcionamento das máquinas, identificando indicadores e recebendo alertas de manutenção. Pablo espera que o sistema seja fácil de usar e intuitivo, permitindo que ele compreenda o estado de cada máquina com agilidade e receba notificações sempre que houver necessidade de manutenção. Sua prioridade é uma solução eficiente que o ajude a agir rapidamente para evitar problemas maiores e garanta a operação contínua das máquinas.
+&nbsp;&nbsp;&nbsp;&nbsp;Pablo Maia é um profissional que precisa monitorar o estado das máquinas no laboratório para garantir que estejam operando corretamente. Ele deseja um sistema que permita acessar rapidamente informações sobre o funcionamento das máquinas, identificando indicadores e recebendo alertas de manutenção. Pablo espera que o sistema seja fácil de usar e intuitivo, permitindo que ele compreenda o estado de cada máquina com agilidade e receba notificações sempre que houver necessidade de manutenção. Sua prioridade é uma solução eficiente que o ajude a agir rapidamente para evitar problemas maiores e garanta a operação contínua das máquinas. (Figura X).
 
 <div align="center">
 <sub><a name="f"></a>Figura 14 - Mapa de jornada - Pablo</sub></br>
@@ -636,7 +640,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 
 &nbsp;&nbsp;&nbsp;&nbsp;Esse processo incluiu a definição dos pontos de interação, as reações esperadas do usuário e os possíveis problemas de usabilidade. A partir daí, criamos esboços de cada quadro, representando as ações e os feedbacks visuais que o sistema deve oferecer. Esses esboços foram revisados em grupo para garantir que a sequência estivesse clara e em linha com as expectativas e necessidades identificadas.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Um exemplo prático de como o storyboard ajuda no projeto seria imaginar o processo de monitoramento de uma máquina pelo usuário. No storyboard, criamos quadros que mostram o usuário acessando o painel, visualizando o status da máquina e recebendo alertas em caso de falhas.
+&nbsp;&nbsp;&nbsp;&nbsp;Um exemplo prático de como o storyboard ajuda no projeto seria imaginar o processo de monitoramento de uma máquina pelo usuário. No storyboard, criamos quadros que mostram o usuário acessando o painel, visualizando o status da máquina e recebendo alertas em caso de falhas. (Figura X e Y).
 
 
 <div align="center">
@@ -679,7 +683,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 
 
 ### 3.3.1. Requisitos Funcionais  
-&nbsp;&nbsp;&nbsp;&nbsp;Os requisitos funcionais definidos para o sistema de monitoramento de equipamentos atendem diretamente às necessidades do parceiro (IPT) e garantem a segurança e eficiência operacionais. Cada requisito foi elaborado considerando não apenas a funcionalidade básica, como monitoramento em tempo real e geração de alertas, mas também protocolos de segurança que detalham ações específicas em situações críticas e controle rigoroso de acesso. Assim, os requisitos funcionais são detalhados na tabela abaixo.  
+&nbsp;&nbsp;&nbsp;&nbsp;Os requisitos funcionais definidos para o sistema de monitoramento de equipamentos atendem diretamente às necessidades do parceiro (IPT) e garantem a segurança e eficiência operacionais. Cada requisito foi elaborado considerando não apenas a funcionalidade básica, como monitoramento em tempo real e geração de alertas, mas também protocolos de segurança que detalham ações específicas em situações críticas e controle rigoroso de acesso. Assim, os requisitos funcionais são detalhados na tabela abaixo. (Tabela X)
 
 <div align="center">  
 <sub>Tabela X - Requisitos Funcionais</sub> <br>  
@@ -713,7 +717,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 - **Manutenibilidade**: Relaciona-se à facilidade com que o produto pode ser aprimorado, adaptado ou corrigido de forma eficiente.  
 - **Portabilidade**: Grau de eficiência com que o software pode ser transferido de um hardware, software ou sistema para outro.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;Nesse contexto, o grupo definiu os requisitos não funcionais do dispositivo *IoT*:  
+&nbsp;&nbsp;&nbsp;&nbsp;Nesse contexto, o grupo definiu os requisitos não funcionais do dispositivo *IoT* (Tabela X):  
 
 <div align="center">  
 <sub>Tabela X - Requisitos não funcionais </sub> <br>  
@@ -735,7 +739,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 
 ### 3.3.4. Arquitetura da Solução
 
-&nbsp;&nbsp;&nbsp;&nbsp;A arquitetura de solução define a estrutura e a organização dos componentes de um sistema para atender aos requisitos de um projeto. No contexto atual, em que se desenvolveu dois dispositivo IoT para monitoramento de máquinas, a arquitetura de solução especifica os elementos essenciais para capturar, processar e transmitir dados das máquinas monitoradas até um _dashboard_ remoto. Essa estrutura permite uma comunicação eficiente entre os sensores, microcontroladores e sistemas de comunicação, garantindo que as informações das máquinas sejam coletadas em tempo real, transmitidas via protocolo MQTT e apresentadas ao usuário final em uma interface intuitiva. Dessa forma, a arquitetura visa não só monitorar as condições das máquinas, mas também facilitar intervenções rápidas e embasadas quando necessário.
+&nbsp;&nbsp;&nbsp;&nbsp;A arquitetura de solução define a estrutura e a organização dos componentes de um sistema para atender aos requisitos de um projeto. No contexto atual, em que se desenvolveu dois dispositivo IoT para monitoramento de máquinas, a arquitetura de solução especifica os elementos essenciais para capturar, processar e transmitir dados das máquinas monitoradas até um _dashboard_ remoto. Essa estrutura permite uma comunicação eficiente entre os sensores, microcontroladores e sistemas de comunicação, garantindo que as informações das máquinas sejam coletadas em tempo real, transmitidas via protocolo MQTT e apresentadas ao usuário final em uma interface intuitiva. Dessa forma, a arquitetura visa não só monitorar as condições das máquinas, mas também facilitar intervenções rápidas e embasadas quando necessário. (Wesley Willians, 2022)<sup>[11](#foot11)</sup>. (Figura X).
 
 <div align="center">
 <sub>Figura 17 - Arquitetura de Solução</sub>
@@ -759,7 +763,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 
 &nbsp;&nbsp;&nbsp;&nbsp;O usuário por sua vez, tem a possibilidade de interagir tanto com o produto físico quanto o dashboard. No físico ele pode observar a coloração dos leds e o display LCD, que indicam,respectivamente, os estados e valores da máquina e suas necessidades, como situações de superaquecimento e a necessidade  da troca de óleo, que pode ser reiniciada pelo botão do dispositivo IoT. Já no dashboard o usuário pode, além de visualizar uma vasta gama de dados como o histórico da variação de temperatura e o tempo em que a máquina permaneceu ligada, reiniciar o tempo de uso da troca de óleo, facilitando o processo de interação com o IoT.
 
-&nbsp;&nbsp;&nbsp;&nbsp;A arquitetura da solução foi projetada para atender a uma série de requisitos funcionais e não funcionais que garantem o desempenho, a usabilidade e a segurança do sistema de monitoramento. Para detalhar essa relação entre os requisitos e a estrutura técnica, foram criadas tabelas que associam cada componente arquitetural aos objetivos específicos do sistema. Essas tabelas ajudam a evidenciar como cada elemento da arquitetura contribui para alcançar os objetivos do projeto, garantindo tanto a funcionalidade esperada quanto a confiabilidade e a facilidade de uso da solução.
+&nbsp;&nbsp;&nbsp;&nbsp;A arquitetura da solução foi projetada para atender a uma série de requisitos funcionais e não funcionais que garantem o desempenho, a usabilidade e a segurança do sistema de monitoramento. Para detalhar essa relação entre os requisitos e a estrutura técnica, foram criadas tabelas que associam cada componente arquitetural aos objetivos específicos do sistema. Essas tabelas ajudam a evidenciar como cada elemento da arquitetura contribui para alcançar os objetivos do projeto, garantindo tanto a funcionalidade esperada quanto a confiabilidade e a facilidade de uso da solução. (Tabela X e Y).
 
 <div align="center">
 <sub>Tabela 3 - Relação Arquitetura x Requisitos Funcionais</sub>
@@ -797,9 +801,9 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 
 &nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, a arquitetura da solução foi pensada para integrar tecnologia IoT e monitoramento remoto de forma eficiente, atendendo a uma variedade de requisitos funcionais e não funcionais essenciais para o gerenciamento de equipamentos industriais. Com o uso de sensores específicos, microcontroladores, protocolo MQTT e a plataforma Ubidots, a solução possibilita o monitoramento em tempo real, armazenamento seguro de dados e geração de alertas visuais, garantindo tanto a disponibilidade das informações quanto a usabilidade da interface para o cliente. A estrutura modular e a compatibilidade com processos de análise de dados, bem como a documentação nítida e acessível, contribuem para a escalabilidade e manutenção do sistema, proporcionando uma experiência de usuário confiável e amigável. Assim, a arquitetura cumpre seu papel ao facilitar a manutenção preditiva e o controle remoto, promovendo uma melhor gestão dos equipamentos monitorados.
 
-### 3.3.5. Arquitetura do Protótipo(sprint 4)	
+### 3.3.5. Arquitetura do Protótipo
 
-&nbsp;&nbsp;&nbsp;&nbsp; A arquitetura do protótipo define a estrutura e a organização das tecnologias de um sistema para atender aos requisitos de um projeto. No contexto atual, em que se desenvolveu dois dispositivos IoT para monitoramento de máquinas, a arquitetura do protótipo especifica as tecnologias utilizadas, como os sensores ,microcontroladores e softwares, bem como suas funções dentro do projeto. Construir uma boa arquitetura do protótipo é extremamente importante pois proporciona uma base sólida para o desenvolvimento do projeto, o que por sua vez colabora para que o projeto atenda aos requisitos predefinidos. Dessa forma, a arquitetura do protótipo proporciona uma visão mais clara sobre o projeto IoT desenvolvido para o IPT.
+&nbsp;&nbsp;&nbsp;&nbsp; A arquitetura do protótipo define a estrutura e a organização das tecnologias de um sistema para atender aos requisitos de um projeto. No contexto atual, em que se desenvolveu dois dispositivos IoT para monitoramento de máquinas, a arquitetura do protótipo especifica as tecnologias utilizadas, como os sensores ,microcontroladores e softwares, bem como suas funções dentro do projeto. Construir uma boa arquitetura do protótipo é extremamente importante pois proporciona uma base sólida para o desenvolvimento do projeto, o que por sua vez colabora para que o projeto atenda aos requisitos predefinidos. Dessa forma, a arquitetura do protótipo proporciona uma visão mais clara sobre o projeto IoT desenvolvido para o IPT. (Figura X).
 
 <div align="center">
 <sub>Figura 18 -  Arquitetura do Protótipo </sub><br>
@@ -818,7 +822,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 
  &nbsp;&nbsp;&nbsp;&nbsp;O servidor _web_ armazena, processa e envia os dados para um _dashboard_, acessível ao cliente. Dessa forma, é possível ao usuário a interação com os dados, bem como com o próprio sistema do condicionador de sinal via Internet. O banco de dados do Ubidots armazena informações críticas sobre o status e a identificação dos dispositivos com aproximadamente 1 ano de validade para cada dado, o que permite ao cliente acessar relatórios e análises temporais. O _dashboard_ oferece uma interface para monitorar as máquinas em tempo real, exibindo leituras dos sensores, necessidade de troca de óleo, tempo de uso de cada máquina e variações de distância e temperatura ao longo do tempo. Caso necessário, o cliente pode enviar comandos de volta ao sistema por meio do protocolo MQTT, completando o ciclo de comunicação e controle.
 
- &nbsp;&nbsp;&nbsp;&nbsp;O usuário pode interagir tanto com o produto físico quanto com o _dashboard_. No dispositivo físico, LEDs e o display LCD indicam os estados da máquina, como superaquecimento ou a necessidade de troca de óleo, com a possibilidade de reiniciar o contador de troca de óleo pelo botão do dispositivo. No _dashboard_, o usuário tem acesso a dados detalhados, como histórico de temperatura e tempo de operação da máquina, e pode gerenciar as trocas de óleo remotamente.
+ &nbsp;&nbsp;&nbsp;&nbsp;O usuário pode interagir tanto com o produto físico quanto com o _dashboard_. No dispositivo físico, LEDs e o display LCD indicam os estados da máquina, como superaquecimento ou a necessidade de troca de óleo, com a possibilidade de reiniciar o contador de troca de óleo pelo botão do dispositivo. No _dashboard_, o usuário tem acesso a dados detalhados, como histórico de temperatura e tempo de operação da máquina, e pode gerenciar as trocas de óleo remotamente. (Tabela X).
 
 
 | **Componente**                                          | **Utilização no Projeto**                                        | **Tipo**                   |
@@ -844,7 +848,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 | Interface Ubidots                                  | Plataforma web para visualização de dados                       | Sistema Web            |
 
 
-### 3.3.6. Arquitetura Refinada da Solução (sprint 5)	
+### 3.3.6. Arquitetura Refinada da Solução
 
 _Descreva a revisão da arquitetura técnica da solução de forma detalhada (visão de arquitetura). <br>
 
@@ -857,11 +861,11 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 &nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, iremos detalhar os resultados obtidos com a implementação, visando mostrar passo a passo como foi o desenvolvimento do projeto de acordo com as devidas subseções.
 
-### 3.4.1.Protótipo Inicial do Projeto usando o Simulador Wokwi (sprint 1)
+### 3.4.1.Protótipo Inicial do Projeto usando o Simulador Wokwi
 
 &nbsp;&nbsp;&nbsp;&nbsp;Neste primeiro protótipo, desenvolveu-se o protótipo da solução de monitoramento baseada em IoT proposta. Essa prototipação foi realizada utilizando o ESP32, com a implementação de sensores de temperatura e de distância (Ultrassônico), por meio do simulador Wokwi, o que permitiu a validação inicial das funcionalidades essenciais do projeto antes da efetiva implementação física. As informações coletadas pelos sensores serão utilizadas para alertar sobre potenciais falhas ou condições adversas nas máquinas monitoradas.
 
-&nbsp;&nbsp;&nbsp;&nbsp;A imagem do protótipo desenvolvido no simulador Wokwi está apresentada a seguir, ilustrando a disposição dos componentes e a arquitetura do sistema. O acesso ao protótipo no simulador Wokwi também pode ser realizado por meio [desse *link*](https://wokwi.com/projects/412588137928217601).
+&nbsp;&nbsp;&nbsp;&nbsp;A imagem do protótipo desenvolvido no simulador Wokwi está apresentada a seguir, ilustrando a disposição dos componentes e a arquitetura do sistema. O acesso ao protótipo no simulador Wokwi também pode ser realizado por meio [desse *link*](https://wokwi.com/projects/412588137928217601). (Figura X).
 
 <div align="center">
 <sub>Figura 19 - Protótipo sprint 1 desenvolvido no Wokwi </sub><br>
@@ -871,7 +875,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A tabela a seguir apresenta uma descrição detalhada dos blocos funcionais do protótipo, especificando os componentes de entrada e saída, as condições de leitura e o comportamento esperado do sistema. O protótipo utiliza um sensor de temperatura DHT22 para monitorar as condições ambientais, LEDs para indicar estados do sistema e um botão de pressão para controle de liga/desliga. A interação entre esses componentes permite tanto a leitura precisa da temperatura quanto a sinalização de falhas, como a incapacidade de leitura, e condições críticas, como temperaturas elevadas.
+&nbsp;&nbsp;&nbsp;&nbsp;A tabela a seguir apresenta uma descrição detalhada dos blocos funcionais do protótipo, especificando os componentes de entrada e saída, as condições de leitura e o comportamento esperado do sistema. O protótipo utiliza um sensor de temperatura DHT22 para monitorar as condições ambientais, LEDs para indicar estados do sistema e um botão de pressão para controle de liga/desliga. A interação entre esses componentes permite tanto a leitura precisa da temperatura quanto a sinalização de falhas, como a incapacidade de leitura, e condições críticas, como temperaturas elevadas. (Tabela X).
 
 <div align="center">
 <sub>Tabela 5 - Blocos funcionais do protótipo da Sprint 1 </sub> <br>
@@ -900,7 +904,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 #### 3.4.2.1 Teste físico prensa
 
-&nbsp;&nbsp;&nbsp;&nbsp; O teste físico do dispositivo IoT da prensa tem como objetivo servir como medida de verificação do bom funcionamento da solução desenvolvida. Os testes servem para que o usuário possa ter uma melhor compreenção de como dispositivo deve se comportar em cada uma de suas funcionalidades como notificar se o dispositivo está ligado e funcionando, se ele registra o tempo de uso de forma correta e por fim comunica e reinia o tempo da troca de óleo.
+&nbsp;&nbsp;&nbsp;&nbsp; O teste físico do dispositivo IoT da prensa tem como objetivo servir como medida de verificação do bom funcionamento da solução desenvolvida. Os testes servem para que o usuário possa ter uma melhor compreenção de como dispositivo deve se comportar em cada uma de suas funcionalidades como notificar se o dispositivo está ligado e funcionando, se ele registra o tempo de uso de forma correta e por fim comunica e reinia o tempo da troca de óleo. (Tabela X).
 
 **#** | **Descrição** | **Pré-condição** | **Procedimento de teste** | **Pós-condição/Resultado esperado** | **Observações** | **Vídeo do Teste** | 
 |----------|----------|----------|----------|----------|----------|------------|
@@ -918,7 +922,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 &nbsp;&nbsp;&nbsp;&nbsp;O dispositivo IoT desenvolvido para monitoramento do compressor é projetado para coletar e analisar dados em tempo real sobre a operação do equipamento. Ele utiliza sensores para medir vibração e temperatura, detectando variações que possam indicar possíveis problemas de desempenho ou riscos de falha. Através desses dados, é possível verificar o status de funcionamento do compressor, monitorar o tempo total de operação e detectar condições de hiperaquecimento. Esse monitoramento contínuo facilita a manutenção preventiva, reduzindo o risco de paradas não planejadas e prolongando a vida útil do compressor. Em caso de condições anômalas, o dispositivo emite alertas para que as ações corretivas sejam tomadas com rapidez e precisão.
 
 #### 3.4.2.2 Teste físico compressor
-&nbsp;&nbsp;&nbsp;&nbsp; O teste físico do dispositivo IoT do compressor tem como objetivo servir como medida de verificação do bom funcionamento da solução desenvolvida. Os testes servem para que o usuário possa ter uma melhor compreenção de como dispositivo deve se comportar em cada uma de suas funcionalidades como notificar se o dispositivo está ligado e funcionando, se ele registra o tempo de uso de forma correta e por fim comunica e a verificação de casos de hiperaquecimento.
+&nbsp;&nbsp;&nbsp;&nbsp; O teste físico do dispositivo IoT do compressor tem como objetivo servir como medida de verificação do bom funcionamento da solução desenvolvida. Os testes servem para que o usuário possa ter uma melhor compreenção de como dispositivo deve se comportar em cada uma de suas funcionalidades como notificar se o dispositivo está ligado e funcionando, se ele registra o tempo de uso de forma correta e por fim comunica e a verificação de casos de hiperaquecimento. (Tabela X).
 
 **#** | **Descrição** | **Pré-condição** | **Procedimento de teste** | **Pós-condição/Resultado esperado** | **Observações**  | **Vídeo do Teste** |
 |----------|----------|----------|----------|----------|----------|------------|  
@@ -933,14 +937,14 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 &nbsp;&nbsp;&nbsp;&nbsp;A construção e os testes do dispositivo IoT para monitoramento do compressor demonstraram sua eficácia em captar informações críticas para a manutenção preditiva do equipamento. Através da verificação dos sensores de vibração e temperatura, é possível validar se o dispositivo opera conforme o esperado, detectando tanto o tempo de funcionamento do compressor quanto as condições de hiperaquecimento que exigem atenção. Dessa forma, o dispositivo previne falhas inesperadas, mas também contribui para a longevidade do equipamento, otimizando a rotina de manutenção e aprimorando a eficiência operacional
 
-### 3.4.3. Protótipo do Projeto com MQTT e I2C (sprint 3)	
+### 3.4.3. Protótipo do Projeto com MQTT e I2C	
 &nbsp;&nbsp;&nbsp;&nbsp; Nessa fase do projeto, o objetivo foi a finalização do protótipo físico e a conexão com uma interface por meio do protocolo MQTT (Message Queuing Telemetry Transport), um protocolo leve de comunicação projetado para dispositivos de baixo consumo e redes com largura de banda limitada que é amplamente utilizado para troca eficiente de mensagens entre dispositivos conectados. Isso tudo conectado a um broker MQTT que é o componente central de um sistema MQTT. Ele atua como um intermediário responsável por receber todas as mensagens de publicadores e encaminhá-las para os assinantes apropriados, ou seja, o broker o "núcleo" que conecta os dispositivos em uma rede IoT.<br>
 &nbsp;&nbsp;&nbsp;&nbsp; Nesse projeto, foi utilizado o O Ubidots, uma plataforma de Internet das Coisas (IoT) baseada em nuvem que permite a coleta, análise, visualização e gerenciamento de dados provenientes de dispositivos conectados. Ele fornece ferramentas para criar dashboards, alertas e aplicativos para monitorar e interagir com dispositivos IoT. O Ubidots utiliza o protocolo MQTT para receber e enviar dados.O broker MQTT é integrado na infraestrutura do Ubidots e ao publicar ou assinar tópicos MQTT no Ubidots,o dispositivo está se conectando a um broker MQTT gerenciado pela própria plataforma.</br>
 &nbsp;&nbsp;&nbsp;&nbsp; Na interface do Ubidots foram configurados dois deashboards, um para o dispositivo IoT da prensa e outro para o dispositivo do compressor, com o objetivo de melhorar a visuação dos dados coletados para cada máquina. As imagens dos protótipos físicos desenvolvidos estão abaixo, sendo possível observar a disposição dos elementos no protoboard.
 
 #### Dispositivo IoT para monitoramento da prensa
 
-&nbsp;&nbsp;&nbsp;&nbsp; O dispositivo abaixo permite ao usuário obeservar,por meio do display lcd,  o estado da prensa, se está ligada ou desligada, bem como o tempo de uso do óleo.
+&nbsp;&nbsp;&nbsp;&nbsp; O dispositivo abaixo permite ao usuário obeservar,por meio do display lcd,  o estado da prensa, se está ligada ou desligada, bem como o tempo de uso do óleo. (Figura X).
 
 <div align="center">
 <sub>Figura 20 - Protótipo físico IoT prensa </sub><br>
@@ -950,7 +954,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 </div>
 
 **Dashboard prensa**</br>
-&nbsp;&nbsp;&nbsp;&nbsp; O dashboard da prensa permite ao usuário compreender o estado no qual a prensa se encontra, sem precisar se deslocar até o local. Nele é possível observar se a máquina está ligada ou não, e se ele precisa realizar a troca de óleo ou não. O dashboard possibilita também registrar se o óleo foi trocado, resetando o tempo de uso. O dashboard conta também com um gráfico que registra a variação da distância da prensa ao longo do tempo.
+&nbsp;&nbsp;&nbsp;&nbsp; O dashboard da prensa permite ao usuário compreender o estado no qual a prensa se encontra, sem precisar se deslocar até o local. Nele é possível observar se a máquina está ligada ou não, e se ele precisa realizar a troca de óleo ou não. O dashboard possibilita também registrar se o óleo foi trocado, resetando o tempo de uso. O dashboard conta também com um gráfico que registra a variação da distância da prensa ao longo do tempo. (Figura X).
 
 <div align="center">
 <sub>Figura 21 - Dashboard prensa </sub><br>
@@ -959,6 +963,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
+(Tabela X).
 **#** | **Configuração do ambiente** | **Ação do usuário** | **Resposta esperada do sistema** 
 |----------|----------|----------|----------|
 |01|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT da prensa está ligado a corretamente a prensa|O usuário acessa a interface e procura pelo estado da prensa| O dashboard deve apresensar um indicador em cor vermelha ou verde, simbolizando se a máquina está desligada ou ligada.  
@@ -967,7 +972,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 |04|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT da prensa está ligado a corretamente a prensa|O usuário acessa a interface para checar a variação do da distância da prensa| O gráfico do dashboard deve apresentar a variação ao longo do tempo da distância da prensa na tela.****
 
 #### Dispositivo IoT para monitoramento do compressor
-&nbsp;&nbsp;&nbsp;&nbsp; O dispositivo IoT abaixo permite ao usuário observar, por meio do display lcd, a temperatura registrada pelo compressor, bem como o tempo de uso do óleo.
+&nbsp;&nbsp;&nbsp;&nbsp; O dispositivo IoT abaixo permite ao usuário observar, por meio do display lcd, a temperatura registrada pelo compressor, bem como o tempo de uso do óleo. (Figura X).
 
 <div align="center">
 <sub>Figura 22 - Protótipo físico IoT compressor </sub><br>
@@ -977,7 +982,7 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 </div>
 
 **Dashboard Compressor** </br>
-&nbsp;&nbsp;&nbsp;&nbsp; O dashboard do compressor permite ao usuário compreender o estado no qual a ele se encontra, sem precisar se deslocar até o local. Nele é possível observar se a máquina está ligada ou não e se ele precisa realizar a troca de óleo ou não. O dashboard possibilita também registrar se o óleo foi trocado, resetando o tempo de uso e possui um gráfico da variação da temperuatura ao longo do tempo.
+&nbsp;&nbsp;&nbsp;&nbsp;O dashboard do compressor permite ao usuário compreender o estado no qual a ele se encontra, sem precisar se deslocar até o local. Nele é possível observar se a máquina está ligada ou não e se ele precisa realizar a troca de óleo ou não. O dashboard possibilita também registrar se o óleo foi trocado, resetando o tempo de uso e possui um gráfico da variação da temperuatura ao longo do tempo. (Figura X e Tabela X).
 
 <div align="center">
 <sub>Figura 23 - Dashboard compressor </sub><br>
@@ -993,15 +998,15 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 |03|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT do compressor está ligado a corretamente ao compressor|O usuário acessa a interface após a troca de óleo ser realizada para resetar o tempo e clica no botão de registro de troca| O indicador de registro de troca de óleo deve sair da cor amarela e voltar para a cor branca.
 |04|O usuário precisa de um computador conectado na interface do ubidots e que o dispositivo da IoT do compressor está ligado a corretamente ao compressor|O usuário acessa a interface para checar a variação da temperatura do compressor| O gráfico do dashboard deve apresentar a variação da temperatura ao longo do tempo do compressor.|
 
+&nbsp;&nbsp;&nbsp;&nbsp;A conclusão desta etapa representa um marco significativo no desenvolvimento do projeto, consolidando a integração entre hardware e software para monitoramento eficiente das máquinas. A implementação do protocolo MQTT garantiu uma comunicação ágil e confiável entre os dispositivos IoT e a plataforma Ubidots, permitindo a visualização detalhada dos dados em dashboards intuitivos e personalizados para cada máquina. O sucesso na configuração e operação dos protótipos físicos, aliados à funcionalidade dos dashboards, demonstra a viabilidade do sistema e sua aplicabilidade em cenários reais, estabelecendo uma base sólida para futuras expansões e aprimoramentos no monitoramento industrial.
 
-A conclusão desta etapa representa um marco significativo no desenvolvimento do projeto, consolidando a integração entre hardware e software para monitoramento eficiente das máquinas. A implementação do protocolo MQTT garantiu uma comunicação ágil e confiável entre os dispositivos IoT e a plataforma Ubidots, permitindo a visualização detalhada dos dados em dashboards intuitivos e personalizados para cada máquina. O sucesso na configuração e operação dos protótipos físicos, aliados à funcionalidade dos dashboards, demonstra a viabilidade do sistema e sua aplicabilidade em cenários reais, estabelecendo uma base sólida para futuras expansões e aprimoramentos no monitoramento industrial.
 ### 3.4.4. Protótipo Físico do Projeto (online)
 
-Nesta seção, serão apresentados os processos necessários para garantir que o comportamento do protótipo físico esteja em conformidade com os [casos de teste](#342-protótipo-físico-do-projeto-offline) previamente definidos. Para atingir esse objetivo, serão utilizados diagramas UML (_Unified Modeling Language_), uma linguagem de modelagem utilizada para representar, de forma clara e padronizada, os aspectos estruturais e comportamentais de um sistema. Cada diagrama é elaborado com base em um caso de teste específico, detalhando as interações entre os componentes do sistema e o fluxo de execução esperado. A inclusão de diagramas UML é essencial neste contexto, pois facilita a visualização e a validação dos requisitos funcionais, além de servir como um guia estruturado para a implementação e o diagnóstico de possíveis desvios de comportamento durante o desenvolvimento e os testes do protótipo.
+&nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, serão apresentados os processos necessários para garantir que o comportamento do protótipo físico esteja em conformidade com os [casos de teste](#342-protótipo-físico-do-projeto-offline) previamente definidos. Para atingir esse objetivo, serão utilizados diagramas UML (_Unified Modeling Language_), uma linguagem de modelagem utilizada para representar, de forma clara e padronizada, os aspectos estruturais e comportamentais de um sistema. Cada diagrama é elaborado com base em um caso de teste específico, detalhando as interações entre os componentes do sistema e o fluxo de execução esperado. A inclusão de diagramas UML é essencial neste contexto, pois facilita a visualização e a validação dos requisitos funcionais, além de servir como um guia estruturado para a implementação e o diagnóstico de possíveis desvios de comportamento durante o desenvolvimento e os testes do protótipo.
 
 #### 3.4.4.1. Procedimento de ligar o dispositivo IoT da prensa
 
-O diagrama UML apresentado descreve a sequência de interações necessárias para o funcionamento do dispositivo IoT que monitora o estado da prensa utilizando um microcontrolador ESP32, sensor ultrassônico HC-SR04, LEDs indicativos e comunicação via protocolo MQTT. O fluxo detalha como os dados são coletados pelo sensor, processados pelo ESP32, sinalizados localmente com LEDs e enviados para uma plataforma remota (Ubidots) por meio de um broker MQTT. Este diagrama é uma ferramenta essencial para visualizar e entender o comportamento esperado do sistema, facilitando a validação do seu funcionamento em conformidade com os requisitos estabelecidos.
+&nbsp;&nbsp;&nbsp;&nbsp;O diagrama UML apresentado descreve a sequência de interações necessárias para o funcionamento do dispositivo IoT que monitora o estado da prensa utilizando um microcontrolador ESP32, sensor ultrassônico HC-SR04, LEDs indicativos e comunicação via protocolo MQTT. O fluxo detalha como os dados são coletados pelo sensor, processados pelo ESP32, sinalizados localmente com LEDs e enviados para uma plataforma remota (Ubidots) por meio de um broker MQTT. Este diagrama é uma ferramenta essencial para visualizar e entender o comportamento esperado do sistema, facilitando a validação do seu funcionamento em conformidade com os requisitos estabelecidos.
 
 <div align="center">
 <sub>Diagrama UML - caso de teste 01 da prensa</sub>
@@ -1023,11 +1028,11 @@ O diagrama UML apresentado descreve a sequência de interações necessárias pa
 10. O servidor Ubidots recebe e registra o valor enviado, atualizando o estado correspondente no dashboard.  
 11. O cliente Ubidots exibe o indicador de estado no painel remoto e confirma o recebimento do valor enviado.
 
-O diagrama apresentado oferece uma visão clara e detalhada das interações entre os componentes do sistema IoT, desde a coleta de dados pelo sensor até a atualização do estado no _dashboard_ remoto. Essa representação permite identificar potenciais falhas no fluxo, além de fornecer uma base sólida para a implementação e o teste do sistema. O uso combinado do sensor ultrassônico, LEDs indicativos e comunicação MQTT demonstra como a integração eficiente de _hardware_ e _software_ pode atender aos requisitos funcionais do projeto de forma robusta e confiável.
+&nbsp;&nbsp;&nbsp;&nbsp;O diagrama apresentado oferece uma visão clara e detalhada das interações entre os componentes do sistema IoT, desde a coleta de dados pelo sensor até a atualização do estado no _dashboard_ remoto. Essa representação permite identificar potenciais falhas no fluxo, além de fornecer uma base sólida para a implementação e o teste do sistema. O uso combinado do sensor ultrassônico, LEDs indicativos e comunicação MQTT demonstra como a integração eficiente de _hardware_ e _software_ pode atender aos requisitos funcionais do projeto de forma robusta e confiável.
 
 #### 3.4.4.2. Procedimento de verificar estado da prensa
 
-O diagrama UML apresentado ilustra o fluxo de interações necessárias para registrar o estado da prensa enquanto está em operação. Nesse cenário, o sistema coleta dados da redução de distância medida pelo sensor ultrassônico em resposta ao movimento da máquina, processa essas informações no ESP32 e sinaliza o estado por meio de LEDs. Em seguida, o valor calculado é enviado via protocolo MQTT para o servidor Ubidots, onde é registrado e exibido no dashboard remoto. Esse fluxo automatizado assegura a coleta precisa de dados e a comunicação eficiente entre o hardware e a interface de monitoramento, essencial para acompanhar o funcionamento da prensa em tempo real.
+&nbsp;&nbsp;&nbsp;&nbsp;O diagrama UML apresentado ilustra o fluxo de interações necessárias para registrar o estado da prensa enquanto está em operação. Nesse cenário, o sistema coleta dados da redução de distância medida pelo sensor ultrassônico em resposta ao movimento da máquina, processa essas informações no ESP32 e sinaliza o estado por meio de LEDs. Em seguida, o valor calculado é enviado via protocolo MQTT para o servidor Ubidots, onde é registrado e exibido no dashboard remoto. Esse fluxo automatizado assegura a coleta precisa de dados e a comunicação eficiente entre o hardware e a interface de monitoramento, essencial para acompanhar o funcionamento da prensa em tempo real. (Figura X).
 
 <div align="center">
 <sub>Diagrama UML - caso de teste 02 da prensa</sub>
@@ -1048,11 +1053,11 @@ O diagrama UML apresentado ilustra o fluxo de interações necessárias para reg
 9. O dashboard do cliente Ubidots atualiza o indicador de estado, exibindo "ligado".  
 10. O servidor confirma o recebimento do valor enviado via MQTT.
 
-O diagrama ilustra a sinergia entre os componentes do sistema para monitorar o funcionamento da prensa em tempo real. A integração de sensores, LEDs e comunicação MQTT proporciona uma solução robusta e eficiente, garantindo que os dados coletados sejam processados e disponibilizados no dashboard remoto de maneira confiável. Essa abordagem não só melhora a visibilidade do estado da máquina, mas também contribui para a manutenção preditiva e o acompanhamento contínuo do desempenho.
+&nbsp;&nbsp;&nbsp;&nbsp;O diagrama ilustra a sinergia entre os componentes do sistema para monitorar o funcionamento da prensa em tempo real. A integração de sensores, LEDs e comunicação MQTT proporciona uma solução robusta e eficiente, garantindo que os dados coletados sejam processados e disponibilizados no dashboard remoto de maneira confiável. Essa abordagem não só melhora a visibilidade do estado da máquina, mas também contribui para a manutenção preditiva e o acompanhamento contínuo do desempenho.
 
 #### 3.4.4.3. Procedimento de verificar o tempo total em que a prensa permaneceu ligada
 
-O diagrama a seugir descreve o processo de monitoramento do tempo de uso do óleo em uma máquina com base na interação entre o sensor de distância, o ESP32, um display LCD e o servidor Ubidots. O sistema utiliza o sensor ultrassônico para registrar o funcionamento da prensa e iniciar um cronômetro. Os dados do tempo acumulado são exibidos no display e enviados para o servidor via MQTT, onde são atualizados no dashboard. Quando a máquina para de operar, o sistema interrompe o cronômetro e mantém o tempo registrado.
+&nbsp;&nbsp;&nbsp;&nbsp;O diagrama a seugir descreve o processo de monitoramento do tempo de uso do óleo em uma máquina com base na interação entre o sensor de distância, o ESP32, um display LCD e o servidor Ubidots. O sistema utiliza o sensor ultrassônico para registrar o funcionamento da prensa e iniciar um cronômetro. Os dados do tempo acumulado são exibidos no display e enviados para o servidor via MQTT, onde são atualizados no dashboard. Quando a máquina para de operar, o sistema interrompe o cronômetro e mantém o tempo registrado. (Figura X).
 
 <div align="center">
 <sub>Diagrama UML - caso de teste 03 da prensa</sub>
@@ -1078,11 +1083,11 @@ O diagrama a seugir descreve o processo de monitoramento do tempo de uso do óle
 14. O broker MQTT encaminha o valor final para o servidor Ubidots.  
 15. O servidor confirma o recebimento do valor e registra o estado final no dashboard.
 
-Este diagrama demonstra o fluxo de trabalho de um sistema que monitora o tempo de uso do óleo em máquinas industriais, integrando hardware e software para fornecer dados precisos e em tempo real. A combinação do sensor de distância, do display LCD e da comunicação via MQTT permite uma coleta eficiente de informações e sua visualização no dashboard. A capacidade de registrar o tempo acumulado mesmo após a parada da máquina garante a integridade dos dados, oferecendo suporte valioso para a manutenção preditiva e a gestão de recursos.
+&nbsp;&nbsp;&nbsp;&nbsp;Este diagrama demonstra o fluxo de trabalho de um sistema que monitora o tempo de uso do óleo em máquinas industriais, integrando hardware e software para fornecer dados precisos e em tempo real. A combinação do sensor de distância, do display LCD e da comunicação via MQTT permite uma coleta eficiente de informações e sua visualização no dashboard. A capacidade de registrar o tempo acumulado mesmo após a parada da máquina garante a integridade dos dados, oferecendo suporte valioso para a manutenção preditiva e a gestão de recursos.
 
 #### 3.4.4.4. Procedimento de verificar notificação da troca de óleo
 
-O diagrama UML descreve o processo de monitoramento do tempo de uso de uma máquina industrial utilizando um sensor ultrassônico, um microcontrolador ESP32, e integração com o servidor Ubidots via protocolo MQTT. Ele detalha as interações entre os componentes do sistema, desde a detecção do tempo de operação até a notificação no dashboard do cliente sobre a necessidade de manutenção.
+&nbsp;&nbsp;&nbsp;&nbsp;O diagrama UML descreve o processo de monitoramento do tempo de uso de uma máquina industrial utilizando um sensor ultrassônico, um microcontrolador ESP32, e integração com o servidor Ubidots via protocolo MQTT. Ele detalha as interações entre os componentes do sistema, desde a detecção do tempo de operação até a notificação no dashboard do cliente sobre a necessidade de manutenção. (Figura x).
 
 <div align="center">
 <sub>Diagrama UML - caso de teste 04 da prensa</sub>
@@ -1101,11 +1106,11 @@ O diagrama UML descreve o processo de monitoramento do tempo de uso de uma máqu
 7. O servidor Ubidots notifica o cliente sobre a necessidade de manutenção, atualizando o dashboard.  
 8. O broker MQTT confirma o recebimento dos dados ao ESP32.
 
-O diagrama apresenta um sistema automatizado eficiente que monitora o tempo de uso da máquina, sinaliza a necessidade de manutenção localmente com um LED e envia os dados para a nuvem. A integração entre os dispositivos IoT e o servidor Ubidots garante a rastreabilidade do tempo de operação e uma interface amigável para o cliente no dashboard.
+&nbsp;&nbsp;&nbsp;&nbsp;O diagrama apresenta um sistema automatizado eficiente que monitora o tempo de uso da máquina, sinaliza a necessidade de manutenção localmente com um LED e envia os dados para a nuvem. A integração entre os dispositivos IoT e o servidor Ubidots garante a rastreabilidade do tempo de operação e uma interface amigável para o cliente no dashboard.
 
 #### 3.4.4.5. Procedimento de ativar o botão de troca de óleo
 
-O diagrama detalha o processo de reinicialização do monitoramento do tempo de uso de uma máquina industrial após a troca do óleo. Ele descreve as interações entre os componentes, desde o acionamento manual pelo usuário até a atualização no servidor Ubidots, indicando que a manutenção foi realizada.
+&nbsp;&nbsp;&nbsp;&nbsp;O diagrama detalha o processo de reinicialização do monitoramento do tempo de uso de uma máquina industrial após a troca do óleo. Ele descreve as interações entre os componentes, desde o acionamento manual pelo usuário até a atualização no servidor Ubidots, indicando que a manutenção foi realizada. (Figura X).
 
 <div align="center">
 <sub>Diagrama UML - caso de teste 05 da prensa</sub>
@@ -1125,11 +1130,11 @@ O diagrama detalha o processo de reinicialização do monitoramento do tempo de 
 8. O servidor Ubidots remove a notificação de necessidade de troca de óleo no dashboard do cliente.  
 9. O broker MQTT confirma o recebimento do novo estado ao ESP32.
 
-Este diagrama demonstra a funcionalidade de redefinição do sistema após a manutenção, garantindo que o monitoramento seja retomado com novos parâmetros e que as notificações no dashboard reflitam o estado atualizado da máquina.
+&nbsp;&nbsp;&nbsp;&nbsp;Este diagrama demonstra a funcionalidade de redefinição do sistema após a manutenção, garantindo que o monitoramento seja retomado com novos parâmetros e que as notificações no dashboard reflitam o estado atualizado da máquina.
 
 #### 3.4.4.6. Procedimento de ligar o dispositivo IoT do compressor
 
-Este diagrama descreve o processo de monitoramento das condições de operação de um compressor utilizando sensores conectados a um ESP32. Ele detalha as interações desde a inicialização do sistema até a atualização do estado no dashboard do cliente Ubidots.
+&nbsp;&nbsp;&nbsp;&nbsp;Este diagrama descreve o processo de monitoramento das condições de operação de um compressor utilizando sensores conectados a um ESP32. Ele detalha as interações desde a inicialização do sistema até a atualização do estado no dashboard do cliente Ubidots. (Figura X).
 
 <div align="center">
 <sub>Diagrama UML - caso de teste 01 do compressor</sub>
@@ -1154,11 +1159,11 @@ Este diagrama descreve o processo de monitoramento das condições de operação
 11. O cliente Ubidots atualiza o dashboard, exibindo o estado atualizado do compressor.  
 12. O broker MQTT confirma o recebimento do valor ao ESP32.
 
-Este diagrama ilustra o fluxo de informações no monitoramento do compressor, destacando o papel do ESP32 na leitura dos sensores e comunicação com o broker MQTT e o servidor Ubidots. Essa integração permite um acompanhamento em tempo real das condições de operação do equipamento.
+&nbsp;&nbsp;&nbsp;&nbsp;Este diagrama ilustra o fluxo de informações no monitoramento do compressor, destacando o papel do ESP32 na leitura dos sensores e comunicação com o broker MQTT e o servidor Ubidots. Essa integração permite um acompanhamento em tempo real das condições de operação do equipamento.
 
 #### 3.4.4.7. Procedimento de verificar a leitura da vibração pelo dispositivo IoT
 
-O diagrama descreve um fluxo simplificado que detalha a interação entre o compressor, o sensor de aceleração MMA8452 e o ESP32. Ele ilustra a captura e o processamento de dados de vibração em um cenário de teste básico.
+&nbsp;&nbsp;&nbsp;&nbsp;O diagrama descreve um fluxo simplificado que detalha a interação entre o compressor, o sensor de aceleração MMA8452 e o ESP32. Ele ilustra a captura e o processamento de dados de vibração em um cenário de teste básico. (Figura X).
 
 <div align="center">
 <sub>Diagrama UML - caso de teste 02 do compressor</sub>
@@ -1173,11 +1178,11 @@ O diagrama descreve um fluxo simplificado que detalha a interação entre o comp
 3. O sensor MMA8452 mede os valores de aceleração nos eixos X, Y e Z.
 4. O ESP32 processa os dados lidos do sensor e exibe os valores de aceleração no monitor serial.
 
-Este diagrama é ideal para validar o funcionamento do sensor de aceleração e do ESP32 em um ambiente controlado. Ele fornece uma base sólida para depuração e ajustes antes da integração com outros componentes do sistema.
+&nbsp;&nbsp;&nbsp;&nbsp;Este diagrama é ideal para validar o funcionamento do sensor de aceleração e do ESP32 em um ambiente controlado. Ele fornece uma base sólida para depuração e ajustes antes da integração com outros componentes do sistema.
 
 #### 3.4.4.8. Procedimento de verificar o tempo total em que o compressor permaneceu ligado
 
-O diagrama que segue detalha o ciclo operacional de um sistema IoT aplicado ao monitoramento de um compressor. Ele ilustra como o tempo de uso do óleo é monitorado e exibido em um display LCD, além de como os dados são transmitidos via MQTT para o servidor Ubidots. O fluxo de trabalho abrange desde a inicialização do compressor até a interrupção do monitoramento ao desligá-lo.
+&nbsp;&nbsp;&nbsp;&nbsp;O diagrama que segue detalha o ciclo operacional de um sistema IoT aplicado ao monitoramento de um compressor. Ele ilustra como o tempo de uso do óleo é monitorado e exibido em um display LCD, além de como os dados são transmitidos via MQTT para o servidor Ubidots. O fluxo de trabalho abrange desde a inicialização do compressor até a interrupção do monitoramento ao desligá-lo. (Figura X).
 
 **Passos do Processo**
 
@@ -1204,11 +1209,11 @@ O diagrama que segue detalha o ciclo operacional de um sistema IoT aplicado ao m
 15. O broker MQTT confirma o recebimento dos dados.
 16. O servidor Ubidots registra o valor final e para o contador no dashboard do cliente.
 
-Esse diagrama demonstra como um sistema IoT pode gerenciar e monitorar variáveis operacionais críticas de um compressor, integrando sensores, um microcontrolador e a nuvem para oferecer uma solução automatizada e acessível. Este processo assegura que os dados sejam registrados e exibidos para facilitar decisões baseadas em métricas confiáveis.
+&nbsp;&nbsp;&nbsp;&nbsp;Esse diagrama demonstra como um sistema IoT pode gerenciar e monitorar variáveis operacionais críticas de um compressor, integrando sensores, um microcontrolador e a nuvem para oferecer uma solução automatizada e acessível. Este processo assegura que os dados sejam registrados e exibidos para facilitar decisões baseadas em métricas confiáveis.
 
 #### 3.4.4.9. Procedimento de verificar a leitura da temperatura pelo dispositivo IoT
 
-Este diagrama descreve o processo de monitoramento da temperatura de um compressor usando um sensor BME280 e um ESP32. Ele ilustra as interações desde a inicialização do sistema até a exibição da temperatura no display LCD e sua atualização em um dashboard conectado ao servidor Ubidots.
+&nbsp;&nbsp;&nbsp;&nbsp;Este diagrama descreve o processo de monitoramento da temperatura de um compressor usando um sensor BME280 e um ESP32. Ele ilustra as interações desde a inicialização do sistema até a exibição da temperatura no display LCD e sua atualização em um dashboard conectado ao servidor Ubidots. (Figura X).
 
 <div align="center">
 <sub>Diagrama UML - caso de teste 04 do compressor</sub>
@@ -1231,11 +1236,11 @@ Este diagrama descreve o processo de monitoramento da temperatura de um compress
 8. O cliente Ubidots atualiza o dashboard com a temperatura atualizada do compressor.  
 9. O broker MQTT confirma o recebimento do valor ao ESP32.
 
-Este diagrama destaca como o ESP32 gerencia a coleta e exibição de dados, conectando diferentes dispositivos e plataformas para fornecer monitoramento em tempo real e centralizado da temperatura do compressor.
+&nbsp;&nbsp;&nbsp;&nbsp;Este diagrama destaca como o ESP32 gerencia a coleta e exibição de dados, conectando diferentes dispositivos e plataformas para fornecer monitoramento em tempo real e centralizado da temperatura do compressor.
 
 #### 3.4.4.10. Procedimento de verificar a notificação de superaquecimento do compressor
 
-Este diagrama descreve o processo de monitoramento e alerta de superaquecimento de um compressor. Ele demonstra as interações entre os componentes, como o sensor BME280, ESP32, LED, buzzer e o servidor Ubidots, para monitorar a temperatura, emitir alertas locais e atualizar dados em um dashboard remoto.
+&nbsp;&nbsp;&nbsp;&nbsp;Este diagrama descreve o processo de monitoramento e alerta de superaquecimento de um compressor. Ele demonstra as interações entre os componentes, como o sensor BME280, ESP32, LED, buzzer e o servidor Ubidots, para monitorar a temperatura, emitir alertas locais e atualizar dados em um dashboard remoto. (Figura X).
 
 <div align="center">
 <sub>Diagrama UML - caso de teste 05 do compressor</sub>
@@ -1258,11 +1263,11 @@ Este diagrama descreve o processo de monitoramento e alerta de superaquecimento 
 9. O cliente Ubidots atualiza o dashboard, exibindo a temperatura atualizada do compressor.  
 10. O broker MQTT confirma o recebimento do valor ao ESP32.
 
-Este diagrama ressalta a funcionalidade de alerta local combinada com o monitoramento remoto. Ele integra sensores e sistemas de comunicação para garantir uma resposta rápida em caso de falhas operacionais, como superaquecimento do compressor.
+&nbsp;&nbsp;&nbsp;&nbsp;Este diagrama ressalta a funcionalidade de alerta local combinada com o monitoramento remoto. Ele integra sensores e sistemas de comunicação para garantir uma resposta rápida em caso de falhas operacionais, como superaquecimento do compressor.
 
-Concluindo, essa seção demonstrou, por meio de diagramas UML e procedimentos detalhados, uma visão clara do funcionamento do protótipo físico, evidenciando a integração entre sensores, comunicação com o servidor e exibição de dados no _dashboard_. Esses modelos não apenas asseguram a validação funcional do sistema, mas também facilitam ajustes durante o desenvolvimento, garantindo que o projeto atenda aos requisitos propostos com eficiência e confiabilidade.
+&nbsp;&nbsp;&nbsp;&nbsp;Concluindo, essa seção demonstrou, por meio de diagramas UML e procedimentos detalhados, uma visão clara do funcionamento do protótipo físico, evidenciando a integração entre sensores, comunicação com o servidor e exibição de dados no _dashboard_. Esses modelos não apenas asseguram a validação funcional do sistema, mas também facilitam ajustes durante o desenvolvimento, garantindo que o projeto atenda aos requisitos propostos com eficiência e confiabilidade.
 
-### 3.4.5. Protótipo Final do Projeto (sprint 5)	
+### 3.4.5. Protótipo Final do Projeto
 
 _Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
 Também inclua figuras da versão final do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
@@ -1285,18 +1290,24 @@ _Escreva, de forma resumida, sobre os principais resultados do seu projeto e fa�
 
 # <a name="c5"></a>5. Referências
 
-_Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site: <br>
-LUCK, Heloisa. Liderança em gestão escolar. 4. ed. Petrópolis: Vozes, 2010. <br>
-SOBRENOME, Nome. Título do livro: subtítulo do livro. Edição. Cidade de publicação: Nome da editora, Ano de publicação. <br>
+[1] NAPOLEÃO, B. M. (2019). Matriz de Riscos: Matriz de Probabilidade e Impacto. Disponível em: <https://ferramentasdaqualidade.org/matriz-de-riscos-matriz-de-probabilidade-e-impacto/>. Acesso em: 17 out. 2024. <a name="foot1"></a>
 
-NAPOLEÃO, B. M. (2019). Matriz de Riscos: Matriz de Probabilidade e Impacto. Disponível em: https://ferramentasdaqualidade.org/matriz-de-riscos-matriz-de-probabilidade-e-impacto/. Acesso em: 17 out. 2024.
+[2] INTELI - Instituto de Tecnologia e Liderança. (2023). Elétron [projeto na internet]. Acesso em 16 out. 2024. Disponível em: <https://github.com/InteliProjects/2023M4T9Inteli-grupo4/blob/main/document/documentacao.md> <a name="foot2"></a>
 
-Disponível em: https://adalove.inteli.edu.br/feed. Acesso em: 1 out. 2023 <br>
-Disponível em: LINK DO SITE. Acesso em: Dia Mês Ano_
+[3] DOS, C. Instituto de Pesquisas Tecnológicas do Estado de São Paulo. (2024). Disponível em: <https://pt.wikipedia.org/wiki/Instituto_de_Pesquisas_Tecnol%C3%B3gicas_do_Estado_de_S%C3%A3o_Paulo>. Acesso em: 16 out. 2024. <a name="foot3"></a>
 
-INTELI - Instituto de Tecnologia e Liderança. Elétron [projeto na internet]. São Paulo; 2023 [acesso em 16 out. 2024]. Disponível em: https://github.com/InteliProjects/2023M4T9Inteli-grupo4/blob/main/document/documentacao.md
+[4] INTELI - Instituto de Tecnologia e Liderança. (2024). Autoestudo RM-ODP Hayashi. Disponível em: <https://drive.google.com/file/d/11aZivxH_0z-Xs-asljj7SV_4xkfmx90K/view>. Acesso em 11 nov. 2024. <a name="foot4"></a>
 
-1 - DOS, C. Instituto de Pesquisas Tecnológicas do Estado de São Paulo. Disponível em: <https://pt.wikipedia.org/wiki/Instituto_de_Pesquisas_Tecnol%C3%B3gicas_do_Estado_de_S%C3%A3o_Paulo>. Acesso em: 16 out. 2024.
+[5] KOREWIRELESS. (2024). A importância da segurança dos dados em dispositivos IoT. Disponível em: <https://br.korewireless.com/blog/a-import%C3%A2ncia-da-seguran%C3%A7a-dos-dados-em-dispositivos-iot> Acesso em 16 out. 2024. <a name="foot5"></a>
 
-2 - INTELI - Instituto de Tecnologia e Liderança. Autoestudo RM-ODP Hayashi. São Paulo; 2024 [acesso em 11 nov. 2024]. Disponível em: http://w.cetesb.sp.gov.br/Solo/relatorios/ rsdomiciliares 2004.zip
-](https://drive.google.com/file/d/11aZivxH_0z-Xs-asljj7SV_4xkfmx90K/view)
+[6] RAEBURN, Alicia. (2024). Análise SWOT/FOFA: o que é e como usá-la (com exemplos). Asana. Disponível em: <https://asana.com/pt/resources/swot-analysis> Acesso em 14 out. 2024. <a name="foot6"></a>
+
+[7] DE LUCCA, Roberta. (2024). Matriz de risco: o que é e como fazer. ESPM. Disponível em: <https://www.espm.br/blog/matriz-de-risco-o-que-e-e-como-fazer/> Acesso em 15 out. 2024. <a name="foot7"></a>
+
+[8] RUSHIKEN, Amanda. (2023). Value Proposition Canvas: o que é e como funciona essa metodologia?. G4 Educação. Disponível em: <https://g4educacao.com/blog/value-proposition-canvas> Acesso em 15 out. 2024. <a name="foot8"></a>
+
+[9] OBJECTIVE. (2023). O papel da jornada do usuário no sucesso dos negócios digitais. Disponível em: <https://www.objective.com.br/insights/o-papel-da-jornada-do-usuario-no-sucesso-dos-negocios-digitais/#:~:text=A%20jornada%20do%20usu%C3%A1rio%20%C3%A9,%2C%20considera%C3%A7%C3%A3o%2C%20decis%C3%A3o%20e%20fideliza%C3%A7%C3%A3o> Acesso em 30 out. 2024. <a name="foot9"></a>
+
+[10] - SIQUEIRA, André. (2024). Persona: o que é, como definir e por que criar uma para sua empresa [+ exemplos práticos e um gerador]. RD STATION. Disponível em: <https://www.rdstation.com/blog/marketing/persona-o-que-e/>. Acesso em: 22 out. 2024. <a name="foot10"></a>
+
+[11] - WILLIANS, Wesley. (2022). Arquitetura de Software vs Arquitetura de Solução. FULL CYCLE. Disponível em: <https://fullcycle.com.br/arquitetura-de-software-vs-arquitetura-de-solucao/>. Acesso em: 11 nov. 2024.<a name="foot11"></a>
