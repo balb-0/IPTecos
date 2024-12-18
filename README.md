@@ -6,7 +6,7 @@
 
 <br>
 
-# Nome do projeto
+# IPTecos
 
 ## IPTecos
 
@@ -57,8 +57,7 @@ Dentre os arquivos e pastas presentes na raiz do projeto, definem-se:
 ## 🔧 Instalação
 
 Link para o manual de instruções:
-
-<a href="https://docs.google.com/document/d/1r6gb7Dz9eBAgVkeG_7OBHcM1a3CfNbho/edit" target='_blank'>https://docs.google.com/document/d/1r6gb7Dz9eBAgVkeG_7OBHcM1a3CfNbho/edit</a>
+<a href="https://drive.google.com/file/d/1WWY6nKuDHp_B_RLZCVzt6AWH0VJqaaJ-/view?usp=sharing" target='_blank'>Manual de Instruções</a>.
 
 
 ## 🗃 Histórico de lançamentos
