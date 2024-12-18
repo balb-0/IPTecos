@@ -37,8 +37,7 @@
 A solução será implementada como um sistema integrado aos equipamentos, funcionando continuamente e coletando dados em tempo real. Esses dados serão transmitidos para uma central de controle, gerando automaticamente alertas e relatórios de manutenção. O sistema terá uma interface amigável para facilitar o acompanhamento pelos técnicos e engenheiros.
 
 
-
-Inclua um link para o vídeo de demonstração do funcionamento de seu projeto (sprint 5)
+<a href="https://youtu.be/6CThEFOIjOc" target='_blank'>Link para o vídeo demonstrativo do compressor</a>
 
 
 ## 📁 Estrutura de pastas
