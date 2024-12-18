@@ -25,6 +25,8 @@
 
 [5. Referências](#c5)
 
+[Anexos](#c6)
+
 <br>
 
 
@@ -1469,3 +1471,9 @@ Essa abordagem proporciona não apenas a coleta e visualização dos dados em te
 [10] - SIQUEIRA, André. (2024). Persona: o que é, como definir e por que criar uma para sua empresa [+ exemplos práticos e um gerador]. RD STATION. Disponível em: <https://www.rdstation.com/blog/marketing/persona-o-que-e/>. Acesso em: 22 out. 2024. <a name="foot10"></a>
 
 [11] - WILLIANS, Wesley. (2022). Arquitetura de Software vs Arquitetura de Solução. FULL CYCLE. Disponível em: <https://fullcycle.com.br/arquitetura-de-software-vs-arquitetura-de-solucao/>. Acesso em: 11 nov. 2024.<a name="foot11"></a>
+
+# <a name="c6"></a> Anexos
+
+Segue o anexo do Manual de instrução: [Manual de Instrução](/document/Manual%20de%20Instruções%20Módulo%204%20-%20IPTecos.pdf).
+
+Segue o anexo dos arquivos para corte à laser e impressão 3d: <a href="https://drive.google.com/drive/folders/1-U-2lCGGvfBcCm0yY9I7cU23F2v7Lz_r?usp=sharing">Link do Drive</a>.
