@@ -1014,6 +1014,8 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
+[](#3445-procedimento-de-ativar-o-botão-de-troca-de-óleo)
+
 **Passos do Processo**
 
 1. O usuário conecta a fonte de energia para inicializar o sistema.  
@@ -1269,10 +1271,58 @@ A revisão deverá incluir comentários sobre cada ponto levantado, mostrando co
 
 ### 3.4.5. Protótipo Final do Projeto
 
-_Registre as situações de uso do sistema revisadas utilizando a modelagem UML para descrever os fluxos de teste. <br>
-Também inclua figuras da versão final do protótipo físico e dashboards, além de descrições dos testes realizados para ilustrar o funcionamento do protótipo._
+&nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, serão apresentados os processos relacionados às interações com os protótipos finais, baseados nos [casos de teste](#342-protótipo-físico-do-projeto-offline). Esses processos representam as funcionalidades principais e as ações disponíveis para cada tipo de máquina monitorada, sendo ilustrados por meio de diagramas UML específicos para cada atividade. Além disso, será feita uma demonstração prática de cada processo descrito, utilizando vídeos que mostram o funcionamento real dos dispositivos no contexto simulado de monitoramento das máquinas prensa e compressor de ar.
+
+#### 3.4.5.1 Protótipo Final do Dispositivo de Monitoramento da Prensa
+
+&nbsp;&nbsp;&nbsp;&nbsp;Nesta subseção, são descritos os processos associados ao dispositivo IoT desenvolvido para o monitoramento da prensa. Cada funcionalidade foi elaborada com base em situações práticas que ocorrem no uso diário da máquina, de forma que o dispositivo atenda às necessidades de supervisão e manutenção. Os processos foram documentados em uma tabela que relaciona os casos de teste, os respectivos diagramas UML e vídeos de demonstração que exemplificam o funcionamento do sistema na prática.  
+
+| **Caso de teste**                                                                                         | **Diagrama UML**                                                                                  | **Vídeo de demonstração**                                                                     |
+|-----------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|
+| Verificação para checar se o dispositivo IoT está ligado.                                                 | [Diagrama UML 1](#3441-procedimento-de-ligar-o-dispositivo-iot-da-prensa)                         | [Link do vídeo de demonstração 1](https://youtube.com/shorts/YFqT5zZgsZ4?si=Gu-ba4nfzZ0rPpqI) |
+| Verificação do estado(Ligado/Desligado) corredo da prensa.                                                | [Diagrama UML 2](#3442-procedimento-de-verificar-estado-da-prensa)                                | [Link do vídeo de demonstração 2](https://youtube.com/shorts/Ry0grD9ZtCk?si=pUX1vCld-DvQNNu8) |
+| Verificação para chechar se o dispositivo está registrando o tempo total que a máquina permaneceu ligada. | [Diagrama UML 3](#3443-procedimento-de-verificar-o-tempo-total-em-que-a-prensa-permaneceu-ligada) | [Link do vídeo de demonstração 3](https://youtube.com/shorts/I4A5V3ld5l4?si=ML38ZTi_dBOkHUbY) |
+| Verificação para checar se o dispositivo IoT notifica a troca de óleo.                                    | [Diagrama UML 4](#3444-procedimento-de-verificar-notificação-da-troca-de-óleo)                    | [Link do vídeo de demonstração 4](https://youtu.be/DoAhofVMEsQ?si=QSWPuzV4zbN2Uo4T)           |
+| Verificação para checar se o dispositivo reinia o tempo de uso do óleo após o botão ser pressionado.      | [Diagrama UML 5](#3445-procedimento-de-ativar-o-botão-de-troca-de-óleo)                           | [Link do vídeo de demonstração 5](https://youtu.be/3EDGXAyfA_g?si=XnV3ld27vRz1dU6k)           |
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os processos descritos abrangem funcionalidades do monitoramento da prensa. O primeiro caso verifica se o dispositivo IoT está ligado, garantindo que o monitoramento possa ser iniciado. Em seguida, há um processo para checar o estado de funcionamento da prensa (ligada ou desligada), permitindo que o operador acompanhe o status em tempo real. Outra funcionalidade importante é a verificação do tempo total que a prensa permaneceu ligada, fornecendo métricas úteis para avaliação do uso e planejamento de manutenções. Além disso, o dispositivo IoT é capaz de notificar o operador tanto por meio do _dashboard_ Ubidots quanto por meio de serviço SMS sobre a necessidade de troca de óleo, com base no tempo de uso acumulado. Essa funcionalidade tem o objetivo de prolongar a vida útil do equipamento e manter sua eficiência. Por fim, há um processo para reiniciar o tempo de uso do óleo após a realização da troca, por meio de um botão específico também localizado no _dashboard_. 
+
+<div align="center">
+<sub>Figura X - Protótipo Final Dispositivo Prensa</sub>
+<img src="../assets/prototipo_final_prensa.jpg">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A tabela apresentada reúne os principais processos relacionados ao dispositivo IoT da prensa, proporcionando uma visão clara a respeito das funcionalidades implementadas. Os diagramas UML e vídeos de demonstração complementam a documentação, permitindo uma compreensão detalhada do funcionamento de cada processo.
+
+#### 3.4.5.2 Protótipo Final do Dispositivo de Monitoramento do Compressor
+
+&nbsp;&nbsp;&nbsp;&nbsp;Nesta subseção, são descritos os processos associados ao dispositivo IoT desenvolvido para o monitoramento do compressor de ar. Cada funcionalidade foi projetada para atender a situações práticas de uso, de modo que o dispositivo auxilie na supervisão e manutenção do equipamento. Os processos estão organizados em uma tabela que relaciona os casos de teste, os respectivos diagramas UML e vídeos de demonstração, permitindo uma compreensão nítida e detalhada de cada atividade.
+
+| **Caso de teste**                                                                   | **Diagrama UML**                                                                                      | **Vídeo de demonstração**                                                            |
+|-------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
+| Verificação para checar se o dispositivo IoT inicializa corretamente.               | [Diagrama UML 1](#3446-procedimento-de-ligar-o-dispositivo-iot-do-compressor)                         | [Link do vídeo de demonstração 6](https://youtu.be/EnKXOPZ-NhY?si=L-LiiF01qOiO2JEM)  |
+| Verificação do sensor de vibração e leitura correta dos valores dos eixos X, Y e Z. | [Diagrama UML 2](#3447-procedimento-de-verificar-a-leitura-da-vibração-pelo-dispositivo-iot)          | [Link do vídeo de demonstração 7](https://youtu.be/qhJirn91vfk?si=G8zrkNpMCvcws3_t)  |
+| Verificação do tempo total que o compressor ficou ligado.                           | [Diagrama UML 3](#3448-procedimento-de-verificar-o-tempo-total-em-que-o-compressor-permaneceu-ligado) | [Link do vídeo de demonstração 8](https://youtu.be/9HxwbTIinsw?si=tT2YU0j_F3e5k-dg)  |
+| Verificação da leitura de temperatura pelo sensor.                                  | [Diagrama UML 4](#3449-procedimento-de-verificar-a-leitura-da-temperatura-pelo-dispositivo-iot)       | [Link do vídeo de demonstração 9](https://youtu.be/qGTB0sHXy0s?si=1Lhi6yEzzFWuPHqr)  |
+| Verificação do alerta de hiperaquecimento.                                          | [Diagrama UML 5](#34410-procedimento-de-verificar-a-notificação-de-superaquecimento-do-compressor)    | [Link do vídeo de demonstração 10](https://youtu.be/2kLWA772lSo?si=ybXXYH5o7UWlpgxx) |
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os processos documentados abrangem funcionalidades necessárias ao monitoramento do compressor de ar. O primeiro caso verifica se o dispositivo IoT inicializa corretamente, assegurando que o sistema está pronto para operação. Em seguida, há uma funcionalidade que avalia o sensor de vibração, registrando leituras precisas dos valores nos eixos X, Y e Z, o que é fundamental para monitorar o desempenho do compressor. Outra funcionalidade destacada é a verificação do tempo total que o compressor permaneceu ligado, proporcionando métricas úteis para o gerenciamento de uso. Além disso, o dispositivo inclui um sensor de temperatura para monitorar variações térmicas, permitindo a identificação de possíveis anomalias. Complementando esse recurso, há um sistema de alerta de hiperaquecimento que notifica o operador tanto via _dashboard_ Ubidots quanto via serviço SMS sempre que a temperatura ultrapassa limites seguros, evitando danos ao equipamento. Esses processos foram desenvolvidos para oferecer um monitoramento eficiente e integrado, alinhado às necessidades operacionais do compressor de ar.
+
+<div align="center">
+<sub>Figura X - Protótipo Final Dispositivo Compressor</sub>
+<img src="../assets/prototipo_final_compressor (1).jpg">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A tabela apresentada resume os processos essenciais do dispositivo IoT para o compressor de ar, destacando as principais funcionalidades e suas aplicações práticas. Os diagramas UML e vídeos de demonstração fornecem suporte visual e prático à documentação, facilitando a compreensão detalhada do sistema e reforçando sua eficiência no monitoramento e manutenção do equipamento.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Com a documentação detalhada dos processos associados aos protótipos finais dos dispositivos IoT para a prensa e o compressor de ar, é possível demonstrar a funcionalidade de cada sistema. A integração entre casos de teste, diagramas UML e vídeos de demonstração permite uma visão abrangente das capacidades implementadas, destacando a eficácia das soluções propostas para atender às necessidades de monitoramento e manutenção das máquinas. Nesse sentido, é possível observar a aplicabilidade prática dos dispositivos, o que proporciona um suporte importante para futuras implementações e aprimoramentos tecnológicos no contexto da supervisão industrial inteligente.
 
 ### 3.4.6. Testes de Usabilidade 
+
+
+### 3.4.6. Testes de Usabilidade
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os testes de usabilidade foram realizados no Inteli, localizado em São Paulo, SP, no dia 2 de dezembro de 2024. O objetivo principal foi validar a funcionalidade da aplicação IoT destinada ao monitoramento de vibração, considerando dois cenários de uso: o monitoramento de vibração em um compressor e em uma prensa. O público presente incluiu orientadores, professores e alunos das turmas 11 e 12, que participaram ativamente do processo, oferecendo observações e feedbacks valiosos durante o experimento.  
 
