@@ -735,9 +735,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 
 &nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, a definição dos requisitos não funcionais é importante para garantir que nossa solução não apenas funcione, mas também cumpra os padrões de eficiência, compatibilidade, usabilidade, confiabilidade, segurança, manutenibilidade e portabilidade. Esses requisitos são essenciais para definir a qualidade do sistema, tornando-o mais eficiente.  
 
-
-
-### 3.3.4. Arquitetura da Solução
+### 3.3.3. Arquitetura da Solução
 
 &nbsp;&nbsp;&nbsp;&nbsp;A arquitetura de solução define a estrutura e a organização dos componentes de um sistema para atender aos requisitos de um projeto. No contexto atual, em que se desenvolveu dois dispositivo IoT para monitoramento de máquinas, a arquitetura de solução especifica os elementos essenciais para capturar, processar e transmitir dados das máquinas monitoradas até um _dashboard_ remoto. Essa estrutura permite uma comunicação eficiente entre os sensores, microcontroladores e sistemas de comunicação, garantindo que as informações das máquinas sejam coletadas em tempo real, transmitidas via protocolo MQTT e apresentadas ao usuário final em uma interface intuitiva. Dessa forma, a arquitetura visa não só monitorar as condições das máquinas, mas também facilitar intervenções rápidas e embasadas quando necessário. (Wesley Willians, 2022)<sup>[11](#foot11)</sup>. (Figura 17).
 
@@ -801,7 +799,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 
 &nbsp;&nbsp;&nbsp;&nbsp;Em conclusão, a arquitetura da solução foi pensada para integrar tecnologia IoT e monitoramento remoto de forma eficiente, atendendo a uma variedade de requisitos funcionais e não funcionais essenciais para o gerenciamento de equipamentos industriais. Com o uso de sensores específicos, microcontroladores, protocolo MQTT e a plataforma Ubidots, a solução possibilita o monitoramento em tempo real, armazenamento seguro de dados e geração de alertas visuais, garantindo tanto a disponibilidade das informações quanto a usabilidade da interface para o cliente. A estrutura modular e a compatibilidade com processos de análise de dados, bem como a documentação nítida e acessível, contribuem para a escalabilidade e manutenção do sistema, proporcionando uma experiência de usuário confiável e amigável. Assim, a arquitetura cumpre seu papel ao facilitar a manutenção preditiva e o controle remoto, promovendo uma melhor gestão dos equipamentos monitorados.
 
-### 3.3.5. Arquitetura do Protótipo
+### 3.3.4. Arquitetura do Protótipo
 
 &nbsp;&nbsp;&nbsp;&nbsp; A arquitetura do protótipo define a estrutura e a organização das tecnologias de um sistema para atender aos requisitos de um projeto. No contexto atual, em que se desenvolveu dois dispositivos IoT para monitoramento de máquinas, a arquitetura do protótipo especifica as tecnologias utilizadas, como os sensores ,microcontroladores e softwares, bem como suas funções dentro do projeto. Construir uma boa arquitetura do protótipo é extremamente importante pois proporciona uma base sólida para o desenvolvimento do projeto, o que por sua vez colabora para que o projeto atenda aos requisitos predefinidos. Dessa forma, a arquitetura do protótipo proporciona uma visão mais clara sobre o projeto IoT desenvolvido para o IPT. (Figura 18).
 
@@ -856,7 +854,7 @@ Pablo revisa o sistema periodicamente para verificar a situação das máquinas,
 
 
 
-### 3.3.6. Arquitetura Refinada da Solução
+### 3.3.5. Arquitetura Refinada da Solução
 
 A arquitetura da solução é composta por dispositivos IoT, uma camada de comunicação baseada em **MQTT** e um sistema de armazenamento e visualização **Ubidots**. Essa arquitetura foi ajustada e refinada a partir das sessões anteriores, com o objetivo de suportar de maneira sólida os requisitos funcionais e não funcionais estabelecidos.
 
@@ -890,10 +888,11 @@ A comunicação ocorre de maneira **bidirecional**, permitindo que dados sejam e
 **Dashboard**  
 - Foi adicionado somente o **tempo de uso da prensa** em minutos para melhor visualização.
 
----
 
 ### **Como a Arquitetura Suporta os Requisitos Funcionais e Não Funcionais**
-A tabela a seguir destaca a relação entre os requisitos funcionais, não funcionais e os componentes da arquitetura:
+O Quadro a seguir destaca a relação entre os requisitos funcionais, não funcionais e os componentes da arquitetura:(Quadro 6)
+
+<sub>Quadro 6 - Relação entre requisitos funcionais, não funcionais e componentes </sub> <br>
 
 | **Requisitos Funcionais** | **Componentes Técnicos Associados** | **Requisitos Não Funcionais Relacionados** | **Justificativa** |
 |---------------------------|-------------------------------------|------------------------------------------|------------------|
@@ -903,7 +902,12 @@ A tabela a seguir destaca a relação entre os requisitos funcionais, não funci
 | **RF04**: Visualização gráfica do status das máquinas, incluindo alertas no dashboard Ubidots. | Dashboard Ubidots, protocolo MQTT. | **RNF02**: A interface intuitiva melhora a experiência do usuário na visualização dos dados. **RNF01**: O dashboard inclui um manual de instruções para fácil compreensão do sistema. | A interface intuitiva (RNF02) e o manual de instruções (RNF01) complementam a funcionalidade de apresentação dos dados (RF04), facilitando a interpretação e a utilização do dashboard. |
 | **RF05**: Configuração de limites e rastreabilidade das mudanças feitas no dashboard. | Dashboard Ubidots, protocolo MQTT, banco de dados. | **RNF03**: Armazenamento seguro garante proteção das informações e mudanças registradas. **RNF04**: Código-fonte documentado facilita atualizações futuras. | O armazenamento seguro (RNF03) permite rastrear as configurações realizadas, enquanto o firmware bem documentado (RNF04) assegura a manutenção dessa funcionalidade no futuro. |
 
----
+<br>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+
+
 ### **Conclusão da Revisão da Arquitetura**
 A revisão da arquitetura técnica da solução evidencia a integração eficiente entre hardware, software e comunicação para monitoramento de equipamentos industriais. Os ajustes realizados, como a melhora no dashboard e na case que armazenará o protótipo físico servem para aumentar a qualidade do protótipo e assegurar que cumpram os requisitos do projeto.
 
@@ -929,10 +933,10 @@ Essa abordagem proporciona não apenas a coleta e visualização dos dados em te
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A tabela a seguir apresenta uma descrição detalhada dos blocos funcionais do protótipo, especificando os componentes de entrada e saída, as condições de leitura e o comportamento esperado do sistema. O protótipo utiliza um sensor de temperatura DHT22 para monitorar as condições ambientais, LEDs para indicar estados do sistema e um botão de pressão para controle de liga/desliga. A interação entre esses componentes permite tanto a leitura precisa da temperatura quanto a sinalização de falhas, como a incapacidade de leitura, e condições críticas, como temperaturas elevadas. (Quadro 6).
+&nbsp;&nbsp;&nbsp;&nbsp;A tabela a seguir apresenta uma descrição detalhada dos blocos funcionais do protótipo, especificando os componentes de entrada e saída, as condições de leitura e o comportamento esperado do sistema. O protótipo utiliza um sensor de temperatura DHT22 para monitorar as condições ambientais, LEDs para indicar estados do sistema e um botão de pressão para controle de liga/desliga. A interação entre esses componentes permite tanto a leitura precisa da temperatura quanto a sinalização de falhas, como a incapacidade de leitura, e condições críticas, como temperaturas elevadas. (Quadro 7).
 
 <div align="center">
-<sub>Quadro 6 - Blocos funcionais do protótipo da Sprint 1 </sub> <br>
+<sub>Quadro 7 - Blocos funcionais do protótipo da Sprint 1 </sub> <br>
 
 **#** | **Bloco** | **Componente de entrada** | **Leitura da entrada** | **Componente de saída** | **Leitura da saída** | **Descrição**
 |----------|----------|----------|----------|----------|----------|----------|
@@ -958,12 +962,12 @@ Essa abordagem proporciona não apenas a coleta e visualização dos dados em te
 
 #### 3.4.2.1 Teste físico prensa
 
-&nbsp;&nbsp;&nbsp;&nbsp; O teste físico do dispositivo IoT da prensa tem como objetivo servir como medida de verificação do bom funcionamento da solução desenvolvida. Os testes servem para que o usuário possa ter uma melhor compreenção de como dispositivo deve se comportar em cada uma de suas funcionalidades como notificar se o dispositivo está ligado e funcionando, se ele registra o tempo de uso de forma correta e por fim comunica e reinia o tempo da troca de óleo. (Quadro 7).
+&nbsp;&nbsp;&nbsp;&nbsp; O teste físico do dispositivo IoT da prensa tem como objetivo servir como medida de verificação do bom funcionamento da solução desenvolvida. Os testes servem para que o usuário possa ter uma melhor compreenção de como dispositivo deve se comportar em cada uma de suas funcionalidades como notificar se o dispositivo está ligado e funcionando, se ele registra o tempo de uso de forma correta e por fim comunica e reinia o tempo da troca de óleo. (Quadro 8).
 
 
 
 <div align="center">
-<sub>Quadro 7 - Testes físicos da prensa </sub> <br>
+<sub>Quadro 8 - Testes físicos da prensa </sub> <br>
 
 **#** | **Descrição** | **Pré-condição** | **Procedimento de teste** | **Pós-condição/Resultado esperado** | **Observações** | **Vídeo do Teste** | 
 |----------|----------|----------|----------|----------|----------|------------|
@@ -985,10 +989,10 @@ Essa abordagem proporciona não apenas a coleta e visualização dos dados em te
 &nbsp;&nbsp;&nbsp;&nbsp;O dispositivo IoT desenvolvido para monitoramento do compressor é projetado para coletar e analisar dados em tempo real sobre a operação do equipamento. Ele utiliza sensores para medir vibração e temperatura, detectando variações que possam indicar possíveis problemas de desempenho ou riscos de falha. Através desses dados, é possível verificar o status de funcionamento do compressor, monitorar o tempo total de operação e detectar condições de hiperaquecimento. Esse monitoramento contínuo facilita a manutenção preventiva, reduzindo o risco de paradas não planejadas e prolongando a vida útil do compressor. Em caso de condições anômalas, o dispositivo emite alertas para que as ações corretivas sejam tomadas com rapidez e precisão.
 
 #### 3.4.2.2 Teste físico compressor
-&nbsp;&nbsp;&nbsp;&nbsp; O teste físico do dispositivo IoT do compressor tem como objetivo servir como medida de verificação do bom funcionamento da solução desenvolvida. Os testes servem para que o usuário possa ter uma melhor compreenção de como dispositivo deve se comportar em cada uma de suas funcionalidades como notificar se o dispositivo está ligado e funcionando, se ele registra o tempo de uso de forma correta e por fim comunica e a verificação de casos de hiperaquecimento. (Quadro 8).
+&nbsp;&nbsp;&nbsp;&nbsp; O teste físico do dispositivo IoT do compressor tem como objetivo servir como medida de verificação do bom funcionamento da solução desenvolvida. Os testes servem para que o usuário possa ter uma melhor compreenção de como dispositivo deve se comportar em cada uma de suas funcionalidades como notificar se o dispositivo está ligado e funcionando, se ele registra o tempo de uso de forma correta e por fim comunica e a verificação de casos de hiperaquecimento. (Quadro 9).
 
 <div align="center">
-<sub>Quadro 8 - Teste físico compressor </sub> <br>
+<sub>Quadro 9 - Teste físico compressor </sub> <br>
 
 **#** | **Descrição** | **Pré-condição** | **Procedimento de teste** | **Pós-condição/Resultado esperado** | **Observações**  | **Vídeo do Teste** |
 |----------|----------|----------|----------|----------|----------|------------|  
@@ -1024,7 +1028,7 @@ Essa abordagem proporciona não apenas a coleta e visualização dos dados em te
 </div>
 
 **Dashboard prensa**</br>
-&nbsp;&nbsp;&nbsp;&nbsp; O dashboard da prensa permite ao usuário compreender o estado no qual a prensa se encontra, sem precisar se deslocar até o local. Nele é possível observar se a máquina está ligada ou não, e se ele precisa realizar a troca de óleo ou não. O dashboard possibilita também registrar se o óleo foi trocado, resetando o tempo de uso. O dashboard conta também com um gráfico que registra a variação da distância da prensa ao longo do tempo. Conforme a figura 21 e quadro 9
+&nbsp;&nbsp;&nbsp;&nbsp; O dashboard da prensa permite ao usuário compreender o estado no qual a prensa se encontra, sem precisar se deslocar até o local. Nele é possível observar se a máquina está ligada ou não, e se ele precisa realizar a troca de óleo ou não. O dashboard possibilita também registrar se o óleo foi trocado, resetando o tempo de uso. O dashboard conta também com um gráfico que registra a variação da distância da prensa ao longo do tempo. Conforme a figura 21 e quadro 10
 
 <div align="center">
 <sub>Figura 21 - Dashboard prensa </sub><br>
@@ -1034,7 +1038,7 @@ Essa abordagem proporciona não apenas a coleta e visualização dos dados em te
 </div>
 
 <div align="center">
-<sub>Quadro 9 - Testes da prensa sprint 3 </sub> <br>
+<sub>Quadro 10 - Testes da prensa sprint 3 </sub> <br>
 
 **#** | **Configuração do ambiente** | **Ação do usuário** | **Resposta esperada do sistema** 
 |----------|----------|----------|----------|
@@ -1060,7 +1064,7 @@ Essa abordagem proporciona não apenas a coleta e visualização dos dados em te
 </div>
 
 **Dashboard Compressor** </br>
-&nbsp;&nbsp;&nbsp;&nbsp;O dashboard do compressor permite ao usuário compreender o estado no qual a ele se encontra, sem precisar se deslocar até o local. Nele é possível observar se a máquina está ligada ou não e se ele precisa realizar a troca de óleo ou não. O dashboard possibilita também registrar se o óleo foi trocado, resetando o tempo de uso e possui um gráfico da variação da temperuatura ao longo do tempo. Conforme a figura 23 e quadro 10.
+&nbsp;&nbsp;&nbsp;&nbsp;O dashboard do compressor permite ao usuário compreender o estado no qual a ele se encontra, sem precisar se deslocar até o local. Nele é possível observar se a máquina está ligada ou não e se ele precisa realizar a troca de óleo ou não. O dashboard possibilita também registrar se o óleo foi trocado, resetando o tempo de uso e possui um gráfico da variação da temperuatura ao longo do tempo. Conforme a figura 23 e quadro 11.
 
 <div align="center">
 <sub>Figura 23 - Dashboard compressor </sub><br>
@@ -1070,7 +1074,7 @@ Essa abordagem proporciona não apenas a coleta e visualização dos dados em te
 </div>
 
 <div align="center">
-<sub>Quadro 10 - Testes do compressor sprint 3 </sub> <br>
+<sub>Quadro 11 - Testes do compressor sprint 3 </sub> <br>
 
 **#** | **Configuração do ambiente** | **Ação do usuário** | **Resposta esperada do sistema** 
 |----------|----------|----------|----------|
