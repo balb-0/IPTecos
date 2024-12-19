@@ -21,7 +21,7 @@ const char *TEMPO_USO_OLEO = "tempo_uso_oleo";                          // Rótu
 const char *TEMPERATURA = "temperatura-1";                              // Rótulo da variável para temperatura
 const char *ESTADO_COMPRESSOR = "estado_compressor";                    // Rótulo da variável para estado do compressor (ligado/desligado)
 const char *ALERTA_TROCA_OLEO = "troca_oleo_necessaria";                // Rótulo da variável que alerta a necessidade de troca de óleo
-const char *BOTAO_UBIDOTS = "registro_troca_oleo";                      // Rótulo da ariável que indica se o óleo foi trocado
+const char *BOTAO_UBIDOTS = "registro_troca_oleo_g03";                      // Rótulo da ariável que indica se o óleo foi trocado
 const char *ID_CLIENTE = "carbone";                                     // ID do usuário (crie um)
 
 bool botaoUbidots = false;  // Variável para monitorar o estado do botão de troca de óleo no Ubidots (ligado/desligado)
@@ -391,6 +391,7 @@ public:
 
       // Checa constantemente pela troca de óleo
       _checarTrocaOleo();
+      
       // Checa constantemente pelo superaquecimento da máquina
       _checarSuperAquecimento(_temperatura);
     }
@@ -399,7 +400,9 @@ public:
 
 
 // Instância do compressor
-DispositivoCompressor dispositivo(21, 22, 25, 18, 17, 5, 23);
+DispositivoCompressor dispositivo(21, 22, 33, 16, 18, 17, 32);
+
+
 
 
 // Inicia o dispositivo
